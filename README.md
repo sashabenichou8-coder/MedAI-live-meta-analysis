@@ -1,4 +1,4 @@
-# MedAI Live (working title)
+# MedAI Live
 
 Living systematic review and meta-analysis of randomized controlled trials of artificial intelligence across medicine, organised by stage of care (screening, triage & diagnosis, treatment decisions, procedures & surgery, monitoring & deterioration, patient-facing tools, documentation).
 
