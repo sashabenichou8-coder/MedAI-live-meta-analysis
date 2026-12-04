@@ -1,14 +1,14 @@
 /* VOICE work: a living evidence resource for oncologists
    IDEA the cancer care pathway as a route; each stop sized by how many randomized AI trials test it
    PICTURE the pathway map on the home page; forest plots on analysis pages
-   COLOUR pale frosted ground, slate ink, lavender lead, one pastel per care-pathway category
+   COLOUR MedAI palette: pale sea-glass ground, deep-teal ink and lead, warm amber glow, one jewel tone per step of care
    TYPE Plus Jakarta Sans 700/800 display + 400/500 text
    LAYOUT one page per part; sticky glass bar; content in a 1240px column */
 :root{color-scheme:light dark;
---bg:light-dark(#f4f5f9,#11121a);--ink:light-dark(#23253f,#e9eaf4);--mute:light-dark(#5d6080,#a7aac6);--faint:light-dark(#8a8daa,#7c7f9c);
---glass:light-dark(rgba(255,255,255,.66),rgba(30,32,48,.62));--glass2:light-dark(rgba(255,255,255,.9),rgba(40,42,62,.88));
---edge:light-dark(rgba(35,37,63,.09),rgba(255,255,255,.09));--lead:#6f6bb8;--lav:#8c86d6;--mint:#6fbf9f;--coral:#e0806f;
---d0:#8c86d6;--d1:#6fb3d6;--d2:#6fbf9f;--d3:#e0806f;--d4:#d9a95a;--d5:#cf86ad;--d6:#7f9fc4}
+--bg:light-dark(#f3f7f6,#0d1615);--ink:light-dark(#16302f,#e4f1ef);--mute:light-dark(#4f6b69,#9fbcb8);--faint:light-dark(#82a09c,#6f8f8b);
+--glass:light-dark(rgba(255,255,255,.66),rgba(22,38,37,.62));--glass2:light-dark(rgba(255,255,255,.9),rgba(28,48,46,.88));
+--edge:light-dark(rgba(22,48,47,.10),rgba(255,255,255,.09));--lead:light-dark(#0e7c7b,#4cc4b9);--lav:#2aa39c;--mint:#4caf7d;--coral:#e0705a;
+--d0:#2aa39c;--d1:#3e8ed0;--d2:#5aae5f;--d3:#e2725b;--d4:#e3a33b;--d5:#c45f9e;--d6:#6b78cf}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -21,7 +21,7 @@ a{color:var(--lead)}
 header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;padding-top:12px}
 .bar{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 18px;flex-wrap:wrap}
 .brand{font-weight:800;font-size:18px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
-.pulse{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px color-mix(in srgb,var(--mint) 25%,transparent)}
+.pulse{width:9px;height:9px;border-radius:50%;background:#f2a33a;box-shadow:0 0 0 4px color-mix(in srgb,#f2a33a 28%,transparent)}
 .bar nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
 .bar nav a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:12px}
 .bar nav a:hover{background:var(--glass2);color:var(--ink)}
@@ -134,7 +134,7 @@ header.site .bar{background:none;border:0;border-radius:0;padding:0;min-height:v
 /* tab bar flush with the bottom edge, full width, near-opaque, above content */
 .tabbar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;
  padding:4px max(4px,env(safe-area-inset-right,0px),calc(50% - 330px)) env(safe-area-inset-bottom,0px) max(4px,env(safe-area-inset-left,0px),calc(50% - 330px));
- background:var(--bg);border-top:1px solid var(--edge);box-shadow:0 -4px 16px rgba(35,37,63,.06);
+ background:var(--bg);border-top:1px solid var(--edge);box-shadow:0 -4px 16px rgba(22,48,47,.06);
  transform:translateZ(0);-webkit-transform:translateZ(0);will-change:transform;contain:layout paint}
 .tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;min-height:50px;justify-content:center;text-decoration:none;color:var(--mute);font-size:11px;line-height:1.2;font-weight:600;letter-spacing:-.01em;border-radius:12px;margin:0 1px;-webkit-user-select:none;user-select:none}
 .tabbar a .ab{display:none}
@@ -163,27 +163,27 @@ header.site{position:relative}
    Translucent panels with strong blur, a specular top edge and a soft inner light,
    over a richer pastel wash so the glass reads. Fixed bars keep their flush layout. */
 :root{
---lg-fill:light-dark(linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.34)),linear-gradient(145deg,rgba(52,55,82,.62),rgba(30,32,48,.38)));
+--lg-fill:light-dark(linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.34)),linear-gradient(145deg,rgba(36,62,60,.62),rgba(22,38,37,.38)));
 --lg-edge:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.14));
---lg-shadow:light-dark(0 10px 34px rgba(70,64,140,.10),0 10px 34px rgba(0,0,0,.35));
+--lg-shadow:light-dark(0 10px 34px rgba(14,92,90,.10),0 10px 34px rgba(0,0,0,.35));
 --lg-inner:light-dark(inset 0 1px 0 rgba(255,255,255,.95),inset 0 1px 0 rgba(255,255,255,.18));
 --lg-blur:blur(24px) saturate(185%);
 }
 html{background-color:var(--bg);background-image:
  radial-gradient(900px 620px at 4% -6%,color-mix(in srgb,var(--vtint,var(--lav)) 38%,transparent),transparent 66%),
- radial-gradient(820px 600px at 100% 24%,color-mix(in srgb,var(--mint) 28%,transparent),transparent 66%),
- radial-gradient(760px 560px at 30% 78%,color-mix(in srgb,#ffc6a8 22%,transparent),transparent 68%),
- radial-gradient(700px 520px at 92% 96%,color-mix(in srgb,#a9d4ff 26%,transparent),transparent 66%);
+ radial-gradient(820px 600px at 100% 24%,color-mix(in srgb,#f2b35c 26%,transparent),transparent 66%),
+ radial-gradient(760px 560px at 30% 78%,color-mix(in srgb,#ffd08a 30%,transparent),transparent 68%),
+ radial-gradient(700px 520px at 92% 96%,color-mix(in srgb,#8fe0d6 26%,transparent),transparent 66%);
  background-repeat:repeat-y;background-attachment:scroll;background-size:100% 1500px;min-height:100%}
 body{background:transparent}
 body::after{display:none}
 .glass,.glass:hover{background:var(--lg-fill);border:1px solid var(--lg-edge);box-shadow:var(--lg-inner),var(--lg-shadow);
  -webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur)}
-a.glass:hover,.cat:hover{box-shadow:var(--lg-inner),0 14px 40px rgba(70,64,140,.16);transform:translateY(-1px);transition:transform .2s,box-shadow .2s}
+a.glass:hover,.cat:hover{box-shadow:var(--lg-inner),0 14px 40px rgba(14,92,90,.16);transform:translateY(-1px);transition:transform .2s,box-shadow .2s}
 .est div,.pb,.chip,.seg,input[type=search],select{-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%)}
-.chip:not([aria-pressed=true]){background:light-dark(rgba(255,255,255,.55),rgba(40,42,62,.5));border-color:var(--lg-edge);box-shadow:var(--lg-inner)}
-.seg{background:light-dark(rgba(255,255,255,.5),rgba(40,42,62,.5));border-color:var(--lg-edge);box-shadow:var(--lg-inner)}
-.est div{background:light-dark(rgba(255,255,255,.58),rgba(40,42,62,.5));border:1px solid var(--lg-edge);box-shadow:var(--lg-inner)}
+.chip:not([aria-pressed=true]){background:light-dark(rgba(255,255,255,.55),rgba(28,48,46,.5));border-color:var(--lg-edge);box-shadow:var(--lg-inner)}
+.seg{background:light-dark(rgba(255,255,255,.5),rgba(28,48,46,.5));border-color:var(--lg-edge);box-shadow:var(--lg-inner)}
+.est div{background:light-dark(rgba(255,255,255,.58),rgba(28,48,46,.5));border:1px solid var(--lg-edge);box-shadow:var(--lg-inner)}
 /* desktop floating bar */
 .bar.glass{border-radius:22px}
 /* touch devices: glass back on, bars stay flush to the screen edges */
@@ -191,20 +191,20 @@ a.glass:hover,.cat:hover{box-shadow:var(--lg-inner),0 14px 40px rgba(70,64,140,.
 .glass{-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);background:var(--lg-fill)}
 }
 @media (max-width:700px), (max-width:1100px) and (pointer:coarse){
-header.site{background:light-dark(rgba(246,246,251,.62),rgba(17,18,26,.62));-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);border-bottom:1px solid var(--lg-edge);box-shadow:var(--lg-inner)}
-.tabbar{background:light-dark(rgba(250,250,255,.6),rgba(24,26,38,.6));-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);border-top:1px solid var(--lg-edge);box-shadow:var(--lg-inner),0 -6px 24px rgba(70,64,140,.10)}
-.tabbar a[aria-current=page]{background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.08));box-shadow:var(--lg-inner),0 2px 10px rgba(70,64,140,.12)}
+header.site{background:light-dark(rgba(243,249,248,.62),rgba(13,22,21,.62));-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);border-bottom:1px solid var(--lg-edge);box-shadow:var(--lg-inner)}
+.tabbar{background:light-dark(rgba(247,252,251,.6),rgba(18,30,29,.6));-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);border-top:1px solid var(--lg-edge);box-shadow:var(--lg-inner),0 -6px 24px rgba(14,92,90,.10)}
+.tabbar a[aria-current=page]{background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.08));box-shadow:var(--lg-inner),0 2px 10px rgba(14,92,90,.12)}
 }
 /* ═══════════ VIEW SWITCH (All · Cancer · Colonoscopy · Ambient AI) ═══════════ */
 html[data-view=cancer]{--vtint:var(--d3)}html[data-view=beyond]{--vtint:var(--d1)}
 .lens{display:flex;gap:4px;width:max-content;max-width:100%;margin:8px auto 0;padding:4px;border-radius:999px;overflow-x:auto;scrollbar-width:none;
- background:light-dark(rgba(255,255,255,.5),rgba(40,42,62,.5));border:1px solid var(--lg-edge);box-shadow:var(--lg-inner),var(--lg-shadow);-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur)}
+ background:light-dark(rgba(255,255,255,.5),rgba(28,48,46,.5));border:1px solid var(--lg-edge);box-shadow:var(--lg-inner),var(--lg-shadow);-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur)}
 .lens::-webkit-scrollbar{display:none}
 .lens a{flex:none;display:flex;align-items:center;gap:7px;white-space:nowrap;text-decoration:none;color:var(--mute);font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px}
 .lens a .dot{background:var(--vc);width:8px;height:8px}
 .lens a b{font-weight:700;font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
 .lens a:hover{color:var(--ink);background:light-dark(rgba(255,255,255,.6),rgba(255,255,255,.06))}
-.lens a[aria-current=true]{color:var(--ink);background:color-mix(in srgb,var(--vc) 26%,light-dark(rgba(255,255,255,.85),rgba(40,42,62,.85)));box-shadow:var(--lg-inner),0 2px 10px color-mix(in srgb,var(--vc) 30%,transparent)}
+.lens a[aria-current=true]{color:var(--ink);background:color-mix(in srgb,var(--vc) 26%,light-dark(rgba(255,255,255,.85),rgba(28,48,46,.85)));box-shadow:var(--lg-inner),0 2px 10px color-mix(in srgb,var(--vc) 30%,transparent)}
 .lens a[aria-current=true] b{color:var(--ink)}
 .vbanner{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--mute);margin:0 0 10px}
 .vbanner .dot{background:var(--vtint,var(--lav))}
