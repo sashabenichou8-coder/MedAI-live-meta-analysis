@@ -1,0 +1,1710 @@
+{
+ "agent": "Bichat",
+ "coded": [
+  {
+   "pmid": "39787945",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "cluster RCT, ICU nurses; delirium intervention adherence 75% vs 58%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39836955",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "AI reassurance call vs human; satisfaction NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39903546",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ChatGPT-assisted consent TKA; lower anxiety",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39908538",
+   "eligible": false,
+   "exclusion_reason": "non-AI (rule-based) chatbot; feasibility",
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39910748",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "mixed",
+   "notes": "village doctors randomized; detection comparable, referral/surgery higher",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39953289",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "TAILORED-AF; freedom from AF 88% vs 70%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39954218",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "LLM Noora autism vs waitlist",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39954384",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI lung surgery; less hypotension",
+   "binary_primary": null
+  },
+  {
+   "pmid": "39992794",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "3-arm AI art therapy vs VR vs traditional in MCI; AI component weakly described",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40004873",
+   "eligible": false,
+   "exclusion_reason": "AI component not described (VR distraction)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40048637",
+   "eligible": false,
+   "exclusion_reason": "non-clinical general population",
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40107975",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "DL CT-FFR; fewer nonobstructive ICA 14.7 vs 34.0%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40119020",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "RAG chatbot pre-CT consent; comprehension equal, concerns worse, time shorter",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40161549",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "ML ESA dosing vs physician; REEM noninferior only",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40175738",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "CONCERN EWS cluster RCT; mortality HR 0.64",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40195450",
+   "eligible": false,
+   "exclusion_reason": "non-clinical healthy population (vaccine promotion to parents of healthy girls)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "borderline: real vaccination uptake outcome 7.1% vs 1.8%; LLM chatbot",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40215483",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (college students); feature comparison",
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40220590",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AI-supported OT, children at risk DCD",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40288466",
+   "eligible": false,
+   "exclusion_reason": "vignette: standardized hypothetical MRI report, not patients' own",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40304793",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "orthodontic chatbot vs leaflets; smaller MGI increase",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40306635",
+   "eligible": false,
+   "exclusion_reason": "rule-based chatbot; general population",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40328575",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "h2h two AI voice-assistant routines; no non-AI control; borderline scripted",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40329052",
+   "eligible": false,
+   "exclusion_reason": "model-based digital-twin AID optimisation, not clearly ML; order-of-intervention design",
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40332936",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "AI insulin titration noninferior to senior physicians",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40335999",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ChatGPT-generated education dental patients",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40354624",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "CV exercise app KOA; function sig, pain/stiffness NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40397933",
+   "eligible": false,
+   "exclusion_reason": "rule-based chatbot, no ML",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40402551",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI telerehab chronic LBP vs video",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40408143",
+   "eligible": false,
+   "exclusion_reason": "non-clinical/unspecified adult population; exploratory safety comparison genAI vs rules-based",
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40410627",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "HPI prone spine; TWA NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40456279",
+   "eligible": false,
+   "exclusion_reason": "letter without abstract; older adults wellbeing (non-clinical)",
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40484925",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": null,
+   "notes": "AI-ECG low EF inpatients; 1.5% vs 1.1% (n 6840/6791), time-to-event; exact counts not reported in abstract/full text -> null"
+  },
+  {
+   "pmid": "40490252",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "ML septic shock CDS peds ED stepped-wedge; 39.0 vs 38.9%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40498657",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ChatGPT PA for ASD children; feasibility, n=26",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40551019",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "DRL VR sports, adolescents excess weight; vs control ai, vs physical sports NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40562096",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 25,
+    "n_ai": 30,
+    "events_ctl": 16,
+    "n_ctl": 30,
+    "outcome": ">=5% weight reduction at day 180",
+    "higher_is_better": true
+   },
+   "notes": "AI-guided supplement prescription vs physician; co-primary"
+  },
+  {
+   "pmid": "40564399",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "EndoAdd EGD blind spots, 8 novice endoscopists randomized; borderline training trial",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40602395",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI hand therapy app + SoC",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40611485",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "notes": "AI-ECG AF alerts; NOAC 23.3% vs 12.0% among 275/245 AI-detected AF; rates are time-to-event (12.0% of 245 not an integer) -> counts not exactly derivable"
+  },
+  {
+   "pmid": "40636362",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "harm",
+   "notes": "ChatGPT/Ernie vs urologist education; physician best anxiety/pain reduction; AI inferior",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40669065",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "Bayesian ML skincare acne vs self-selected",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40704906",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (secondary school students)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40705054",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "neural-net bedtime snack app T1D crossover; primary NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40725744",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "HPI labour epidural; feasibility; time-to-treatment NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40737494",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "AI avatar semaglutide education; knowledge better, satisfaction/trust worse",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40739550",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "AI surgical-dose calculation exotropia",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40779743",
+   "eligible": false,
+   "exclusion_reason": "non-clinical healthy population (vaccine-hesitant adults)",
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40781999",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "unclear",
+   "notes": "neural-net fully closed loop AID pilot crossover n=6, no formal test",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40810943",
+   "eligible": false,
+   "exclusion_reason": "JITAI tailored by EMA lapse-risk algorithm; no ML/AI described",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 37,
+    "n_ai": 225,
+    "events_ctl": 23,
+    "n_ctl": 229,
+    "outcome": "biochemically verified 7-day PPA at 26 wk (ITT)",
+    "higher_is_better": true
+   }
+  },
+  {
+   "pmid": "40829121",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "conversational AI calls AF; AFEQT NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40842182",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 28,
+    "n_ai": 740,
+    "events_ctl": 5,
+    "n_ctl": 740,
+    "outcome": "new AF at 6 months (RPM+invitation vs general+control)",
+    "higher_is_better": true
+   },
+   "notes": "ML risk model + patch ECG"
+  },
+  {
+   "pmid": "40875536",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AID-ME cluster; remission 28.6% vs 0%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40882177",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (university students)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40895105",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "AI cognitive telerehab stroke noninferior to therapist",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40910958",
+   "eligible": false,
+   "exclusion_reason": "non-clinical young adults app users (negative emotions, no condition)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40931090",
+   "eligible": false,
+   "exclusion_reason": "non-clinical school students, vaccine attitudes",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40972678",
+   "eligible": false,
+   "exclusion_reason": "within-patient chatbot answer-quality evaluation (ChatGPT vs Gemini), not a care-outcome trial",
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40981688",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "unclear",
+   "notes": "within-person RCT n=5 leprosy ulcers; AI multispectral imaging-guided debridement; descriptive only",
+   "binary_primary": null
+  },
+  {
+   "pmid": "40990678",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "DL mediastinal EUS QC; station completeness; population may include cancer staging (not stated)",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41003353",
+   "eligible": false,
+   "exclusion_reason": "vignette: patients rated de-identified sample reports, not own care",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41060654",
+   "eligible": false,
+   "exclusion_reason": "non-clinical healthy older adults (vaccine promotion); both arms chatbot, randomized factor rule-based component",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41092084",
+   "eligible": false,
+   "exclusion_reason": "non-clinical university community; chatbot AI status unclear",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41092429",
+   "eligible": false,
+   "exclusion_reason": "non-clinical healthy older adults",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41093023",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "AI drawing therapy ADHD vs traditional; inattention better, ODD/total worse",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41100086",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "genetic profile + AI app, elevated BP employees; salt intake NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41112505",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AI digital-twin decision aid knee OA; K-DQI higher",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41130831",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI in pancreaticoduodenectomy; PD population likely largely oncologic (not stated) - possible out of scope",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41144242",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 58,
+    "n_ai": 183,
+    "events_ctl": 59,
+    "n_ctl": 185,
+    "outcome": "composite DPP outcome at 12 months",
+    "higher_is_better": true
+   },
+   "notes": "AI-led DPP noninferior to human coach"
+  },
+  {
+   "pmid": "41212562",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "mixed",
+   "binary_primary": {
+    "events_ai": 355,
+    "n_ai": 2301,
+    "events_ctl": 213,
+    "n_ctl": 1724,
+    "outcome": "12-month incident ADRD diagnosis (QDRS+PDM vs usual care)",
+    "higher_is_better": true
+   },
+   "notes": "3-arm cluster; ML PDM alone 134/1300 (NS, lower); combined arm sig higher"
+  },
+  {
+   "pmid": "41233385",
+   "eligible": false,
+   "exclusion_reason": "digital-twin simulation (physiological model) bolus calculator, not ML",
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41248462",
+   "eligible": false,
+   "exclusion_reason": "randomized factor is narrative video; both arms had AI chatbot",
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41284298",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 216,
+    "n_ai": 266,
+    "events_ctl": 227,
+    "n_ctl": 265,
+    "outcome": "HIV self-test uptake at 6 months (ITT)",
+    "higher_is_better": true
+   },
+   "notes": "chatbot vs human counseling, noninferior; chatbot AI type not specified in abstract"
+  },
+  {
+   "pmid": "41296540",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "CBT-I chatbot psychiatric outpatients; within-group stats only; chatbot AI type unspecified",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41311053",
+   "eligible": false,
+   "exclusion_reason": "non-clinical participants (self-care tool, no condition)",
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41326390",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "none",
+   "notes": "MARS-ED ML risk score; no change in treatment/outcomes",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41360622",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "DL echo guiding+auto measurements; variability; methodologic paired design",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41367963",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "W-GenZD relational agent noninferior to group CBT",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41385971",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "4 chatbots vs doctor consultations; satisfaction NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41404733",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "AI echo analysis crossover by day; exam time shorter",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41408416",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": null,
+   "notes": "ECG-ML cirrhosis cluster; 1.0% vs 0.5% of 8034/7562 - exact counts not in abstract"
+  },
+  {
+   "pmid": "41408706",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "cataract education chatbot; NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41423680",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI major maxillofacial/ENT surgery; population possibly largely head-neck cancer (not stated)",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41436907",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "mixed",
+   "notes": "AI fidelity support for therapists ADHD; efficiency up, MI quality down",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41477807",
+   "eligible": false,
+   "exclusion_reason": "randomized VR therapy; ML only for assessment classification",
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41482562",
+   "eligible": false,
+   "exclusion_reason": "out of scope: majority cancer population (lung/liver cancer 633/1068)",
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "GenDSA-V2 low-dose DSA; aneurysm subgroup non-cancer",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41491380",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "ML algorithm for interpreter use, stepped-wedge; NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41502788",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ML interactive lab aphasia rehab",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41507124",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": null,
+   "notes": "AI-ECG dyskalemia alerts; 8.0% vs 7.7% (time-to-event), counts not reported"
+  },
+  {
+   "pmid": "41529829",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI telerehab hypertension; 6MWD +62.8 m",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41540194",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "genAI CBT app vs workbook, symptomatic adults online; engagement up, symptoms NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41540250",
+   "eligible": false,
+   "exclusion_reason": "non-AI guided chatbot (STARS, WHO non-AI); distressed young adults",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41548028",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "GPT-4 WeChat agent post-op ortho vs doctor-led; better at 1-3 mo, NS at 6 mo",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41555035",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "PreA LLM pre-specialist consultation, 3-arm; consult duration shorter",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41556527",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "CNN effluent image app for bowel prep; colonoscopy population (borderline OncoAI scope; outcome is prep quality)",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41557345",
+   "eligible": false,
+   "exclusion_reason": "intervention mainly live-counselor chat; chatbot adjunct, AI not isolated/described",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 135,
+    "n_ai": 294,
+    "events_ctl": 105,
+    "n_ctl": 296,
+    "outcome": "biochemically validated abstinence at 6 months",
+    "higher_is_better": true
+   }
+  },
+  {
+   "pmid": "41619752",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "none",
+   "notes": "TRICORDER AI stethoscope cluster; HF detection IRR 0.94",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41633449",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "PATH AI app GAD vs NHS website",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41644333",
+   "eligible": false,
+   "exclusion_reason": "caregivers (non-patient population); multicomponent web program with chatbot",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41644641",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "AI predictive analytics display cardiology ward; NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41659358",
+   "eligible": false,
+   "exclusion_reason": "general population health awareness; randomized factor e-learning",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41662052",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (relationship support)",
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41670571",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "unclear",
+   "notes": "no abstract; title: AI-guided GDMT optimization HFrEF randomized pilot (ASSIST-HF SIRIO) - eligibility provisional",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41675092",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ML exercise prescription + wearables + MDT for CPT children; caregiver outcomes; multicomponent",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41693355",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI caesarean 3-arm; TWA lower",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41779422",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 41,
+    "n_ai": 241,
+    "events_ctl": 69,
+    "n_ctl": 252,
+    "outcome": "antidepressant discontinuation any cause at 8 weeks",
+    "higher_is_better": false
+   },
+   "notes": "PETRUSHKA prediction-model CDSS; AI/ML not explicit in abstract (borderline)"
+  },
+  {
+   "pmid": "41784284",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "Wysa in Talking Therapies waitlist",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41799243",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "HPI vs PPV kidney transplant",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41855493",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "voice cloning + ChatGPT education, 3-arm",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41862204",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 320,
+    "n_ai": 11054,
+    "events_ctl": 416,
+    "n_ctl": 10549,
+    "outcome": "new vascular event at 3 months",
+    "higher_is_better": false
+   },
+   "notes": "GOLDEN BRIDGE II cluster"
+  },
+  {
+   "pmid": "41915716",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "MADLAD ML dispatch; 68.3 vs 62.5%, p=0.047",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41923223",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ChatGPT + consult before C/S; lower STAI",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41934738",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "automated chatbot TKA home rehab adherence; AI type unspecified",
+   "binary_primary": null
+  },
+  {
+   "pmid": "41979879",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (university students with self-reported distress)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42010557",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI motivational procedure TKA kinesiophobia",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42018980",
+   "eligible": false,
+   "exclusion_reason": "non-clinical online adults (no condition criterion); feasibility",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42023129",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Tinnibot/Woebot tinnitus vs waitlist",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42035882",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "W-SUD substance use vs psychoeducation",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42054141",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "Infermedica AI triage vs ESI vs MTS, 18000 pts",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42054932",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AI CDSS medication errors",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42056274",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "none",
+   "notes": "RL automated sedation endoscopy; hypoxemia 14.42 vs 14.29%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42069608",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "CNN QC capsule gastroscopy; blind spots 0 vs 16.7%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42092465",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "unclear",
+   "notes": "Isla-AI wound monitoring after cardiac surgery; feasibility, not powered",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42096414",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (universal parenting program, preschool caregivers)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42131831",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Zenicog AI cognitive telerehab MCI",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42135463",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 14,
+    "n_ai": 36,
+    "events_ctl": 16,
+    "n_ctl": 40,
+    "outcome": "patient-reported conversations about treatment options after graft loss (12 mo)",
+    "higher_is_better": true
+   },
+   "notes": "PRIMA-AI EHR ML graft-loss prediction"
+  },
+  {
+   "pmid": "42185597",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "MI chatbot PHC adults with/at risk HTN/DM; chatbot AI type unspecified",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42194418",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "AI-CBT vs peer vs control, young adults with anxiety; neither beat control; AI lower perceived benefit than human",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42228937",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "OPBot LLM osteoporosis education; knowledge higher",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42258213",
+   "eligible": false,
+   "exclusion_reason": "non-clinical online parents (vaccine intention)",
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42259634",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "EILA AI app smoking cessation, dependent smokers (hospital workers); NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42289524",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "AI DTx CMT infants pilot n=14, descriptive",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42295755",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "notes": "AI-OCT DME secondary screening; false-positive referral 24.1 vs 69.1%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42298163",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ChatGPT rhinoplasty anxiety",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42329510",
+   "eligible": false,
+   "exclusion_reason": "NOL nociception monitor; AI/ML not described",
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42348212",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 145,
+    "n_ai": 175,
+    "events_ctl": 82,
+    "n_ctl": 117,
+    "outcome": "SEP-1 compliance (in-measure cases, full-text Table 2)",
+    "higher_is_better": true
+   },
+   "notes": "LLM chart abstraction + feedback, physicians cluster-randomized; not a scribe"
+  },
+  {
+   "pmid": "42358455",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "AI-PDT/AI-CBT vs waitlist SAD; post-treatment NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42362867",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 102,
+    "n_ai": 4693,
+    "events_ctl": 94,
+    "n_ctl": 4654,
+    "outcome": "treatment failure within 14 days",
+    "higher_is_better": false
+   },
+   "notes": "LLM CDSS Kenya primary care cluster"
+  },
+  {
+   "pmid": "42365771",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "PreventCombot chatbot older adults major abdominal surgery (cancer share not stated)",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42398032",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (nurse burnout)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42425711",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "ChatGPT urogynecology decisional conflict NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42447478",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 238,
+    "n_ai": 255,
+    "events_ctl": 229,
+    "n_ctl": 258,
+    "outcome": "adequate bowel preparation (BBPS) - co-primary, noninferiority",
+    "higher_is_better": true
+   },
+   "notes": "CNN bowel-prep app; laxative volume lower; colonoscopy population (borderline OncoAI scope)"
+  },
+  {
+   "pmid": "42498742",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "Retina4IRD; top-5 genetic accuracy 88.5 vs 67.3%",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42509630",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "AI HRV chest pain triage pilot; admissions lower",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42531919",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI CV home exercise app RC shoulder pain",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42532759",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "finger-cuff + HPI vs intermittent oscillometric (confounded by continuous monitoring); open thoracic surgery (cancer share not stated)",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42541389",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "ChatGPT-assisted consent noninferior; QoR favored control",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42553900",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "ANAPA AI DTx after rotator cuff repair pilot n=18",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42606079",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "HPI vs MAP<=73 target; NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42607666",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "h2h bimodal LLM vs text LLM patient education; favours bimodal",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42613609",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AIM-CHD secondary prevention; LDL lower",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42617035",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "HPI vs MAP 72 alarm; MAP alarm noninferior",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42654383",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI caesarean; TWA lower",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42692370",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (adolescent lunch choices)",
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42733550",
+   "eligible": false,
+   "exclusion_reason": "out of scope: AI-drafted clinical documentation (after-visit summaries)",
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42744796",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Rubato ML music app mild dementia n=20",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42752444",
+   "eligible": false,
+   "exclusion_reason": "dialogue-tree (rule-based) virtual agent, no ML",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42776790",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "CV/AI hand rehab children CP vs no intervention",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42800797",
+   "eligible": false,
+   "exclusion_reason": "micro-randomized within-subject trial in youth from general population (largely non-clinical); proximal momentary outcomes",
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42804696",
+   "eligible": false,
+   "exclusion_reason": "non-clinical caregivers (HPV vaccine literacy)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42821993",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (healthy high-school athletes)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42834081",
+   "eligible": false,
+   "exclusion_reason": "ML used for selection in all arms; randomized factor is messaging/AI disclosure",
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42853165",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "LINK-HF2 AI wearable HF monitoring; HF rehosp 16.3 vs 18.7% NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42854247",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 225,
+    "n_ai": 641,
+    "events_ctl": 201,
+    "n_ctl": 614,
+    "outcome": "postoperative delirium (among patients with documented assessment; randomized 3624/3670)",
+    "higher_is_better": false
+   },
+   "notes": "NLP-identified cognitive impairment + noninterruptive CDS"
+  },
+  {
+   "pmid": "42863478",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 157,
+    "n_ai": 437,
+    "events_ctl": 85,
+    "n_ctl": 467,
+    "outcome": "referral clinic attendance within 8 weeks among true referable DR",
+    "higher_is_better": true
+   },
+   "notes": "AI point-of-screening DR Tanzania (bundled with face-to-face counselling)"
+  },
+  {
+   "pmid": "42870464",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "Woebot postpartum (obstetric population); primary feasibility; PHQ-8 modest d=-0.16",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42910932",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ChatGPT-simplified own spine imaging reports",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42932488",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "ARISE AI-ECG STEMI cluster; D2B 82 vs 96 min",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42932588",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Therabot genAI vs waitlist, clinical-level MDD/GAD/CHR-FED",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42932589",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "none",
+   "notes": "AI fetal anomaly scan; diagnostic performance NS; time shorter",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42932762",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "none",
+   "notes": "PROTEUS AI stress echo; noninferiority not met",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42948938",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI health management older adults HTN; BP control 88.7 vs 64.9% (no counts)",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42950244",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (cognitively unimpaired older adults)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42950365",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "chatbot SBI hazardous drinkers (AUDIT-C>=3); NS; chatbot AI type unspecified",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42954061",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "Rosie AI chatbot Latina perinatal pilot n=30; between-group NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42981095",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "genAI maternal health chatbot vs books; anxiety/depression NS",
+   "binary_primary": null
+  },
+  {
+   "pmid": "42998297",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 54,
+    "n_ai": 7337,
+    "events_ctl": 35,
+    "n_ctl": 7328,
+    "outcome": "new AF/AFl or pre-AF findings within 90 days",
+    "higher_is_better": true
+   },
+   "notes": "LATENT; fragile (p=0.046)"
+  },
+  {
+   "pmid": "43001198",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "XAI DFU decision support; recommendation quality 7.77 vs 6.47",
+   "binary_primary": null
+  },
+  {
+   "pmid": "43020100",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "none",
+   "notes": "SPOT-TB AI site targeting stepped-wedge; ITT RR 1.07 NS, per-protocol 1.32",
+   "binary_primary": null
+  },
+  {
+   "pmid": "43024358",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "C-RAG vs O-RAG vs standard care dialysis pilot; C-RAG beat O-RAG, NS vs standard care",
+   "binary_primary": null
+  },
+  {
+   "pmid": "43043653",
+   "eligible": false,
+   "exclusion_reason": "non-clinical (general Fitbit users)",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null
+  },
+  {
+   "pmid": "43048053",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "harm",
+   "notes": "AI speech-assisted PROM completion crossover; higher subjective effort with assistance",
+   "binary_primary": null
+  },
+  {
+   "pmid": "43104012",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "AI education assistant vs human case manager HTN; adherence 50.9 vs 50.5%",
+   "binary_primary": null
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+ep,comparison,id,label,domain,population,yi,vi,n
+DET,assist,PMID41922731,Lux 2026,screening and early detection,Cancer or precancer,0.04785830154886672,0.008611983896697595,914
+DET,assist,PMID42462747,Hüneburg 2026,screening and early detection,Cancer or precancer,0.08962861569712706,0.011444283934264636,733
+DET,assist,PMID41306099,Jeon 2026,screening and early detection,Cancer or precancer,0.370200559007853,0.005362732380539349,998
+DET,assist,PMID41984482,Hsu 2026,screening and early detection,Cancer or precancer,0.09333277147504171,0.002336472172156043,1356
+DET,assist,PMID42365851,Codesido-Prado 2026,screening and early detection,Cancer or precancer,0.01980262729617973,0.001398664491693163,4824
+DET,assist,PMID42331035,Davila-Piñón 2026,screening and early detection,Cancer or precancer,0.04879016416943205,0.003117713952592854,
+DET,assist,PMID41801173,Dong 2026,screening and early detection,Cancer or precancer,0.12221763272424911,0.010698813441502985,
+DET,assist,PMID42838765,Spada 2026,screening and early detection,Cancer or precancer,0.08769580937900265,0.002495205059596445,914
+DET,assist,PMID41563802,Spada 2026,screening and early detection,Cancer or precancer,0.12175380836019822,0.0022817983502539003,1009
+DET,assist,PMID41943654,Santos 2026,screening and early detection,Cancer or precancer,0.12904823326641685,0.006525030326723502,622
+DET,assist,PMID41287376,Schauer 2026,screening and early detection,Cancer or precancer,0.10273527272109534,0.003404047001236249,776
+DET,assist,PMID39814659,Spada 2025,screening and early detection,Cancer or precancer,0.21374996944755814,0.004249203127941169,1158
+DET,assist,PMID40592476,Chen 2025,screening and early detection,Cancer or precancer,0.36598734858796284,0.0017817624304073882,32017
+DET,assist,PMID39860586,Alali 2025,screening and early detection,Cancer or precancer,0.23361493451483503,0.05508057119239474,102
+DET,assist,PMID40611562,Yabuuchi 2025,screening and early detection,Cancer or precancer,-0.07280082684051617,0.003618822521936724,998
+DET,assist,PMID38749482,Maas 2024,screening and early detection,Cancer or precancer,0.019676148709865192,0.013120303038972986,497
+DET,assist,PMID39533250,Deng 2024,triage and diagnosis,Cancer or precancer,0.23063541707250532,0.009765254695924217,380
+DET,assist,PMID38630847,Li 2024,screening and early detection,Cancer or precancer,0.6963555283037197,0.10585565595536216,3117
+DET,assist,PMID37918685,Lau 2024,screening and early detection,Cancer or precancer,0.2571128073645649,0.005199231658970126,766
+DET,assist,PMID39281103,Zhou 2024,screening and early detection,Cancer or precancer,0.9819226550298146,0.06328685999275263,1829
+DET,assist,PMID38191000,Miyaguchi 2024,screening and early detection,Cancer or precancer,0.3005304276955648,0.0050022523925230995,800
+DET,assist,PMID39153491,Seager 2024,screening and early detection,Cancer or precancer,0.15755573319038904,0.0018635639588098815,1966
+DET,assist,PMID38235741,Desai 2024,screening and early detection,Cancer or precancer,0.08998785953385709,0.004775365651780301,1033
+DET,assist,PMID35852595,Wang 2023,triage and diagnosis,Cancer or precancer,0.361013618264566,0.021852239207411406,266
+DET,assist,PMID35863686,Xu 2023,screening and early detection,Cancer or precancer,0.20800392331870385,0.0023463930510015697,3059
+DET,assist,PMID36599306,Nakashima 2023,screening and early detection,Cancer or precancer,0.2218835578557379,0.008592158965976237,415
+DET,assist,PMID37269872,Karsenti 2023,screening and early detection,Cancer or precancer,0.10663939753967078,0.0036068509421465964,2015
+DET,assist,PMID36509103,Ahmad 2023,screening and early detection,Cancer or precancer,0.09380814322104929,0.0030557368537498437,614
+DET,assist,PMID37191195,Engelke 2023,screening and early detection,Cancer or precancer,0.6142993004622307,0.057100537726570234,232
+DET,assist,PMID36571259,Hüneburg 2023,screening and early detection,Cancer or precancer,0.3220834991691132,0.09714616693241199,96
+DET,assist,PMID37639723,Mangas-Sanjuan 2023,screening and early detection,Cancer or precancer,0.058268908123975824,0.0020963263321060865,
+DET,assist,PMID36228695,Gimeno-García 2023,screening and early detection,Cancer or precancer,0.2305234527294581,0.011338380775929021,370
+DET,assist,PMID34187845,Repici 2022,screening and early detection,Cancer or precancer,0.19885085874516517,0.005750093844462914,
+DET,assist,PMID35643173,Shaukat 2022,screening and early detection,Cancer or precancer,0.08580698533441947,0.0034909740478119757,1359
+DET,assist,PMID34823258,Yao 2022,screening and early detection,Cancer or precancer,0.36530331227545526,0.035121178121802474,539
+DET,assist,PMID35545122,Rondonotti 2022,screening and early detection,Cancer or precancer,0.1675099038387428,0.005193930591064443,800
+DET,assist,PMID31981518,Gong 2020,screening and early detection,Cancer or precancer,0.7475600789191166,0.04859439166775583,704
+DET,assist,PMID31981517,Wang 2020,screening and early detection,Cancer or precancer,0.21066926997605762,0.009477880460166559,962
+DET,assist,PMID32371116,Repici 2020,screening and early detection,Cancer or precancer,0.26236426446749106,0.003765172524542992,
+DET,assist,PMID33403003,Liu 2020,screening and early detection,Cancer or precancer,0.3274848277241415,0.01575613620390524,790
+DET,assist,PMID30814121,Wang 2019,screening and early detection,Cancer or precancer,0.35899944020275615,0.011971441441774911,1058
+DET,replace,PMID36686571,Wang 2023,screening and early detection,Cancer or precancer,0.07178377329485382,0.009591515623896697,1261
+DET,assist,PMID41408416,Simonetto 2026,screening and early detection,Other conditions,0.6838936444791464,0.038559078327317836,15596
+DET,assist,PMID39223284,Adedinsewo 2024,screening and early detection,Other conditions,0.7282972426980158,0.1216516856451179,1195
+DET,assist,PMID33958795,Yao 2021,screening and early detection,Other conditions,0.2722949738254581,0.009588185272735248,22641
+DET,assist,PMID40484925,Tsai 2025,screening and early detection,Other conditions,0.3100513491905206,0.022748618648845264,13631
+DET,assist,PMID42998297,Lee 2026,screening and early detection,Other conditions,0.43240857271483274,0.0468171887192317,14665
+DET,assist,PMID40842182,Rakai 2025,screening and early detection,Other conditions,1.7227665977411035,0.23301158301158303,1480
+DET,assist,PMID41212562,Boustani 2025,screening and early detection,Other conditions,-0.18116945798450346,0.010808245074972286,3024
+SMOK,assist,PMID32149716,Hébert 2020,patient-facing tools,Other conditions,0.4054651081081644,0.3425925925925926,54
+SMOK,assist,PMID35759328,Olano-Espinosa 2022,patient-facing tools,Other conditions,0.32449018839022153,0.027658590704943094,513
+SMOK,replace,PMID36633844,Faro 2023,patient-facing tools,Other conditions,-0.12369339127228067,0.008261692925326544,801
+DET,assist,PMID38916510,Lin 2024,screening and early detection,Other conditions,2.309965200291668,0.039899175377715326,4912

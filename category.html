@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Categories · MedAI Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MedAI Live">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11121a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<main class="wrap">
+<section class="pagehead">
+  <div class="chips" id="pick" style="margin-bottom:18px"></div>
+  <h1 id="title">Category</h1>
+  <p class="lede" id="lede"></p>
+  <div class="figs" id="figs"></div>
+</section>
+<section style="padding-top:0">
+  <div class="glass panel">
+    <h3>Specialties and AI types</h3>
+    <div class="spec2"><div><p class="note" style="margin-bottom:8px">Trials by specialty (click to filter the trial list)</p><div id="specs"></div></div><div><p class="note" style="margin-bottom:8px">Trials by type of AI</p><div id="types"></div></div></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="glass panel">
+    <div class="sec-head" style="margin-bottom:10px"><div><h3>Meta-analysis in this step of care</h3><p class="note" id="maNote"></p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><select id="ep" aria-label="Outcome" hidden></select><div class="seg" id="cmp"><button data-c="assist" aria-pressed="true">AI-assisted</button><button data-c="replace" aria-pressed="false">AI replacing a human step</button></div></div></div>
+    <div class="est" id="est"></div>
+    <div class="fwrap" id="fp"></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="glass panel">
+    <h3>Narrative synthesis: trials not in the meta-analysis</h3>
+    <p class="note" style="margin-bottom:12px">Direction of each trial's main result (SWiM). <a href="synthesis.html">Method and all categories →</a></p>
+    <div id="swim"></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="sec-head"><div><h2>Trials in this step of care</h2><p class="note">Main result summarised from each abstract by AI agents, with blinded second review of eligibility, step of care and direction of effect.</p></div><a id="allLink" href="trials.html">Open with filters →</a></div>
+  <div class="list glass" id="list"></div>
+</section>
+<section id="ctx" style="padding-top:0" hidden>
+  <div class="glass panel"><h3>Reported effects, side by side (not pooled)</h3><p class="note" id="ctxNote"></p><div id="ctxList"></div></div>
+</section>
+</main>
+<script>
+{
+const { effectsTable, VIEW, ENDPOINTS, fill, setEmpty, swimBars, DOMAINS, DCOL, BYSLUG, $, esc, fmt, f2, chrome, load, forestSVG, poolRow, estBoxes, prelimNote, trialRow } = OA;
+chrome('category.html');
+const LEDE = {
+  screening: 'AI that finds disease in people without symptoms or at risk: AI-ECG for low ejection fraction or atrial fibrillation, opportunistic osteoporosis or liver-fibrosis detection, diabetic retinopathy, and computer-aided colonoscopy and cancer screening.',
+  diagnosis: 'AI that triages or diagnoses symptomatic patients: emergency department triage, imaging and ECG interpretation, infection and tuberculosis diagnosis, cancer diagnosis and staging.',
+  treatment: 'AI that drives treatment decisions: dosing and drug choice, insulin decision support, antibiotic stewardship, ventilation and fluids, rehabilitation and exercise prescription.',
+  procedures: 'AI during procedures and surgery: anaesthesia (hypotension prediction, AI-guided regional blocks), endoscopy quality, embryo selection, intra-procedural guidance.',
+  monitoring: 'AI that watches for deterioration: sepsis and early-warning alerts, ICU and ward prediction, intraoperative hypotension prediction, remote monitoring.',
+  patient: 'AI used by patients themselves: chatbots and conversational agents (mental health, smoking cessation, vaccination), self-management apps and digital therapeutics with machine learning.',
+  documentation: 'AI that writes for clinicians: ambient AI scribes that draft the note from the consultation, and language models that draft letters, replies to patient messages or after-visit summaries.'
+};
+let D = {}, cmp = 'assist';
+function render(keepEp) {
+  if (!keepEp) $('ep').value = '';
+  const key = location.hash.slice(1), dm = DOMAINS.find(d => d[3] === key) || DOMAINS[0], col = DCOL[dm[0]];
+  $('pick').hidden = DOMAINS.length === 1;
+  $('pick').innerHTML = DOMAINS.map(d => `<a class="chip" href="#${d[3]}" aria-pressed="${d === dm}" style="text-decoration:none">${esc(d[1])}</a>`).join('');
+  document.title = `${dm[1]} · MedAI Live`;
+  $('title').textContent = dm[1]; $('lede').textContent = LEDE[dm[3]];
+  $('allLink').href = `trials.html#category=${dm[3]}`;
+  const trials = D.map ? D.map.trials.filter(t => t.domain === dm[0]) : [];
+  const FC = (D.forest && D.forest[cmp]) || {}, eps = Object.keys(FC).filter(k => FC[k].studies.some(t => t.domain === dm[0]));
+  fill($('ep'), eps.length ? eps.map(k => [k, ENDPOINTS[k] || k]) : [['', '']]); $('ep').hidden = eps.length < 2;
+  $('cmp').hidden = !(D.forest && D.forest.replace && Object.values(D.forest.replace).some(x => x.studies.some(t => t.domain === dm[0])));
+  const F = FC[$('ep').value], b = F && F.by_domain && F.by_domain[dm[0]], lin = F && F.linear, v = x => lin ? x.toFixed(1) : f2(x);
+  const what = lin ? (b && b.est != null ? `pooled ${(F.label || '').toLowerCase()} (${F.unit || 'MD'})` : 'pooled effect: not yet (incompatible outcomes)') : `pooled RR, ${$('ep').value === 'SMOK' ? 'smoking abstinence' : 'detection / new diagnosis'}`;
+  const inMeta = trials.filter(t => t.in_meta).length;
+  $('figs').innerHTML = [[fmt(trials.length), trials.length === 1 ? 'trial included' : 'trials included'], [fmt(inMeta), 'in the meta-analysis'],
+    [b && b.est != null ? v(b.est) : '—', what], [b && b.est != null ? Math.round(b.i2) + '%' : '—', 'heterogeneity (I²)']]
+    .map(f => `<div class="fig1 glass"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+  $('maNote').textContent = prelimNote(D);
+  const st = F ? F.studies.filter(t => t.domain === dm[0]).sort((a, c) => a.est - c.est) : [];
+  if (!st.length) {
+    $('est').innerHTML = '';
+    setEmpty($('fp'), `<div class="empty">No pooled analysis for this category yet: ${!trials.length ? 'no eligible trial yet.' : cmp === 'replace' ? 'no trial in this step of care compares AI replacing a human step on a pooled outcome.' : 'the included trials do not share a common endpoint with extracted effect sizes. Their individual results are listed below.'}</div>`);
+  } else {
+    const rows = st.map(t => ({ type: 'study', label: t.label, est: t.est, lo: t.lo, hi: t.hi, w: t.weight, col }));
+    rows.push(poolRow(st.length > 1 ? 'Pooled (random effects)' : 'Single trial, not pooled', st.length > 1 ? b : null, col));
+    forestSVG($('fp'), rows, F.measure, F.favours_low, lin);
+    $('est').innerHTML = estBoxes(b, F.measure, lin);
+  }
+  $('swim').innerHTML = swimBars(trials.filter(t => !t.in_meta));
+  const bars = (key, href) => { const c = {}; trials.forEach(t => { const o = t[key] || 'Not specified'; c[o] = (c[o] || 0) + 1; });
+    const l = Object.entries(c).sort((a, b) => b[1] - a[1]), mx = Math.max(1, ...l.map(x => x[1]));
+    return l.map(([o, n]) => `<a class="hbar" href="${href(o)}" style="color:var(--ink);text-decoration:none;--c:${col}"><span>${esc(o)}</span><i style="width:${100 * n / mx}%"></i><b>${n}</b></a>`).join('') || '<p class="note">No trial yet.</p>'; };
+  $('specs').innerHTML = bars('organ', o => `trials.html#category=${dm[3]}&specialty=${encodeURIComponent(o)}`);
+  $('types').innerHTML = bars('theme', o => `trials.html#category=${dm[3]}&theme=${encodeURIComponent(o)}`);
+  $('list').innerHTML = trials.map(trialRow).join('') || '<div class="row"><span></span><span>No trial in this category yet.</span></div>';
+}
+$('cmp').querySelectorAll('button').forEach(x => x.onclick = () => { cmp = x.dataset.c; $('cmp').querySelectorAll('button').forEach(y => y.setAttribute('aria-pressed', y === x)); render(); });
+$('ep').addEventListener('change', () => render(true));
+addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
+(async () => { D = await load(['map', 'forest']); render(); })();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,3845 @@
+{
+ "agent": "Avicenne",
+ "block": "Endocrine, eye, kidney, infection, primary care, paediatrics, obstetrics",
+ "queries": [
+  {
+   "q": "(AI MeSH OR ML OR DL OR RL) AND (insulin OR closed-loop OR diabetes) AND RCT[pt]",
+   "n": 215
+  },
+  {
+   "q": "AI/ML/DL/RL/NN tiab AND (insulin OR closed-loop OR artificial pancreas OR decision support) AND diabetes AND random/crossover tiab",
+   "n": 74
+  },
+  {
+   "q": "AI/ML/DL/autonomous AND (diabetic retinopathy OR diabetic eye OR retinal) AND random tiab or RCT pt",
+   "n": 108
+  },
+  {
+   "q": "AI/ML/DL/CAD/LLM/chatbot AND ophthalmology/glaucoma/myopia/cataract/AMD/ROP/amblyopia/eye AND RCT pt or randomized ti",
+   "n": 105
+  },
+  {
+   "q": "AI/ML/DL/LLM/chatbot/NN AND dialysis/kidney disease/AKI/anemia/nephrology/transplant AND RCT pt or randomized ti",
+   "n": 71
+  },
+  {
+   "q": "AI/ML/DL/LLM/chatbot/CDS tiab AND antibiotic/antimicrobial/sepsis/infection/TB/HIV/malaria/vaccination AND RCT pt or randomized ti or cluster randomized (first 200 screened)",
+   "n": 229
+  },
+  {
+   "q": "AI/ML/DL/LLM/chatbot/CAD tiab AND primary care/GP/older adults/geriatric/nursing home/polypharmacy/pharmacist/medication AND RCT pt or randomized ti (first 200 screened)",
+   "n": 275
+  },
+  {
+   "q": "AI terms in title AND randomized tiab/RCT pt AND diabetes/insulin/obesity/thyroid/glucose/weight (first 200 screened)",
+   "n": 239
+  },
+  {
+   "q": "(embryo selection OR time-lapse OR embryo ranking) AND (AI OR DL OR ML OR algorithm) AND random (first 60 screened)",
+   "n": 186
+  },
+  {
+   "q": "(CTG/fetal monitoring/intrapartum/labour/pregnancy/antenatal/obstetric) AND AI/ML/DL/computerised interpretation/chatbot tiab AND RCT pt or randomized ti (first 100 screened)",
+   "n": 593
+  },
+  {
+   "q": "(neonatal/preterm/NICU/newborn/infant/ROP) AND AI/ML/DL/predictive monitoring/heart rate characteristics AND RCT pt or randomized ti",
+   "n": 63
+  },
+  {
+   "q": "(CTG/FHR/intrapartum/fetal monitoring/GDM/antenatal/pregnant women) AND AI/ML/DL/computerised interpretation/chatbot AND random tiab",
+   "n": 51
+  },
+  {
+   "q": "heart rate characteristics monitoring randomized OR INFANT decision support labour",
+   "n": 36
+  },
+  {
+   "q": "(iDAScore/DL/AI/ML) AND (embryo/IVF/ovarian stimulation/ICSI/sperm) AND RCT pt or randomized ti",
+   "n": 12
+  },
+  {
+   "q": "(TB/chest radiograph) AND (CAD/CAD4TB/qXR/AI/DL) AND random/cluster (first 80 screened)",
+   "n": 270
+  },
+  {
+   "q": "(AKI/HD/CKD/anemia/kidney transplant/hyperkalemia) AND ML/AI/DL/predictive model AND alert/decision support/guided AND randomized",
+   "n": 16
+  },
+  {
+   "q": "AI/ML/DL/chatbot/LLM in title AND randomized/trial in title AND children/pediatric/adolescents/parents",
+   "n": 67
+  },
+  {
+   "q": "(TB/HIV/malaria/pneumonia/UTI/antibiotic) AND AI-terms or algorithm in title AND randomized ti or RCT pt",
+   "n": 119
+  },
+  {
+   "q": "AI terms in title AND randomized ti AND older adults/elderly/dementia/frailty/falls/nursing home/primary care/GPs",
+   "n": 81
+  },
+  {
+   "q": "AI terms in title AND randomized ti/RCT pt AND myopia/glaucoma/cataract/retinopathy/amblyopia/keratitis/dry eye/strabismus/eye",
+   "n": 88
+  },
+  {
+   "q": "AI terms in title AND randomized ti/RCT pt AND vaccination/vaccine/immunization/smoking/public health/screening (first 150 screened)",
+   "n": 949
+  },
+  {
+   "q": "AI/ML/DL/RL/LLM tiab AND warfarin/anticoagulation/medication adherence/deprescribing/medication error/drug dosing/pharmacist/medication review AND randomized",
+   "n": 50
+  },
+  {
+   "q": "AI/ML/DL/chatbot/NN/digital twin/RL in title AND randomized/trial in title AND diabetes/obesity/insulin/weight loss/prediabetes/thyroid",
+   "n": 117
+  },
+  {
+   "q": "Shamanna digital twin type 2 diabetes randomized",
+   "n": 4
+  },
+  {
+   "q": "PULsE-AI atrial fibrillation primary care randomised",
+   "n": 4
+  },
+  {
+   "q": "FRANI food recognition adolescents randomized",
+   "n": 2
+  },
+  {
+   "q": "(embryo selection) AND (\"artificial intelligence\" OR \"deep learning\") AND randomized controlled trial[pt]",
+   "n": 1
+  },
+  {
+   "q": "find_related_articles: 38212308, 36531575, 42863478 (DR screening RCTs)",
+   "n": 300
+  },
+  {
+   "q": "find_related_articles: 32908282, 33323237, 40332936 (insulin AI RCTs)",
+   "n": 500
+  },
+  {
+   "q": "find_related_articles: 40195450, 39424963, 41060654 (vaccination chatbot RCTs)",
+   "n": 300
+  },
+  {
+   "q": "find_related_articles: 42362867, 41555035, 38412047 (primary care AI RCTs)",
+   "n": 300
+  },
+  {
+   "q": "AI/ML/DL/chatbot/LLM [ti] AND randomized [ti] AND block terms, entry date >= 2026-06-01",
+   "n": 36
+  }
+ ],
+ "included": [
+  {
+   "pmid": "29493361",
+   "year": 2018,
+   "first_author": "Pérez-Gandía",
+   "journal": "J Diabetes Sci Technol",
+   "title": "Decision Support in Diabetes Care: The Challenge of Supporting Patients in Their Daily Living Using a Mobile Glucose Predictor.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 12,
+   "n_unit": "patients",
+   "country": "Spain",
+   "primary_endpoint": "Change in Kovatchev risk index after prediction-informed corrective decisions",
+   "main_result": "No significant difference in post-prediction risk index change (-1.23 vs -0.56); patients modified 20% of decisions after seeing the glucose prediction.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot crossover; glucose-prediction DSS on mobile."
+  },
+  {
+   "pmid": "32908282",
+   "year": 2020,
+   "first_author": "Nimri",
+   "journal": "Nat Med",
+   "title": "Insulin dose optimization using an automated artificial intelligence-based decision support system in youths with type 1 diabetes.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes (youth, pump)",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 108,
+   "n_unit": "patients",
+   "country": "Israel/Europe/USA (multinational)",
+   "primary_endpoint": "% time in range 70-180 mg/dL (non-inferiority)",
+   "main_result": "AI-DSS dose adjustment non-inferior to physicians for TIR (50.2% vs 51.6%) and time <54 mg/dL (1.3% vs 1.0%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "ADVICE4U; non-inferiority met (equivalence)."
+  },
+  {
+   "pmid": "33048581",
+   "year": 2021,
+   "first_author": "Avari",
+   "journal": "Diabetes Technol Ther",
+   "title": "Safety and Feasibility of the PEPPER Adaptive Bolus Advisor and Safety System: A Randomized Control Study.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes",
+   "stage": "treatment",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 54,
+   "n_unit": "patients",
+   "country": "UK/Spain",
+   "primary_endpoint": "% time in range",
+   "main_result": "PEPPER case-based-reasoning bolus advisor vs standard bolus calculator: no significant TIR difference (62.5% vs 58.4%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Case-based reasoning AI; comparator non-adaptive bolus calculator."
+  },
+  {
+   "pmid": "33112249",
+   "year": 2020,
+   "first_author": "Alfonsi",
+   "journal": "JMIR Mhealth Uhealth",
+   "title": "Carbohydrate Counting App Using Image Recognition for Youth With Type 1 Diabetes: Pilot Randomized Control Trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes (youth)",
+   "stage": "patient",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 44,
+   "n_unit": "patients",
+   "country": "Canada",
+   "primary_endpoint": "Change in carbohydrate counting accuracy at 3 months",
+   "main_result": "iSpy ML food-image app improved carbohydrate counting accuracy (P=.008) and lowered HbA1c (P=.03) vs usual care.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot RCT 22 vs 22 after usability cycles."
+  },
+  {
+   "pmid": "33151154",
+   "year": 2020,
+   "first_author": "Gong",
+   "journal": "J Med Internet Res",
+   "title": "My Diabetes Coach, a Mobile App-Based Interactive Conversational Agent to Support Type 2 Diabetes Self-Management: Randomized Effectiveness-Implementation Trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 2 diabetes",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 187,
+   "n_unit": "patients",
+   "country": "Australia",
+   "primary_endpoint": "Co-primary: HbA1c change and HRQoL at 12 months",
+   "main_result": "Embodied conversational agent: no HbA1c difference (net -0.04%, P=.83); HRQoL utility improved vs usual care.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "My Diabetes Coach (Laura)."
+  },
+  {
+   "pmid": "33323237",
+   "year": 2019,
+   "first_author": "Benhamou",
+   "journal": "Lancet Digit Health",
+   "title": "Closed-loop insulin delivery in adults with type 1 diabetes in real-life conditions: a 12-week multicentre, open-label randomised controlled crossover trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes",
+   "stage": "treatment",
+   "ai_type": "RL/closed-loop",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": null,
+   "n_unit": "patients",
+   "country": "France",
+   "primary_endpoint": "% time in range 3.9-10 mmol/L over 12 weeks",
+   "main_result": "Diabeloop DBLG1 ML-based hybrid closed loop increased TIR vs sensor-augmented pump (68.5% vs 59.4%; diff 9.2%, p<0.0001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "n randomized not in retrieved abstract (null); 12-week crossover."
+  },
+  {
+   "pmid": "34301736",
+   "year": 2021,
+   "first_author": "Ben-Yacov",
+   "journal": "Diabetes Care",
+   "title": "Personalized Postprandial Glucose Response-Targeting Diet Versus Mediterranean Diet for Glycemic Control in Prediabetes.",
+   "specialty": "Endocrinology",
+   "condition": "Prediabetes",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 225,
+   "n_unit": "patients",
+   "country": "Israel",
+   "primary_endpoint": "Daily time >140 mg/dL and HbA1c at 6 months",
+   "main_result": "ML-personalised postprandial-targeting diet reduced time >140 mg/dL more than Mediterranean diet (-1.3 vs -0.3 h/day, P<0.001) and HbA1c (-0.16 vs -0.08%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Comparator is non-AI Mediterranean diet."
+  },
+  {
+   "pmid": "36169954",
+   "year": 2022,
+   "first_author": "Popp",
+   "journal": "JAMA Netw Open",
+   "title": "Effect of a Personalized Diet to Reduce Postprandial Glycemic Response vs a Low-fat Diet on Weight Loss in Adults With Abnormal Glucose Metabolism and Obesity: A Randomized Clinical Trial.",
+   "specialty": "Endocrinology/Obesity",
+   "condition": "Obesity with abnormal glucose metabolism",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 204,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "% weight change at 6 months",
+   "main_result": "ML PPGR-personalised diet not superior to standardised low-fat diet (-3.26% vs -4.31%; diff 1.05%, P=.16).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Personal Diet Study."
+  },
+  {
+   "pmid": "36821833",
+   "year": 2023,
+   "first_author": "Lee",
+   "journal": "Diabetes Care",
+   "title": "An Integrated Digital Health Care Platform for Diabetes Management With AI-Based Dietary Management: 48-Week Results From a Randomized Controlled Trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 2 diabetes with overweight",
+   "stage": "patient",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 294,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "HbA1c change at 24 weeks (group B vs A)",
+   "main_result": "AI dietary platform reduced HbA1c more than routine care at 24 weeks (-0.32% vs -0.06%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms (routine, platform alone, platform+feedback/CGM); AI food-image dietary management."
+  },
+  {
+   "pmid": "37017468",
+   "year": 2023,
+   "first_author": "Unsworth",
+   "journal": "Diabetes Technol Ther",
+   "title": "Safety and Efficacy of an Adaptive Bolus Calculator for Type 1 Diabetes: A Randomized Controlled Crossover Study.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes (MDI)",
+   "stage": "treatment",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 37,
+   "n_unit": "patients",
+   "country": "UK",
+   "primary_endpoint": "Change in daytime % time in range",
+   "main_result": "ABC4D case-based-reasoning bolus calculator vs non-adaptive calculator: no TIR difference (+0.1% vs +1.9%, P=0.53).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "33 analysed."
+  },
+  {
+   "pmid": "37543512",
+   "year": 2023,
+   "first_author": "Jacobs",
+   "journal": "Lancet Digit Health",
+   "title": "Integrating metabolic expenditure information from wearable fitness sensors into an AI-augmented automated insulin delivery system: a randomised clinical trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes and exercise",
+   "stage": "treatment",
+   "ai_type": "RL/closed-loop",
+   "comparison": "h2h",
+   "h2h": true,
+   "design": "crossover",
+   "n": 27,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Time below range during in-clinic session",
+   "main_result": "Exercise-aware MPC using smartwatch data vs exercise-detection APD: no significant difference in TBR (1.3% vs 2.5%) or TIR (63.2% vs 59.4%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Both arms AI-augmented AID; h2h=true."
+  },
+  {
+   "pmid": "38039007",
+   "year": 2023,
+   "first_author": "Nayak",
+   "journal": "JAMA Netw Open",
+   "title": "Use of Voice-Based Conversational Artificial Intelligence for Basal Insulin Prescription Management Among Patients With Type 2 Diabetes: A Randomized Clinical Trial.",
+   "specialty": "Endocrinology/Primary care",
+   "condition": "Type 2 diabetes on basal insulin",
+   "stage": "treatment",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 32,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Time to optimal insulin dose; adherence; distress scores",
+   "main_result": "Voice-based conversational AI reached optimal dose faster (median 15 vs >56 days, P=.006) and improved adherence (82.9% vs 50.2%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Primary care clinics."
+  },
+  {
+   "pmid": "38277161",
+   "year": 2024,
+   "first_author": "Kovatchev",
+   "journal": "Diabetes Technol Ther",
+   "title": "Neural-Net Artificial Pancreas: A Randomized Crossover Trial of a First-in-Class Automated Insulin Delivery Algorithm.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes",
+   "stage": "treatment",
+   "ai_type": "RL/closed-loop",
+   "comparison": "h2h",
+   "h2h": true,
+   "design": "crossover",
+   "n": 15,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Time in range (NAP vs UMPC)",
+   "main_result": "Neural-net encoded AP achieved similar TIR to original MPC (86% vs 87%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "h2h=true; neural-net approximation vs MPC algorithm; 20-h hotel sessions."
+  },
+  {
+   "pmid": "39378080",
+   "year": 2024,
+   "first_author": "Aguilera",
+   "journal": "J Med Internet Res",
+   "title": "Effectiveness of a Digital Health Intervention Leveraging Reinforcement Learning: Results From the Diabetes and Mental Health Adaptive Notification Tracking and Evaluation (DIAMANTE) Randomized Clinical Trial.",
+   "specialty": "Endocrinology/Primary care",
+   "condition": "Diabetes with depressive symptoms",
+   "stage": "patient",
+   "ai_type": "RL/closed-loop",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 168,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Change in daily step count",
+   "main_result": "RL-adaptive text messages increased steps (+3.6 steps/day cumulative, P<.001; +19% post-intervention) vs control and random messaging.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "DIAMANTE 3-arm; 168 analysed."
+  },
+  {
+   "pmid": "40332936",
+   "year": 2025,
+   "first_author": "Ying",
+   "journal": "JAMA Netw Open",
+   "title": "Real-Time AI-Assisted Insulin Titration System for Glucose Control in Patients With Type 2 Diabetes: A Randomized Clinical Trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 2 diabetes (inpatient)",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 149,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "% time in target glucose range 70-180 mg/dL over 5 days (non-inferiority)",
+   "main_result": "iNCDSS AI insulin titration non-inferior to senior physicians (76.4% vs 73.6%; diff 2.7%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Non-inferiority met."
+  },
+  {
+   "pmid": "40551019",
+   "year": 2025,
+   "first_author": "Wang",
+   "journal": "Nat Med",
+   "title": "An adaptive AI-based virtual reality sports system for adolescents with excess body weight: a randomized controlled trial.",
+   "specialty": "Paediatrics/Obesity",
+   "condition": "Adolescent excess body weight",
+   "stage": "patient",
+   "ai_type": "RL/closed-loop",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 227,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Fat mass change at 8 weeks",
+   "main_result": "Deep-RL VR sports (REVERIE) reduced fat mass vs control (-4.28 kg), similar to physical sports (-5.06 kg).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "5 arms incl. physical sports; AI vs no intervention significant."
+  },
+  {
+   "pmid": "40562096",
+   "year": 2025,
+   "first_author": "Pokushalov",
+   "journal": "Clin Nutr ESPEN",
+   "title": "Optimizing weight loss with artificial intelligence: A randomized controlled trial of dietary-supplement prescriptions in adults with overweight and obesity.",
+   "specialty": "Endocrinology/Obesity",
+   "condition": "Overweight/obesity",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 60,
+   "n_unit": "patients",
+   "country": null,
+   "primary_endpoint": "% weight change; proportion with >=5% weight loss at 180 days",
+   "main_result": "AI-guided supplement prescriptions gave greater weight loss (-12.3% vs -7.2%) and more >=5% loss (25/30 vs 16/30, OR 4.4) vs physician-guided.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 25,
+    "n_ai": 30,
+    "events_ctl": 16,
+    "n_ctl": 30,
+    "outcome": ">=5% weight reduction at day 180",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Pilot; co-primary binary outcome used."
+  },
+  {
+   "pmid": "40705054",
+   "year": 2025,
+   "first_author": "Mosquera-Lopez",
+   "journal": "Diabetes Care",
+   "title": "Evaluation of a Prediction-Based Bedtime Intervention in Reducing Nocturnal Low Glucose in Adults With Type 1 Diabetes: The DailyDose Bedtime Smart Snack Crossover Study.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes (MDI)",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 20,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Proportion of nights with glucose <70 mg/dL >=10 min",
+   "main_result": "DailyDose smart-snack app (evidential neural network) did not reduce nocturnal lows (23.6% vs 26.0%, OR 0.83, P=0.207).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "20 completers."
+  },
+  {
+   "pmid": "40737494",
+   "year": 2025,
+   "first_author": "Coleman",
+   "journal": "JMIR Diabetes",
+   "title": "\"Digital Clinicians\" Performing Obesity Medication Self-Injection Education: Feasibility Randomized Controlled Trial.",
+   "specialty": "Endocrinology/Obesity",
+   "condition": "Obesity starting semaglutide",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 43,
+   "n_unit": "patients",
+   "country": "Ireland",
+   "primary_endpoint": "Knowledge test score (non-inferiority)",
+   "main_result": "AI digital-clinician avatar education gave higher knowledge (median 10 vs 8, P<.001) but lower satisfaction and trust vs nurse education.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Feasibility RCT 27 vs 16."
+  },
+  {
+   "pmid": "40781999",
+   "year": 2025,
+   "first_author": "Pryor",
+   "journal": "J Diabetes Sci Technol",
+   "title": "Miniaturized Neural Networks for Deploying Fully Closed Loop Insulin Delivery Systems: A Pilot Study Featuring Flexible Meal Announcement Options.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes",
+   "stage": "treatment",
+   "ai_type": "RL/closed-loop",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 6,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Safety/feasibility; time in range",
+   "main_result": "AIDANET miniature neural-net fully closed loop: TIR 66.4% vs 63.3% usual care; no serious AEs.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot n=6; no formal test reported."
+  },
+  {
+   "pmid": "41144242",
+   "year": 2025,
+   "first_author": "Mathioudakis",
+   "journal": "JAMA",
+   "title": "An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial.",
+   "specialty": "Endocrinology/Primary care",
+   "condition": "Prediabetes with overweight/obesity",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 368,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Composite of HbA1c<6.5% plus weight-loss/activity targets at 12 months (non-inferiority)",
+   "main_result": "AI-led DPP app non-inferior to human-coached DPP (31.7% vs 31.9%; RD -0.2%).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 58,
+    "n_ai": 183,
+    "events_ctl": 59,
+    "n_ctl": 185,
+    "outcome": "Composite DPP success outcome",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Non-inferiority met; AI replaces human coach."
+  },
+  {
+   "pmid": "36236451",
+   "year": 2022,
+   "first_author": "Oh",
+   "journal": "Sensors (Basel)",
+   "title": "Comparative Effectiveness of Artificial Intelligence-Based Interactive Home Exercise Applications in Adolescents with Obesity.",
+   "specialty": "Paediatrics/Obesity",
+   "condition": "Adolescent obesity",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 24,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Calorie consumption, VO2max, 6MWT, BMI",
+   "main_result": "AI gesture-recognition exergame (SUKIA) improved calorie consumption, VO2max and RPE more than Nintendo Switch.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Comparator is non-AI commercial exergame; 3 weeks."
+  },
+  {
+   "pmid": "37778441",
+   "year": 2023,
+   "first_author": "Joshi",
+   "journal": "Endocr Pract",
+   "title": "Digital Twin-Enabled Personalized Nutrition Improves Metabolic Dysfunction-Associated Fatty Liver Disease in Type 2 Diabetes: Results of a 1-Year Randomized Controlled Study.",
+   "specialty": "Endocrinology",
+   "condition": "Type 2 diabetes",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 319,
+   "n_unit": "patients",
+   "country": "India",
+   "primary_endpoint": "HbA1c change and medication reduction at 1 year",
+   "main_result": "Digital-twin AI personalised nutrition reduced HbA1c far more than standard care (-2.9 vs -0.3%, P<.001); 72.7% remission.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Twin Health; 2:1 randomization; industry-affiliated authors."
+  },
+  {
+   "pmid": "32418302",
+   "year": 2020,
+   "first_author": "El Fathi",
+   "journal": "Pediatr Diabetes",
+   "title": "A pilot non-inferiority randomized controlled trial to assess automatic adjustments of insulin doses in adolescents with type 1 diabetes on multiple daily injections therapy.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes (youth, MDI)",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 21,
+   "n_unit": "patients",
+   "country": "Canada",
+   "primary_endpoint": "Time in target glucose 3.9-10 mmol/L (last 7 days)",
+   "main_result": "Learning-algorithm dose adjustments similar to camp physicians (TIR 39.5% vs 38.4%, P=.89).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot non-inferiority at diabetes camp."
+  },
+  {
+   "pmid": "38450556",
+   "year": 2024,
+   "first_author": "Liu",
+   "journal": "J Clin Endocrinol Metab",
+   "title": "A Randomized Clinical Trial for Meal Bolus Decision Using Learning-based Control in Adults With Type 2 Diabetes.",
+   "specialty": "Endocrinology",
+   "condition": "Type 2 diabetes (MDI)",
+   "stage": "treatment",
+   "ai_type": "RL/closed-loop",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 119,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "% time in range 3.9-10.0 mmol/L (non-inferiority)",
+   "main_result": "Learning-based meal-bolus algorithm non-inferior to physician titration (TIR 72.4% vs 71.2%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Non-inferiority met."
+  },
+  {
+   "pmid": "41233385",
+   "year": 2025,
+   "first_author": "Builes-Montaño",
+   "journal": "Sci Rep",
+   "title": "A digital twin-enhanced decision support system improves time-in-range in type 1 diabetes: a randomized clinical trial.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 28,
+   "n_unit": "patients",
+   "country": "Colombia",
+   "primary_endpoint": "Time in range 70-180 mg/dL at 4 weeks",
+   "main_result": "Digital-twin simulation bolus calculator increased TIR by 7% vs carbohydrate counting (p<0.001) and lowered hypoglycaemia (RR 0.31).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "STUDIA DSS; country inferred from authors (verify)."
+  },
+  {
+   "pmid": "40329052",
+   "year": 2025,
+   "first_author": "Kovatchev",
+   "journal": "NPJ Digit Med",
+   "title": "Human-machine co-adaptation to automated insulin delivery: a randomised clinical trial using digital twin technology.",
+   "specialty": "Endocrinology",
+   "condition": "Type 1 diabetes on AID",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 72,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Time in range 3.9-10 mmol/L",
+   "main_result": "Digital-twin in silico co-adaptation increased TIR from 72% to 77% (p<0.01); information feedback had no additional effect.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Arms differed by order of information feedback vs co-adaptation; 72 completers."
+  },
+  {
+   "pmid": "36531575",
+   "year": 2022,
+   "first_author": "Mathenge",
+   "journal": "Ophthalmol Sci",
+   "title": "Impact of Artificial Intelligence Assessment of Diabetic Retinopathy on Referral Service Uptake in a Low-Resource Setting: The RAIDERS Randomized Trial.",
+   "specialty": "Ophthalmology",
+   "condition": "Referable diabetic retinopathy",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 275,
+   "n_unit": "patients",
+   "country": "Rwanda",
+   "primary_endpoint": "Referral adherence (attendance at referral)",
+   "main_result": "Immediate AI DR result increased referral adherence (70/136, 51.5% vs 55/139, 39.6%; P=0.048).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 70,
+    "n_ai": 136,
+    "events_ctl": 55,
+    "n_ctl": 139,
+    "outcome": "Referral adherence",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "RAIDERS; only AI-positive patients randomized."
+  },
+  {
+   "pmid": "37794054",
+   "year": 2023,
+   "first_author": "Abramoff",
+   "journal": "NPJ Digit Med",
+   "title": "Autonomous artificial intelligence increases real-world specialist clinic productivity in a cluster-randomized trial.",
+   "specialty": "Ophthalmology",
+   "condition": "Diabetic eye exam",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "cluster",
+   "n": 105,
+   "n_unit": "clusters",
+   "country": "USA",
+   "primary_endpoint": "Specialist clinic productivity (encounters/hour)",
+   "main_result": "Autonomous AI raised productivity 40% (1.59 vs 1.14 encounters/hour, p<0.001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "105 clinic days cluster-randomized; 993 patients."
+  },
+  {
+   "pmid": "38212308",
+   "year": 2024,
+   "first_author": "Wolf",
+   "journal": "Nat Commun",
+   "title": "Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial.",
+   "specialty": "Ophthalmology/Paediatrics",
+   "condition": "Diabetic eye exam in youth with diabetes",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 164,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Diabetic eye exam completion within 6 months",
+   "main_result": "Point-of-care autonomous AI exam completion 100% vs 22% with referral (p<0.001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "ACCESS; counts not given as events for control (22% of 83)."
+  },
+  {
+   "pmid": "39910748",
+   "year": 2025,
+   "first_author": "Yu",
+   "journal": "Curr Eye Res",
+   "title": "Assessing the Impact of AI-Assisted Portable Slit Lamps on Rural Primary Ophthalmic Medical Service.",
+   "specialty": "Ophthalmology/Primary care",
+   "condition": "Cataract detection by village doctors",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 63,
+   "n_unit": "clinicians",
+   "country": "China",
+   "primary_endpoint": "Cataract detection, referral and surgery rates",
+   "main_result": "AI portable slit lamp: comparable detection but 1.7x referral and 4.9x surgery rates vs training-only control.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Village doctors randomized."
+  },
+  {
+   "pmid": "41408706",
+   "year": 2026,
+   "first_author": "Cardon de Lichtbuer",
+   "journal": "J Cataract Refract Surg",
+   "title": "Enhancing patient education in cataract surgery using a conversational artificial intelligence chatbot: pilot randomized controlled trial.",
+   "specialty": "Ophthalmology",
+   "condition": "Cataract surgery patient education",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 64,
+   "n_unit": "patients",
+   "country": "Belgium",
+   "primary_endpoint": "Knowledge gain, anxiety, satisfaction",
+   "main_result": "Clinician-validated chatbot did not improve knowledge, anxiety or satisfaction (P>.05); 52% did not engage.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot; country inferred (verify)."
+  },
+  {
+   "pmid": "42295755",
+   "year": 2026,
+   "first_author": "Zhang",
+   "journal": "JAMA",
+   "title": "An AI-Based OCT System to Detect Diabetic Macular Edema: A Prospective Validation and Noninferiority Randomized Clinical Trial.",
+   "specialty": "Ophthalmology",
+   "condition": "Diabetic macular oedema referral",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 276,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "False-positive DME referral rate (non-inferiority)",
+   "main_result": "AI-OCT cut false-positive DME referrals (24.1% vs 69.1%; diff -45%) with 100% referral sensitivity.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Non-inferiority RCT plus silent validation; n=137 vs 139."
+  },
+  {
+   "pmid": "42498742",
+   "year": 2026,
+   "first_author": "Jia",
+   "journal": "Nat Med",
+   "title": "AI-based clinician decision support system for diagnosis of inherited retinal diseases: a multicenter, randomized trial.",
+   "specialty": "Ophthalmology",
+   "condition": "Suspected inherited retinal disease",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 300,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Top-5 genetic diagnosis accuracy",
+   "main_result": "Retina4IRD-assisted specialists had higher top-5 genotype accuracy (88.5% vs 67.3%, P<0.001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "295 analysed; multicentre."
+  },
+  {
+   "pmid": "42863478",
+   "year": 2026,
+   "first_author": "Cleland",
+   "journal": "Lancet Glob Health",
+   "title": "Artificial intelligence-supported diabetic retinopathy screening in Tanzania: a randomised controlled trial.",
+   "specialty": "Ophthalmology",
+   "condition": "Diabetic retinopathy screening",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 2378,
+   "n_unit": "patients",
+   "country": "Tanzania",
+   "primary_endpoint": "Attendance at ophthalmology clinic within 8 weeks among true referable DR",
+   "main_result": "AI point-of-screening result plus counselling increased attendance (157/437, 35.9% vs 85/467, 18.2%; OR 2.52).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 157,
+    "n_ai": 437,
+    "events_ctl": 85,
+    "n_ctl": 467,
+    "outcome": "Attendance at referral clinic within 8 weeks",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Intervention also included face-to-face counselling."
+  },
+  {
+   "pmid": "40739550",
+   "year": 2025,
+   "first_author": "Li",
+   "journal": "BMC Ophthalmol",
+   "title": "Clinical research on the application of AI-assisted computing systems in the treatment of intermittent exotropia.",
+   "specialty": "Ophthalmology/Paediatrics",
+   "condition": "Intermittent exotropia surgery",
+   "stage": "procedures",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 108,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Surgical success rate",
+   "main_result": "AI-assisted surgical dose calculation increased success rate vs traditional prism method (mean difference 8.47%, P<0.05).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI type unclear (computing system)."
+  },
+  {
+   "pmid": "40161549",
+   "year": 2025,
+   "first_author": "Lim",
+   "journal": "JAMIA Open",
+   "title": "Computer-assisted prescription of erythropoiesis-stimulating agents in patients undergoing maintenance hemodialysis: a randomized control trial for artificial intelligence model selection.",
+   "specialty": "Nephrology",
+   "condition": "Anaemia in haemodialysis (ESA dosing)",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 124,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Mean Hb (non-inferiority margin 0.25 g/dL)",
+   "main_result": "REEM-trees AI ESA prescribing non-inferior to physicians (Hb 10.8 vs 10.9 g/dL; 69.7% vs 73.5% in target).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "104 completed; country inferred (verify)."
+  },
+  {
+   "pmid": "42135463",
+   "year": 2026,
+   "first_author": "Osmanodja",
+   "journal": "NPJ Digit Med",
+   "title": "Randomized trial of electronic health record implemented AI risk prediction in kidney transplant care.",
+   "specialty": "Nephrology",
+   "condition": "Kidney transplant recipients",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 76,
+   "n_unit": "patients",
+   "country": "Germany",
+   "primary_endpoint": "Patient-reported conversations about treatment options after graft loss",
+   "main_result": "EHR ML graft-loss risk display did not increase conversations (14/36, 39% vs 16/40, 40%).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 14,
+    "n_ai": 36,
+    "events_ctl": 16,
+    "n_ctl": 40,
+    "outcome": "Conversation about options after graft loss",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Low tool uptake."
+  },
+  {
+   "pmid": "43024358",
+   "year": 2026,
+   "first_author": "Hwang",
+   "journal": "Interact J Med Res",
+   "title": "Effects of a Personalized Retrieval-Augmented Generation Chatbot on Information Needs in Patients With Chronic Kidney Disease: Mixed Methods Randomized Controlled Trial.",
+   "specialty": "Nephrology",
+   "condition": "Chronic kidney disease on dialysis",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "h2h",
+   "h2h": true,
+   "design": "parallel",
+   "n": 45,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Medication and dietary information needs",
+   "main_result": "Personalised C-RAG chatbot reduced needs vs open RAG (P=.02) but not significantly vs control.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms (C-RAG, O-RAG, control); h2h=true."
+  },
+  {
+   "pmid": "36036920",
+   "year": 2022,
+   "first_author": "Nelson",
+   "journal": "JAMA Pediatr",
+   "title": "Improving Antibiotic Stewardship for Diarrheal Disease With Probability-Based Electronic Clinical Decision Support: A Randomized Crossover Trial.",
+   "specialty": "Infectious diseases/Paediatrics",
+   "condition": "Paediatric acute diarrhoea antibiotic stewardship",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 941,
+   "n_unit": "patients",
+   "country": "Bangladesh",
+   "primary_endpoint": "Proportion prescribed antibiotics",
+   "main_result": "Probability-based eCDS (DEP) did not reduce antibiotic prescribing (RD -4.2%, 95% CI -10.7 to 1.0).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "30 physicians; crossover cluster; country inferred (verify)."
+  },
+  {
+   "pmid": "38381351",
+   "year": 2024,
+   "first_author": "Kijpaisalratana",
+   "journal": "Intern Emerg Med",
+   "title": "Real-time machine learning-assisted sepsis alert enhances the timeliness of antibiotic administration and diagnostic accuracy in emergency department patients with sepsis: a cluster-randomized trial.",
+   "specialty": "Infectious diseases/Emergency",
+   "condition": "Sepsis in ED",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 574,
+   "n_unit": "patients",
+   "country": "Thailand",
+   "primary_endpoint": "Triage-to-antibiotic time; antibiotics within 1 h",
+   "main_result": "ML sepsis alert increased antibiotics within 1 h (68.4% vs 60.1%, P=0.04); median TTA 46 vs 50 min.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Overlap with emergency medicine."
+  },
+  {
+   "pmid": "38245375",
+   "year": 2024,
+   "first_author": "Persson",
+   "journal": "J Crit Care",
+   "title": "Early prediction of sepsis in intensive care patients using the machine learning algorithm NAVOY® Sepsis, a prospective randomized clinical validation study.",
+   "specialty": "Infectious diseases/Critical care",
+   "condition": "Sepsis in ICU",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 304,
+   "n_unit": "patients",
+   "country": "Sweden",
+   "primary_endpoint": "Prognostic accuracy of sepsis prediction",
+   "main_result": "Only accuracy reported (accuracy 0.79, sens 0.80, spec 0.78); no between-arm outcome comparison in abstract.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Randomized active vs silent alerts; overlap with critical care."
+  },
+  {
+   "pmid": "38412047",
+   "year": 2024,
+   "first_author": "Volk",
+   "journal": "J Acquir Immune Defic Syndr",
+   "title": "Using Electronic Health Records to Improve HIV Preexposure Prophylaxis Care: A Randomized Trial.",
+   "specialty": "Infectious diseases/Primary care",
+   "condition": "HIV PrEP initiation",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 121,
+   "n_unit": "clinicians",
+   "country": "USA",
+   "primary_endpoint": "Initiation of PrEP care",
+   "main_result": "HIV risk model-guided EHR alerts: non-significant increase in PrEP initiation (6.0% vs 4.5%, HR 1.32).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "PCPs randomized; 5051 appointments."
+  },
+  {
+   "pmid": "40490252",
+   "year": 2025,
+   "first_author": "Scott",
+   "journal": "Pediatrics",
+   "title": "Clinical Decision Support for Septic Shock in the Emergency Department: A Cluster Randomized Trial.",
+   "specialty": "Paediatrics/Emergency",
+   "condition": "Paediatric septic shock in ED",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "stepped-wedge",
+   "n": 1331,
+   "n_unit": "encounters",
+   "country": "USA",
+   "primary_endpoint": "Antibiotic and fluid bolus within 1 h",
+   "main_result": "Predictive septic-shock CDS did not change bundle timeliness (39.0% vs 38.9%, aOR 1.07).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Design reported as cluster randomized in title; overlap emergency."
+  },
+  {
+   "pmid": "41284298",
+   "year": 2025,
+   "first_author": "Chen",
+   "journal": "JAMA Netw Open",
+   "title": "Chatbot-Delivered Real-Time Support to Improve HIV Self-Testing Rates: A Randomized Clinical Trial.",
+   "specialty": "Infectious diseases",
+   "condition": "HIV self-testing in MSM",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 531,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "HIVST uptake at 6 months (non-inferiority)",
+   "main_result": "HIVST chatbot non-inferior to human online counselling (81.2% vs 85.7%) and increased counselling receipt (91.2% vs 62.6%).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 216,
+    "n_ai": 266,
+    "events_ctl": 227,
+    "n_ctl": 265,
+    "outcome": "HIV self-testing uptake",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Comparator human online instruction/counselling."
+  },
+  {
+   "pmid": "43020100",
+   "year": 2026,
+   "first_author": "Mahfooz",
+   "journal": "Lancet Glob Health",
+   "title": "Geographical targeting of active case-finding for tuberculosis in Pakistan using artificial intelligence software (SPOT-TB): a pragmatic, stepped wedge, cluster-randomised control trial.",
+   "specialty": "Public health/TB",
+   "condition": "Tuberculosis active case-finding",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 3936,
+   "n_unit": "clusters",
+   "country": "Pakistan",
+   "primary_endpoint": "Camp positivity yield",
+   "main_result": "AI-guided camp targeting: ITT yield +7% (aRR 1.07, p=0.27); per-protocol +32% (aRR 1.32).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Screening camps as units; 269,254 screened; stepped/cluster design."
+  },
+  {
+   "pmid": "42348212",
+   "year": 2026,
+   "first_author": "Boussina",
+   "journal": "JAMA Netw Open",
+   "title": "Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence: A Cluster Randomized Trial.",
+   "specialty": "Infectious diseases",
+   "condition": "Sepsis quality (SEP-1)",
+   "stage": "monitoring",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 66,
+   "n_unit": "clinicians",
+   "country": "USA",
+   "primary_endpoint": "SEP-1 bundle compliance",
+   "main_result": "LLM abstraction feedback improved SEP-1 compliance (82.9% vs 70.1%; +13.0%, OR 2.10, P=.02).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "301 patients."
+  },
+  {
+   "pmid": "40981688",
+   "year": 2025,
+   "first_author": "Puttur",
+   "journal": "Adv Skin Wound Care",
+   "title": "A Within-Person Randomized Controlled Pilot Study to Evaluate the Ability of a Point-of-Care Artificial Intelligence-Enabled Multispectral Imaging Device to Manage Leg Ulcers in Leprosy.",
+   "specialty": "Infectious diseases/Dermatology",
+   "condition": "Leprosy plantar ulcers",
+   "stage": "treatment",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 5,
+   "n_unit": "patients",
+   "country": "India",
+   "primary_endpoint": "Wound size reduction",
+   "main_result": "AI multispectral imaging-guided debridement: 84.5% vs 73.3% wound reduction; descriptive only.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Within-person randomized pilot; n=5 patients (ulcers randomized); design within-person."
+  },
+  {
+   "pmid": "34499665",
+   "year": 2021,
+   "first_author": "MacPherson",
+   "journal": "PLoS Med",
+   "title": "Computer-aided X-ray screening for tuberculosis and HIV testing among adults with cough in Malawi (the PROSPECT study): A randomised trial and cost-effectiveness analysis.",
+   "specialty": "Public health/TB",
+   "condition": "TB and HIV in adults with cough",
+   "stage": "screening",
+   "ai_type": "CADe/CADx",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 1462,
+   "n_unit": "patients",
+   "country": "Malawi",
+   "primary_endpoint": "Undiagnosed/untreated TB and HIV at day 56; time to TB treatment",
+   "main_result": "CAD-CXR plus HIV screening sped TB treatment (HR 2.86 vs SOC; TB treated 3.0% vs 1.1%) and reduced undiagnosed HIV.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "PROSPECT 3 arms (SOC, HIV, HIV-TB with DCXR-CAD)."
+  },
+  {
+   "pmid": "38748183",
+   "year": 2025,
+   "first_author": "Burke",
+   "journal": "Clin Infect Dis",
+   "title": "Enhanced Tuberculosis Diagnosis With Computer-aided Chest X-ray and Urine Lipoarabinomannan in Adults With HIV Admitted to Hospital (CASTLE Study): A Cluster Randomized Trial.",
+   "specialty": "Infectious diseases/TB",
+   "condition": "TB in hospitalised adults with HIV",
+   "stage": "diagnosis",
+   "ai_type": "CADe/CADx",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 415,
+   "n_unit": "patients",
+   "country": "Malawi",
+   "primary_endpoint": "TB treatment initiation during admission",
+   "main_result": "CAD-CXR plus urine LAM increased TB treatment (46/207, 22.2% vs 24/208, 11.5%; RR 1.92), mainly via LAM; no mortality difference.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 46,
+    "n_ai": 207,
+    "events_ctl": 24,
+    "n_ctl": 208,
+    "outcome": "TB treatment initiation",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "CASTLE; admission days randomized; AI is part of a bundle."
+  },
+  {
+   "pmid": "33958795",
+   "year": 2021,
+   "first_author": "Yao",
+   "journal": "Nat Med",
+   "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial.",
+   "specialty": "Primary care/Cardiology",
+   "condition": "Low ejection fraction",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 120,
+   "n_unit": "clusters",
+   "country": "USA",
+   "primary_endpoint": "New diagnosis of low EF (<=50%) within 90 days",
+   "main_result": "AI-ECG alerts increased new low-EF diagnoses overall (2.1% vs 1.6%, OR 1.32, P=0.007) and among AI-positive patients (19.5% vs 14.5%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "EAGLE; 22,641 patients; overlap with cardiology block."
+  },
+  {
+   "pmid": "36713002",
+   "year": 2022,
+   "first_author": "Hill",
+   "journal": "Eur Heart J Digit Health",
+   "title": "Identification of undiagnosed atrial fibrillation using a machine learning risk-prediction algorithm and diagnostic testing (PULsE-AI) in primary care: a multi-centre randomized controlled trial in England.",
+   "specialty": "Primary care/Cardiology",
+   "condition": "Undiagnosed atrial fibrillation",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 23745,
+   "n_unit": "patients",
+   "country": "UK",
+   "primary_endpoint": "AF and related arrhythmia diagnoses in high-risk participants",
+   "main_result": "ML risk algorithm plus testing: no significant difference in AF diagnoses among high-risk participants (5.63% vs 4.93%, OR 1.15, P=0.486).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "PULsE-AI main report; overlap with cardiology block."
+  },
+  {
+   "pmid": "39546757",
+   "year": 2024,
+   "first_author": "Raldow",
+   "journal": "Am J Manag Care",
+   "title": "Proactive care management of AI-identified at-risk patients decreases preventable admissions.",
+   "specialty": "Primary care",
+   "condition": "Patients at risk of hospital admission",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "stepped-wedge",
+   "n": 48,
+   "n_unit": "clusters",
+   "country": "USA",
+   "primary_endpoint": "Potentially preventable hospital admissions and ED visits",
+   "main_result": "Proactive care management of AI-identified high-risk patients cut preventable admissions (level drop -27%); ED visits not significantly changed.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "48 clinics in pods; n=3007 high/highest-risk patients pooled."
+  },
+  {
+   "pmid": "41212562",
+   "year": 2025,
+   "first_author": "Boustani",
+   "journal": "JAMA Netw Open",
+   "title": "Digital Detection of Dementia in Primary Care: A Randomized Clinical Trial.",
+   "specialty": "Primary care/Geriatrics",
+   "condition": "Alzheimer disease and related dementias detection",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 9,
+   "n_unit": "clusters",
+   "country": "USA",
+   "primary_endpoint": "12-month incidence of ADRD diagnosis",
+   "main_result": "PDM (passive digital marker) alone did not increase diagnoses (10.3% vs 12.4%, AOR 0.84); QDRS+PDM did (15.4%, AOR 1.31).",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms; 5325 patients in 9 clinics."
+  },
+  {
+   "pmid": "41408416",
+   "year": 2026,
+   "first_author": "Simonetto",
+   "journal": "Nat Med",
+   "title": "Detection of undiagnosed liver cirrhosis via AI-enabled electrocardiogram: a pragmatic, cluster-randomized clinical trial.",
+   "specialty": "Primary care/Hepatology",
+   "condition": "Undiagnosed advanced chronic liver disease",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 98,
+   "n_unit": "clusters",
+   "country": "USA",
+   "primary_endpoint": "New diagnosis of advanced CLD within 180 days",
+   "main_result": "ECG-ML alerts increased advanced CLD detection among ECG-ML-positive patients (4.4% vs 1.1%, OR 4.37) and any fibrosis overall (1.7% vs 0.5%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "15,596 patients; 245 clinicians; overlap hepatology."
+  },
+  {
+   "pmid": "41555035",
+   "year": 2026,
+   "first_author": "Tao",
+   "journal": "Nat Med",
+   "title": "An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial.",
+   "specialty": "Primary care",
+   "condition": "Primary-to-specialist care transition",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 2069,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Physician consultation duration and care coordination",
+   "main_result": "PreA LLM chatbot reduced consultation duration 28.7% (3.14 vs 4.41 min, P<0.001) and improved communication ease vs no PreA.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms (PreA-only, PreA-human, No-PreA)."
+  },
+  {
+   "pmid": "41659358",
+   "year": 2026,
+   "first_author": "Li",
+   "journal": "Nat Health",
+   "title": "A community-codesigned LLM-powered chatbot for primary care: a randomized controlled trial.",
+   "specialty": "Primary care",
+   "condition": "Primary care consultation health awareness",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 2113,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Objective health awareness score",
+   "main_result": "LLM chatbot with e-learning before consultation improved health awareness (2.95 vs 2.34, P<0.001) vs consultation only.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "P&P Care; 11 provinces."
+  },
+  {
+   "pmid": "42185597",
+   "year": 2026,
+   "first_author": "Wong",
+   "journal": "NPJ Digit Med",
+   "title": "Motivational interviewing chatbot improves lifestyle in primary healthcare settings in a pragmatic randomised controlled trial.",
+   "specialty": "Primary care",
+   "condition": "Adults with or at risk of hypertension/diabetes (lifestyle)",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 627,
+   "n_unit": "patients",
+   "country": "Hong Kong",
+   "primary_endpoint": "Lifestyle behaviours at 12 weeks (physical activity etc.)",
+   "main_result": "MI chatbot improved physical activity (+576 MET-min/week), fruit/vegetable intake (+0.27 portions/day) vs usual care.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pragmatic in 3 PHC facilities."
+  },
+  {
+   "pmid": "42362867",
+   "year": 2026,
+   "first_author": "Agweyu",
+   "journal": "Nat Med",
+   "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial.",
+   "specialty": "Primary care",
+   "condition": "Primary care consultations in low-resource setting",
+   "stage": "treatment",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 9691,
+   "n_unit": "patients",
+   "country": "Kenya",
+   "primary_endpoint": "Expert-adjudicated treatment failure within 14 days",
+   "main_result": "LLM-assisted CDSS did not reduce treatment failure (2.2% vs 2.0%, aOR 0.77, P=0.13).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 102,
+    "n_ai": 4693,
+    "events_ctl": 94,
+    "n_ctl": 4654,
+    "outcome": "Treatment failure within 14 days",
+    "higher_is_better": false
+   },
+   "preprint": false,
+   "notes": "Clinical officers randomized across 16 facilities."
+  },
+  {
+   "pmid": "39009780",
+   "year": 2024,
+   "first_author": "Wan",
+   "journal": "Nat Med",
+   "title": "Outpatient reception via collaboration between nurses and a large language model: a randomized controlled trial.",
+   "specialty": "Primary care/Outpatient services",
+   "condition": "Outpatient reception queries",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 2164,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Patient satisfaction",
+   "main_result": "Nurse-LLM collaboration raised satisfaction (3.91 vs 3.39, P<0.001) and reduced repeated Q&R (3.2% vs 14.4%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Hospital outpatient reception; general (not specialty-specific)."
+  },
+  {
+   "pmid": "34798073",
+   "year": 2022,
+   "first_author": "Horne",
+   "journal": "Am Heart J",
+   "title": "Behavioral Nudges as Patient Decision Support for Medication Adherence: The ENCOURAGE Randomized Controlled Trial.",
+   "specialty": "Pharmacy/Cardiology",
+   "condition": "Statin adherence in coronary disease",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 182,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Statin proportion of days covered at 12 months",
+   "main_result": "AI-driven nudges increased statin PDC (0.742 vs 0.639, P=0.042); adherent 66.3% vs 50.5%.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "ENCOURAGE; overlap cardiology."
+  },
+  {
+   "pmid": "38374424",
+   "year": 2024,
+   "first_author": "Lauffenburger",
+   "journal": "NPJ Digit Med",
+   "title": "The impact of using reinforcement learning to personalize communication on medication adherence: findings from the REINFORCE trial.",
+   "specialty": "Pharmacy/Endocrinology",
+   "condition": "Medication adherence in type 2 diabetes",
+   "stage": "patient",
+   "ai_type": "RL/closed-loop",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 60,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Medication adherence (electronic pill bottles)",
+   "main_result": "RL-personalised text messages improved adjusted adherence by 13.6% (95% CI 1.7-27.1) vs no messages.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "REINFORCE."
+  },
+  {
+   "pmid": "42054932",
+   "year": 2026,
+   "first_author": "Shakarbaev",
+   "journal": "Int J Med Inform",
+   "title": "Ai-enhanced clinical decision support reduces medication errors and adverse drug events in a multicenter teaching hospital network: A prospective randomized controlled trial.",
+   "specialty": "Pharmacy",
+   "condition": "Medication errors in hospital inpatients",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 2384,
+   "n_unit": "patients",
+   "country": "Uzbekistan",
+   "primary_endpoint": "Medication error rate; ADE incidence",
+   "main_result": "AI-enhanced CDSS halved medication errors (3.47 vs 6.83/1000 patient-days) and ADEs (4.7 vs 8.9/100 admissions), both p<0.001.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "MedGuard-UZ."
+  },
+  {
+   "pmid": "37832969",
+   "year": 2023,
+   "first_author": "Huang",
+   "journal": "BMJ Open Qual",
+   "title": "Effectiveness of an artificial intelligence clinical assistant decision support system to improve the incidence of hospital-associated venous thromboembolism: a prospective, randomised controlled study.",
+   "specialty": "Pharmacy/Hospital medicine",
+   "condition": "Hospital-associated VTE prophylaxis",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 19785,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Incidence of hospital-associated VTE",
+   "main_result": "AI-CDSS reduced HA-VTE incidence by 46% and increased mechanical prophylaxis 24% (relative; counts not in abstract).",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Significance of primary not clearly stated in abstract."
+  },
+  {
+   "pmid": "33308893",
+   "year": 2021,
+   "first_author": "Ali",
+   "journal": "Am J Geriatr Psychiatry",
+   "title": "Aging and Engaging: A Pilot Randomized Controlled Trial of an Online Conversational Skills Coach for Older Adults.",
+   "specialty": "Geriatrics",
+   "condition": "Older adults with communication difficulties",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 20,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Feasibility; eye contact and facial expressivity",
+   "main_result": "Automated conversational skills coach improved eye contact and facial expressivity vs control; 90% completion.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot; automated feedback via ML-based sensing."
+  },
+  {
+   "pmid": "33907589",
+   "year": 2022,
+   "first_author": "Papadopoulos",
+   "journal": "Int J Soc Robot",
+   "title": "The CARESSES Randomised Controlled Trial: Exploring the Health-Related Impact of Culturally Competent Artificial Intelligence Embedded Into Socially Assistive Robots and Tested in Older Adult Care Homes.",
+   "specialty": "Geriatrics",
+   "condition": "Care-home residents (wellbeing)",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "UK/Japan",
+   "primary_endpoint": "SF-36, loneliness (ULS-8)",
+   "main_result": "Culturally competent AI robot improved SF-36 emotional wellbeing vs care as usual (p=.019); loneliness not significant.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "CARESSES; 3 arms; 33 completers; n randomized not in abstract."
+  },
+  {
+   "pmid": "39992794",
+   "year": 2025,
+   "first_author": "Cao",
+   "journal": "Australas J Ageing",
+   "title": "Effects of artificial intelligence and virtual reality interventions in art therapy among older people with mild cognitive impairment.",
+   "specialty": "Geriatrics",
+   "condition": "Mild cognitive impairment",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 60,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Cognitive function and mental health",
+   "main_result": "AI art therapy improved mental-health domains vs control (e.g. happiness p=.001); VR arm improved cognition.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms (AI, VR, control)."
+  },
+  {
+   "pmid": "40328575",
+   "year": 2025,
+   "first_author": "Shade",
+   "journal": "Pain Manag Nurs",
+   "title": "Interactive AI Routines for Pain Symptoms and Loneliness in Older Adults.",
+   "specialty": "Geriatrics",
+   "condition": "Pain and loneliness in older adults",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "h2h",
+   "h2h": true,
+   "design": "parallel",
+   "n": 50,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Pain interference, loneliness, depression",
+   "main_result": "Both AI voice-assistant routines reduced depression; loneliness fell significantly only with enhanced version.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Standard vs enhanced CVA; h2h=true."
+  },
+  {
+   "pmid": "41092429",
+   "year": 2025,
+   "first_author": "Netz",
+   "journal": "J Med Internet Res",
+   "title": "A Smartphone Platform for Remote Motor Fitness Assessment and AI-Generated Personalized Exercise Programs for Older Adults: Randomized Controlled Trial.",
+   "specialty": "Geriatrics",
+   "condition": "Older adults motor fitness",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 239,
+   "n_unit": "patients",
+   "country": "Israel",
+   "primary_endpoint": "Balance and strength measures",
+   "main_result": "AI-personalised exercise programs improved dynamic balance (P=.004) and arm strength vs two controls.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms; country inferred (verify)."
+  },
+  {
+   "pmid": "42131831",
+   "year": 2026,
+   "first_author": "Kim",
+   "journal": "Front Neurol",
+   "title": "AI-driven telerehabilitation for older adults with mild cognitive impairment: a randomized controlled trial.",
+   "specialty": "Geriatrics",
+   "condition": "Mild cognitive impairment",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "crossover",
+   "n": 70,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "K-MMSE2 score",
+   "main_result": "AI-driven telerehabilitation raised K-MMSE2 (median 28 vs 26, p<0.001) vs control in period 1.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "62 analysed."
+  },
+  {
+   "pmid": "42744796",
+   "year": 2026,
+   "first_author": "Sangam",
+   "journal": "J Alzheimers Dis",
+   "title": "Effects of an algorithmically enhanced personalized music-based intervention in patients with dementia.",
+   "specialty": "Geriatrics",
+   "condition": "Mild dementia",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 20,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Anxiety, depression, cognition",
+   "main_result": "Algorithmic personalised music app reduced anxiety (p=0.037) and depression (p=0.028) vs standard care; no cognition change.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot; HRV-guided personalisation; country inferred."
+  },
+  {
+   "pmid": "42950244",
+   "year": 2026,
+   "first_author": "Kim",
+   "journal": "JMIR Aging",
+   "title": "Impact of Chatbot-Based Cognitive Training on Cognitive Function and White Matter Integrity in Cognitively Unimpaired Older Adults: Randomized Controlled Trial.",
+   "specialty": "Geriatrics",
+   "condition": "Cognitively unimpaired older adults",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 72,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "White matter FA; episodic memory",
+   "main_result": "Chatbot cognitive training: less FA decline and improved PAL memory (P=.04) vs no intervention.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Country inferred."
+  },
+  {
+   "pmid": "42365771",
+   "year": 2026,
+   "first_author": "Elzeky",
+   "journal": "Geriatr Nurs",
+   "title": "Traditional nurse-led vs chatbot education for older adults in postoperative complication prevention after major visceral surgery: A randomized controlled trial.",
+   "specialty": "Geriatrics/Surgery",
+   "condition": "Older adults undergoing major abdominal surgery",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 214,
+   "n_unit": "patients",
+   "country": "Egypt",
+   "primary_endpoint": "Postoperative complications",
+   "main_result": "Chatbot education added to nurse education reduced most postoperative complications (p<0.05) and anxiety.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Overlap perioperative; country inferred (verify)."
+  },
+  {
+   "pmid": "42854247",
+   "year": 2026,
+   "first_author": "Scharp",
+   "journal": "Anesth Analg",
+   "title": "Artificial Intelligence-Driven Clinical Decision Support for Postoperative Delirium Prevention: A Pragmatic Randomized Controlled Trial.",
+   "specialty": "Geriatrics/Anaesthesia",
+   "condition": "Postoperative delirium in cognitively impaired patients",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 7294,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Postoperative delirium incidence",
+   "main_result": "AI-driven CDS did not reduce delirium (35.1% vs 32.7%, P=.37).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 225,
+    "n_ai": 641,
+    "events_ctl": 201,
+    "n_ctl": 614,
+    "outcome": "Postoperative delirium",
+    "higher_is_better": false
+   },
+   "preprint": false,
+   "notes": "Only 1255 assessed for delirium; overlap anaesthesia."
+  },
+  {
+   "pmid": "40456279",
+   "year": 2025,
+   "first_author": "Jiang",
+   "journal": "J Am Med Dir Assoc",
+   "title": "Effectiveness of an Artificial Intelligence-Infused SinDance Exergame for Enhancing Physical Functions and Well-Being in Older Adults: A Pilot Randomized Controlled Trial.",
+   "specialty": "Geriatrics",
+   "condition": "Community-dwelling older adults",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "Singapore",
+   "primary_endpoint": "Physical function and well-being",
+   "main_result": "No abstract available; results not extractable from PubMed record.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI-infused SinDance exergame pilot RCT; 38830599 is the development/pilot companion report."
+  },
+  {
+   "pmid": "41644333",
+   "year": 2026,
+   "first_author": "Cheng",
+   "journal": "Am J Geriatr Psychiatry",
+   "title": "Intervention Without Borders - an Automated Self-Guided AI-Enhanced Psychoeducation Intervention for Dementia Caregivers: Parallel-Group Randomized Waitlist-Controlled Trial.",
+   "specialty": "Geriatrics",
+   "condition": "Dementia family caregivers",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 274,
+   "n_unit": "patients",
+   "country": "International (43 countries)",
+   "primary_endpoint": "Caregiver depression, burden",
+   "main_result": "Automated AI-enhanced psychoeducation (PDC30) reduced depression (d=-0.37) and burden (d=-0.34) vs waitlist at 1 month.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Waitlist control; overlap psychiatry."
+  },
+  {
+   "pmid": "42607666",
+   "year": 2026,
+   "first_author": "Wan",
+   "journal": "Med",
+   "title": "A bimodal large language model reduces misalignment in patient education: A double-blinded randomized trial.",
+   "specialty": "Multispecialty",
+   "condition": "Patient education across six departments",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "h2h",
+   "h2h": true,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Emotional-semantic alignment and patient-education outcomes",
+   "main_result": "Bimodal LLM (Dolphin) improved suggestion acceptance (76.1% vs 58.9%) and reduced 7-day recontact (12.9% vs 22.9%) vs text-only LLM.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "h2h=true; n not in abstract."
+  },
+  {
+   "pmid": "37247873",
+   "year": 2023,
+   "first_author": "Kobayashi",
+   "journal": "BMJ Glob Health",
+   "title": "Effect of a mobile app chatbot and an interactive small-group webinar on COVID-19 vaccine intention and confidence in Japan: a randomised controlled trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "COVID-19 vaccine intention",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 1158,
+   "n_unit": "patients",
+   "country": "Japan",
+   "primary_endpoint": "Change in vaccine intention",
+   "main_result": "Chatbot did not increase vaccine intention vs control (15.4% vs 18.5% improved; OR 0.8, p=0.33).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms (control, chatbot, webinar), 386 each."
+  },
+  {
+   "pmid": "39424963",
+   "year": 2024,
+   "first_author": "Brown",
+   "journal": "Nat Hum Behav",
+   "title": "A behaviourally informed chatbot increases vaccination rates in Argentina more than a one-way reminder.",
+   "specialty": "Public health/Vaccination",
+   "condition": "COVID-19 vaccination uptake",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 249705,
+   "n_unit": "patients",
+   "country": "Argentina",
+   "primary_endpoint": "COVID-19 vaccine uptake (Ministry records)",
+   "main_result": "Behaviourally informed WhatsApp chatbot increased uptake by 1.6 pp vs control and 1.0 pp vs one-way reminder.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Chatbot likely scripted (AI degree unclear); verify."
+  },
+  {
+   "pmid": "40195450",
+   "year": 2025,
+   "first_author": "Hou",
+   "journal": "Nat Med",
+   "title": "A vaccine chatbot intervention for parents to improve HPV vaccination uptake among middle school girls: a cluster randomized trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "HPV vaccination of middle-school girls",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 180,
+   "n_unit": "clusters",
+   "country": "China",
+   "primary_endpoint": "HPV vaccine receipt or appointment",
+   "main_result": "Parent-facing chatbot increased HPV vaccination/appointments (7.1% vs 1.8%, P<0.001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "2671 parents in 180 classes."
+  },
+  {
+   "pmid": "40779743",
+   "year": 2025,
+   "first_author": "Li",
+   "journal": "J Med Internet Res",
+   "title": "Effects of a Theory- and Evidence-Based, Motivational Interviewing-Oriented Artificial Intelligence Digital Assistant on Vaccine Attitudes: A Randomized Controlled Trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "COVID-19 vaccine hesitancy",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 177,
+   "n_unit": "patients",
+   "country": "Hong Kong",
+   "primary_endpoint": "Vaccine hesitancy",
+   "main_result": "MI-oriented AI assistant: no significant effect on hesitancy; improved readiness (P=.04), confidence (P=.02), trust (P=.04).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "40776315 is a duplicate conference report of this trial."
+  },
+  {
+   "pmid": "40931090",
+   "year": 2026,
+   "first_author": "Baudouin",
+   "journal": "Nat Hum Behav",
+   "title": "Interventions to reduce vaccine hesitancy among adolescents: a cluster-randomized trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "Adolescent vaccine attitudes",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "cluster",
+   "n": 399,
+   "n_unit": "clusters",
+   "country": "France",
+   "primary_endpoint": "Attitudes towards vaccination",
+   "main_result": "Chatbot improved adolescents' vaccine attitudes (beta 0.063, P=0.039) vs standard curriculum.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "8589 pupils in 399 schools; 3 arms incl. pedagogical activities."
+  },
+  {
+   "pmid": "41060654",
+   "year": 2025,
+   "first_author": "Wang",
+   "journal": "JAMA Netw Open",
+   "title": "A Hybrid Chatbot to Promote Pneumococcal Vaccination Among Older Adults: A Randomized Clinical Trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "Pneumococcal vaccination in older adults",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 374,
+   "n_unit": "patients",
+   "country": "Hong Kong",
+   "primary_endpoint": "Validated PV uptake at 12 months",
+   "main_result": "Hybrid NLP chatbot with stage-of-change tailoring increased PV uptake vs chatbot-delivered standard video (29.4% vs 18.7%, P=.01).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Comparator received standard video link via chatbot (non-NLP)."
+  },
+  {
+   "pmid": "42258213",
+   "year": 2026,
+   "first_author": "Sehgal",
+   "journal": "JAMA Netw Open",
+   "title": "Large Language Model Chatbot Conversations vs Public Health Materials and Parental HPV Vaccination Intentions: A Randomized Clinical Trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "Parental HPV vaccination intention",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 1297,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Immediate HPV vaccination intent",
+   "main_result": "LLM chatbots increased immediate intent vs no intervention (d=0.48 and 0.33) but not more than public health materials; no effect at 45 days or on uptake.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Online parents; 4 arms."
+  },
+  {
+   "pmid": "42804696",
+   "year": 2026,
+   "first_author": "Kobayashi",
+   "journal": "JAMA Netw Open",
+   "title": "AI Chatbot Use for Human Papillomavirus Vaccine Literacy in Japan: A Randomized Clinical Trial.",
+   "specialty": "Public health/Vaccination",
+   "condition": "HPV vaccine literacy",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 848,
+   "n_unit": "patients",
+   "country": "Japan",
+   "primary_endpoint": "HPV vaccine literacy score",
+   "main_result": "AI chatbot raised literacy vs leaflet immediately (adjusted diff 0.30 on 0-7 scale, P<.001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Leaflet comparator."
+  },
+  {
+   "pmid": "42834081",
+   "year": 2026,
+   "first_author": "Rosenbaum",
+   "journal": "Nat Hum Behav",
+   "title": "Algorithm-assisted personalized risk communication to encourage flu vaccination in the USA: three randomized field trials.",
+   "specialty": "Public health/Vaccination",
+   "condition": "Influenza vaccination in high-risk patients",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Influenza vaccination",
+   "main_result": "ML-identified high-risk patients told of their risk had 1.1-1.4 pp higher vaccination than reminders and 1.7-3.5 pp higher than no message.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Three randomized field trials; n not in abstract."
+  },
+  {
+   "pmid": "42692370",
+   "year": 2027,
+   "first_author": "Schlicht",
+   "journal": "Appetite",
+   "title": "The effect of AI-based linguistically tailored health messages on plant-based lunch choices of adolescents: A randomised controlled trial.",
+   "specialty": "Public health/Paediatrics",
+   "condition": "Adolescent plant-based lunch choice",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 587,
+   "n_unit": "patients",
+   "country": "UK/Ireland",
+   "primary_endpoint": "Choice of plant-based lunch",
+   "main_result": "LLM linguistically tailored messages increased plant-based choices vs passive control, but no more than non-tailored messages.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "4 arms; AI-specific contrast (tailored vs non-tailored) null."
+  },
+  {
+   "pmid": "32861271",
+   "year": 2020,
+   "first_author": "Pavel",
+   "journal": "Lancet Child Adolesc Health",
+   "title": "A machine-learning algorithm for neonatal seizure recognition: a multicentre, randomised, controlled trial.",
+   "specialty": "Paediatrics/Neonatology",
+   "condition": "Neonatal seizures",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 264,
+   "n_unit": "patients",
+   "country": "Ireland/Netherlands/Sweden/UK",
+   "primary_endpoint": "Clinician diagnostic accuracy for neonates with seizures",
+   "main_result": "ANSeR did not improve detection of neonates with seizures (sensitivity 81.3% vs 89.5%) but improved recognition of seizure hours.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Primary outcome diagnostic accuracy."
+  },
+  {
+   "pmid": "38618548",
+   "year": 2023,
+   "first_author": "Zahid",
+   "journal": "BMJ Nutr Prev Health",
+   "title": "Improving nutritional status of children using artificial intelligence-based mobile application postsurgery: randomised controlled trial.",
+   "specialty": "Paediatrics",
+   "condition": "Child nutrition after surgery",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "Pakistan",
+   "primary_endpoint": "Weight and nutritional intake at 8 weeks",
+   "main_result": "AI nutrition app: weight 17.1 vs 16.5 kg and similar intake vs usual care; slight increase in both groups.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "n not in abstract; significance not reported."
+  },
+  {
+   "pmid": "38875292",
+   "year": 2024,
+   "first_author": "Bjerregaard",
+   "journal": "PLoS Med",
+   "title": "An SMS chatbot digital educational program to increase healthy eating behaviors in adolescence: A multifactorial randomized controlled trial among 7,890 participants in the Danish National Birth Cohort.",
+   "specialty": "Paediatrics/Public health",
+   "condition": "Adolescent healthy eating",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "factorial",
+   "n": 7890,
+   "n_unit": "patients",
+   "country": "Denmark",
+   "primary_endpoint": "BMI z-score and mini-HEI",
+   "main_result": "SMS chatbot education program had no ITT effect on dietary habits or weight trajectory.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Factorial; AI degree of SMS chatbot unclear."
+  },
+  {
+   "pmid": "28341515",
+   "year": 2017,
+   "first_author": "INFANT Collaborative Group",
+   "journal": "Lancet",
+   "title": "Computerised interpretation of fetal heart rate during labour (INFANT): a randomised controlled trial.",
+   "specialty": "Obstetrics",
+   "condition": "Intrapartum fetal monitoring (CTG)",
+   "stage": "monitoring",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 47062,
+   "n_unit": "patients",
+   "country": "UK/Ireland",
+   "primary_endpoint": "Poor neonatal outcome",
+   "main_result": "Computerised CTG interpretation did not improve neonatal outcome (172 [0.7%] vs 171 [0.7%]; aRR 1.01).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "INFANT; first author group (INFANT Collaborative Group); computerised expert-system interpretation, borderline AI."
+  },
+  {
+   "pmid": "39122964",
+   "year": 2024,
+   "first_author": "Illingworth",
+   "journal": "Nat Med",
+   "title": "Deep learning versus manual morphology-based embryo selection in IVF: a randomized, double-blind noninferiority trial.",
+   "specialty": "Fertility",
+   "condition": "IVF embryo selection",
+   "stage": "procedures",
+   "ai_type": "DL imaging",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": 1066,
+   "n_unit": "patients",
+   "country": "Australia/Europe (multinational)",
+   "primary_endpoint": "Clinical pregnancy rate (non-inferiority, margin 5%)",
+   "main_result": "Deep learning iDAScore failed to show non-inferiority to morphology (46.5% vs 48.2%; RD -1.7%, 95% CI -7.7 to 4.3).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 248,
+    "n_ai": 533,
+    "events_ctl": 257,
+    "n_ctl": 533,
+    "outcome": "Clinical pregnancy",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Non-inferiority not demonstrated."
+  },
+  {
+   "pmid": "39223284",
+   "year": 2024,
+   "first_author": "Adedinsewo",
+   "journal": "Nat Med",
+   "title": "Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial.",
+   "specialty": "Obstetrics/Cardiology",
+   "condition": "Peripartum cardiomyopathy (LVSD)",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 1232,
+   "n_unit": "patients",
+   "country": "Nigeria",
+   "primary_endpoint": "Identification of LVSD",
+   "main_result": "AI digital stethoscope doubled LVSD detection (24/587 vs 12/608, OR 2.12, P=0.032); 12-lead AI-ECG not significant (OR 1.75).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Overlap cardiology; ai_type AI-ECG/stethoscope."
+  },
+  {
+   "pmid": "39305680",
+   "year": 2024,
+   "first_author": "Chua",
+   "journal": "Int J Nurs Stud",
+   "title": "The effectiveness of Parentbot - a digital healthcare assistant - on parenting outcomes: A randomized controlled trial.",
+   "specialty": "Obstetrics/Paediatrics",
+   "condition": "Perinatal parenting",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 236,
+   "n_unit": "patients",
+   "country": "Singapore",
+   "primary_endpoint": "Parenting self-efficacy",
+   "main_result": "Parentbot raised parenting self-efficacy at 1 month (MD 1.22, p=0.04) and lowered maternal anxiety at 3 months.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "118 couples randomized; 40245395 is secondary analysis."
+  },
+  {
+   "pmid": "39642634",
+   "year": 2025,
+   "first_author": "Su",
+   "journal": "Patient Educ Couns",
+   "title": "Chatbot for patient education for prenatal aneuploidy testing: A multicenter randomized controlled trial.",
+   "specialty": "Obstetrics",
+   "condition": "Prenatal aneuploidy testing education",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 258,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Knowledge gain",
+   "main_result": "Chatbot increased knowledge gain (+4.1 vs +1.9 correct answers, p<0.001); satisfaction similar.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Country inferred (verify)."
+  },
+  {
+   "pmid": "42932589",
+   "year": 2025,
+   "first_author": "Day",
+   "journal": "NEJM AI",
+   "title": "AI to Assist in the Fetal Anomaly Ultrasound Scan: A Randomized Controlled Trial.",
+   "specialty": "Obstetrics",
+   "condition": "Fetal anomaly ultrasound scan",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 78,
+   "n_unit": "patients",
+   "country": "UK",
+   "primary_endpoint": "Diagnostic performance, scan duration, cognitive load",
+   "main_result": "AI-assisted scans: sensitivity 88.9% vs 81.5% (NS), shorter (11.4 vs 19.7 min) and lower cognitive load.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "58 sonographers; 26 fetuses with CHD; country inferred."
+  },
+  {
+   "pmid": "42981095",
+   "year": 2026,
+   "first_author": "Norell",
+   "journal": "JAMA Netw Open",
+   "title": "Generative Artificial Intelligence and Maternal Health Outcomes in Pregnant and Postpartum Individuals: A Randomized Clinical Trial.",
+   "specialty": "Obstetrics",
+   "condition": "Pregnant and postpartum maternal health",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 400,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Anxiety and depression at 12 months",
+   "main_result": "Generative AI maternal chatbot did not change anxiety (MD 0.10) or depression (MD -0.23).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Rosie generative chatbot."
+  },
+  {
+   "pmid": "42954061",
+   "year": 2026,
+   "first_author": "Norell",
+   "journal": "JMIR Form Res",
+   "title": "Rosie en Español, a Chatbot-Delivered Intervention for Spanish-Speaking, US-Based Latina Mothers: Pilot Randomized Controlled Trial.",
+   "specialty": "Obstetrics",
+   "condition": "Perinatal mental health in Latina mothers",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 30,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Feasibility; anxiety, stress, depression",
+   "main_result": "Pilot: within-group reductions in anxiety and stress with Rosie; no between-group depression difference.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot; comparator book club."
+  },
+  {
+   "pmid": "38214963",
+   "year": 2024,
+   "first_author": "Nguyen",
+   "journal": "JMIR Form Res",
+   "title": "Rosie, a Health Education Question-and-Answer Chatbot for New Mothers: Randomized Pilot Study.",
+   "specialty": "Obstetrics/Paediatrics",
+   "condition": "New mothers health information",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 31,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Feasibility and acceptability",
+   "main_result": "Rosie Q&A chatbot feasible (87% used daily/weekly); depression declined in both groups.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot."
+  },
+  {
+   "pmid": "37560011",
+   "year": 2023,
+   "first_author": "Suharwardy",
+   "journal": "AJOG Glob Rep",
+   "title": "Feasibility and impact of a mental health chatbot on postpartum mental health: a randomized controlled trial.",
+   "specialty": "Obstetrics",
+   "condition": "Postpartum mental health",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 192,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Feasibility; PHQ-9, EPDS, GAD-7 change",
+   "main_result": "Woebot chatbot: greater PHQ-9 decrease (1.32 vs 0.13) but no EPDS/GAD-7 difference vs usual care.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "152 analysed; overlap psychiatry."
+  },
+  {
+   "pmid": "41923223",
+   "year": 2026,
+   "first_author": "Mutlu Sütcüoğlu",
+   "journal": "BMC Pregnancy Childbirth",
+   "title": "The impact of ChatGPT on preoperative anxiety and postoperative depression in cesarean section: a prospective randomized trial.",
+   "specialty": "Obstetrics",
+   "condition": "Elective caesarean section anxiety",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 300,
+   "n_unit": "patients",
+   "country": "Turkey",
+   "primary_endpoint": "Preoperative anxiety (STAI) and postpartum depression",
+   "main_result": "ChatGPT plus physician consultation lowered preoperative anxiety (median 24 vs 30, p=0.012); no EPDS difference.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Country inferred (verify)."
+  },
+  {
+   "pmid": "42425711",
+   "year": 2026,
+   "first_author": "Wood",
+   "journal": "Urogynecology (Phila)",
+   "title": "Chatbot Use by Patients Seeking Urogynecologic Consultation: A Randomized Trial.",
+   "specialty": "Gynaecology",
+   "condition": "Urogynaecology consultation",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 125,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Decisional conflict",
+   "main_result": "ChatGPT-4o use before/after visit did not change decisional conflict (P=0.691) vs usual care.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3 arms; country inferred."
+  },
+  {
+   "pmid": "33039321",
+   "year": 2020,
+   "first_author": "Maeda",
+   "journal": "Reprod Biomed Online",
+   "title": "Promoting fertility awareness and preconception health using a chatbot: a randomized controlled trial.",
+   "specialty": "Fertility/Public health",
+   "condition": "Fertility awareness and preconception health",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 927,
+   "n_unit": "patients",
+   "country": "Japan",
+   "primary_endpoint": "Fertility knowledge, intentions, anxiety",
+   "main_result": "Chatbot increased knowledge (+9.1) vs no-info control but less than document (+14.9); lowered anxiety vs both controls.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Online panel; 3 arms; chatbot may be scripted."
+  },
+  {
+   "pmid": "38880206",
+   "year": 2024,
+   "first_author": "Lewkowitz",
+   "journal": "Am J Obstet Gynecol",
+   "title": "A pilot randomized trial of automatic, artificial intelligence-based vs manual, electronic medical record-based remote postpartum blood pressure monitoring.",
+   "specialty": "Obstetrics",
+   "condition": "Postpartum hypertension remote BP monitoring",
+   "stage": "monitoring",
+   "ai_type": "other",
+   "comparison": "replace",
+   "h2h": false,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Not available",
+   "main_result": "No abstract available in PubMed; results not extractable.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot RCT, AI-based automatic vs manual EMR-based BP monitoring."
+  },
+  {
+   "pmid": "34339438",
+   "year": 2021,
+   "first_author": "Seol",
+   "journal": "PLoS One",
+   "title": "Artificial intelligence-assisted clinical decision support for childhood asthma management: A randomized clinical trial.",
+   "specialty": "Paediatrics",
+   "condition": "Childhood asthma management",
+   "stage": "treatment",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 184,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Asthma exacerbation frequency",
+   "main_result": "A-GPS AI-CDS did not reduce exacerbations (12% vs 15%, OR 0.82, P=0.626) but cut EHR review time.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "ML/NLP EHR extraction."
+  },
+  {
+   "pmid": "34581608",
+   "year": 2021,
+   "first_author": "Eng",
+   "journal": "Radiology",
+   "title": "Artificial Intelligence Algorithm Improves Radiologist Performance in Skeletal Age Assessment: A Prospective Multicenter Randomized Controlled Trial.",
+   "specialty": "Paediatrics/Radiology",
+   "condition": "Skeletal age assessment",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": null,
+   "n_unit": "encounters",
+   "country": "USA",
+   "primary_endpoint": "Mean absolute difference from expert reference",
+   "main_result": "AI-assisted radiologists had lower error (5.36 vs 5.95 months, P=.04) and faster reads (102 vs 142 s).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "93 radiologists, 6 centres; examinations randomized; overlap radiology."
+  },
+  {
+   "pmid": "36034568",
+   "year": 2022,
+   "first_author": "Li",
+   "journal": "Front Pediatr",
+   "title": "Using artificial intelligence to reduce queuing time and improve satisfaction in pediatric outpatient service: A randomized clinical trial.",
+   "specialty": "Paediatrics",
+   "condition": "Paediatric outpatient visit workflow",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 740,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Queuing time and satisfaction",
+   "main_result": "Smart-doctor AI program cut median queuing time (8.78 vs 21.81 min, p<0.01) and raised satisfaction 17.5%.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "626 analysed."
+  },
+  {
+   "pmid": "40220590",
+   "year": 2025,
+   "first_author": "Demirci",
+   "journal": "Res Dev Disabil",
+   "title": "Artificial intelligence-supported occupational therapy program on handwriting skills in children at risk for developmental coordination disorder: Randomized controlled trial.",
+   "specialty": "Paediatrics/Rehabilitation",
+   "condition": "Developmental coordination disorder (handwriting)",
+   "stage": "treatment",
+   "ai_type": "other",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 42,
+   "n_unit": "patients",
+   "country": "Turkey",
+   "primary_endpoint": "Handwriting (MHA) scores",
+   "main_result": "AI-supported OT improved all handwriting subdomains vs control (p<0.05).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Country inferred (verify)."
+  },
+  {
+   "pmid": "41093023",
+   "year": 2025,
+   "first_author": "Xu",
+   "journal": "Complement Ther Med",
+   "title": "AI-assisted drawing therapy for children with ADHD: A randomised controlled trial.",
+   "specialty": "Paediatrics/Psychiatry",
+   "condition": "ADHD in children",
+   "stage": "treatment",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 41,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "ADHD core symptoms",
+   "main_result": "AI-assisted drawing therapy improved inattention more (p=0.035) but oppositional behaviour less (p=0.010) than traditional drawing.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Overlap psychiatry."
+  },
+  {
+   "pmid": "41436907",
+   "year": 2026,
+   "first_author": "Sibley",
+   "journal": "Prev Sci",
+   "title": "Improving Community-Based Care for Adolescents with ADHD: a Randomized Controlled Trial of Artificial Intelligence-Assisted Fidelity Supports.",
+   "specialty": "Paediatrics/Psychiatry",
+   "condition": "Adolescent ADHD therapy fidelity",
+   "stage": "treatment",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 51,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Therapist implementation (efficiency, MI quality)",
+   "main_result": "AI-assisted support improved delivery efficiency but MI quality declined vs standard support.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "23 therapists; overlap psychiatry."
+  },
+  {
+   "pmid": "42289524",
+   "year": 2026,
+   "first_author": "Lee",
+   "journal": "Sci Rep",
+   "title": "Physical therapy using digital therapeutics in infants with congenital muscular torticollis: a pilot study.",
+   "specialty": "Paediatrics/Rehabilitation",
+   "condition": "Congenital muscular torticollis",
+   "stage": "treatment",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 14,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Feasibility (recruitment, completion, adherence)",
+   "main_result": "AI motion-analysis DTx feasible with higher adherence; completion 57.1% in both groups.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot."
+  },
+  {
+   "pmid": "39565505",
+   "year": 2024,
+   "first_author": "Wang",
+   "journal": "Curr Med Sci",
+   "title": "Wearable EEG Neurofeedback Based-on Machine Learning Algorithms for Children with Autism: A Randomized, Placebo-controlled Study.",
+   "specialty": "Paediatrics/Psychiatry",
+   "condition": "Autism spectrum disorder",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 60,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Behavioural/developmental domains",
+   "main_result": "ML-based wearable EEG neurofeedback improved expressive language (P=0.013) and joint attention (P=0.003) more than placebo.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Overlap psychiatry/neurology."
+  },
+  {
+   "pmid": "43001198",
+   "year": 2026,
+   "first_author": "Zhang",
+   "journal": "EClinicalMedicine",
+   "title": "An explainable artificial intelligence system for prognostic assessment and decision support in diabetic foot ulcer care: a multicentre derivation and validation study with prospective randomised evaluation.",
+   "specialty": "Endocrinology",
+   "condition": "Diabetic foot ulcer",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "h2h": false,
+   "design": "parallel",
+   "n": 202,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Overall quality score of final clinical recommendation",
+   "main_result": "AI-assisted decision-making improved recommendation quality score vs usual care (mean difference 1.30, 95% CI 1.08-1.52, p<0.0001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "RCT embedded in model development/validation paper; 200 analysed."
+  }
+ ],
+ "excluded": [
+  {
+   "pmid": "23208165",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "32875505",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "35258444",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "37042682",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "38110580",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "38168832",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "41520774",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "41845258",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "39408035",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "41697460",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "32712674",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "36064438",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "31727580",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "37964232",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "37695585",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "40864466",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "42886484",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "40658392",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "31910877",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "42879770",
+   "reason": "rule-based, not ML"
+  },
+  {
+   "pmid": "21864846",
+   "reason": "regression-based index (HeRO), not ML"
+  },
+  {
+   "pmid": "32650771",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "33274726",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "35428315",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "36767667",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "37389935",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "37434126",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "38950987",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "38991950",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "39163591",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "39581736",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40421363",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40542370",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41118165",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41173185",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41343777",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41773693",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42156180",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42172625",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42348754",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42372256",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42406913",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42569307",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42855255",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42889141",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40900711",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40485940",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40540737",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40812802",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41638733",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42081274",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42790916",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42824878",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42945991",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "43025950",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41453519",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "36561922",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "38349734",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40547124",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41332826",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41348456",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41835430",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41974444",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42008466",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42901589",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42934631",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42985212",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "43099648",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41268965",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "38212837",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "36810168",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "40645623",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "41287809",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "42152022",
+   "reason": "protocol without results"
+  },
+  {
+   "pmid": "32701397",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "33902485",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "35583845",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "37209529",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "37872536",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "33775047",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "42483415",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "41290453",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "40986161",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "42471694",
+   "reason": "retrospective/model development"
+  },
+  {
+   "pmid": "34643944",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "36629330",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "36333015",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "39372467",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "39865552",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "35834373",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "36656578",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "39305031",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "40592849",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "40245395",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "41139424",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "41925437",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "29437032",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "30461166",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "32796054",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "39634180",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "38166641",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "40622715",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "41182169",
+   "reason": "secondary analysis of included/other trial"
+  },
+  {
+   "pmid": "32143630",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "36754066",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "39888668",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "41289576",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "41372053",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "42932578",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "42771885",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "42502668",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "38873307",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "37833395",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "42684269",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "42315888",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "40249341",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "40403297",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "40532180",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "42919730",
+   "reason": "vignette/simulation/reader study"
+  },
+  {
+   "pmid": "41440730",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "41746877",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "42824389",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "40778496",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "40846450",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "41214732",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "41944102",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "38787032",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "40921067",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "43053013",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "34290310",
+   "reason": "not randomized"
+  },
+  {
+   "pmid": "39097566",
+   "reason": "single-arm"
+  },
+  {
+   "pmid": "37710000",
+   "reason": "single-arm"
+  },
+  {
+   "pmid": "35609488",
+   "reason": "diagnostic accuracy study"
+  },
+  {
+   "pmid": "41133975",
+   "reason": "diagnostic accuracy study"
+  },
+  {
+   "pmid": "42114455",
+   "reason": "diagnostic accuracy study"
+  },
+  {
+   "pmid": "41857844",
+   "reason": "diagnostic accuracy study"
+  },
+  {
+   "pmid": "42204606",
+   "reason": "diagnostic accuracy study"
+  },
+  {
+   "pmid": "38746516",
+   "reason": "interim analysis"
+  },
+  {
+   "pmid": "41424155",
+   "reason": "randomized element not the AI tool"
+  },
+  {
+   "pmid": "41248462",
+   "reason": "randomized element not the AI tool"
+  },
+  {
+   "pmid": "38817706",
+   "reason": "randomized element not the AI tool"
+  },
+  {
+   "pmid": "42756258",
+   "reason": "randomized element not the AI tool"
+  },
+  {
+   "pmid": "36877563",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "39621340",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "39841995",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "40032084",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "40119442",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "40203301",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "40947579",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "42606901",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "36011588",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "37960913",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "41390484",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "39908538",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "41557345",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "42335182",
+   "reason": "no AI in intervention"
+  },
+  {
+   "pmid": "40086038",
+   "reason": "online experiment/AI-authored static content"
+  },
+  {
+   "pmid": "43118552",
+   "reason": "online experiment/AI-authored static content"
+  },
+  {
+   "pmid": "34956568",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "35126629",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "35984607",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "40510888",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "41252763",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "39908543",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "41380778",
+   "reason": "AI component unclear"
+  },
+  {
+   "pmid": "34978662",
+   "reason": "validation without AI vs no-AI comparison"
+  },
+  {
+   "pmid": "26590418",
+   "reason": "within-person proof of concept"
+  },
+  {
+   "pmid": "30580224",
+   "reason": "time-lapse scoring algorithm, not ML"
+  },
+  {
+   "pmid": "35143661",
+   "reason": "time-lapse scoring algorithm, not ML"
+  },
+  {
+   "pmid": "41488135",
+   "reason": "standard closed-loop (MPC/PID), not ML"
+  },
+  {
+   "pmid": "36631592",
+   "reason": "standard closed-loop (MPC/PID), not ML"
+  },
+  {
+   "pmid": "34580055",
+   "reason": "standard closed-loop (MPC/PID), not ML"
+  },
+  {
+   "pmid": "36170500",
+   "reason": "standard closed-loop (MPC/PID), not ML"
+  },
+  {
+   "pmid": "39289903",
+   "reason": "training/education trial of clinicians"
+  },
+  {
+   "pmid": "39696216",
+   "reason": "training/education trial of clinicians"
+  },
+  {
+   "pmid": "40776315",
+   "reason": "duplicate report of included trial"
+  },
+  {
+   "pmid": "38830599",
+   "reason": "duplicate report of included trial"
+  },
+  {
+   "pmid": "35727801",
+   "reason": "non-clinical (coaching/workplace)"
+  },
+  {
+   "pmid": "40175738",
+   "reason": "eligible but outside block (ward EWS)"
+  },
+  {
+   "pmid": "40829121",
+   "reason": "eligible but outside block (cardiology)"
+  },
+  {
+   "pmid": "42936621",
+   "reason": "eligible but outside block (cardiology)"
+  },
+  {
+   "pmid": "40611485",
+   "reason": "eligible but outside block (cardiology)"
+  },
+  {
+   "pmid": "42550966",
+   "reason": "eligible but outside block (cardiology)"
+  },
+  {
+   "pmid": "40875536",
+   "reason": "eligible but outside block (psychiatry)"
+  },
+  {
+   "pmid": "30883164",
+   "reason": "eligible but outside block (psychiatry)"
+  },
+  {
+   "pmid": "39798259",
+   "reason": "eligible but outside block (psychiatry)"
+  },
+  {
+   "pmid": "42950365",
+   "reason": "eligible but outside block (psychiatry)"
+  },
+  {
+   "pmid": "34656656",
+   "reason": "eligible but outside block (dental)"
+  },
+  {
+   "pmid": "42334822",
+   "reason": "eligible but outside block (dental)"
+  },
+  {
+   "pmid": "40592476",
+   "reason": "eligible but outside block (GI endoscopy quality)"
+  },
+  {
+   "pmid": "36788769",
+   "reason": "eligible but outside block (radiology/ED)"
+  },
+  {
+   "pmid": "38814681",
+   "reason": "eligible but outside block"
+  },
+  {
+   "pmid": "35274362",
+   "reason": "eligible but outside block"
+  },
+  {
+   "pmid": "35183414",
+   "reason": "eligible but outside block"
+  },
+  {
+   "pmid": "35939288",
+   "reason": "eligible but outside block"
+  },
+  {
+   "pmid": "34559054",
+   "reason": "eligible but outside block"
+  },
+  {
+   "pmid": "41697048",
+   "reason": "eligible but outside block"
+  },
+  {
+   "pmid": "42950882",
+   "reason": "online attribution experiment"
+  },
+  {
+   "pmid": "43078241",
+   "reason": "education-only trial on students"
+  },
+  {
+   "pmid": "42852079",
+   "reason": "education-only trial on students"
+  },
+  {
+   "pmid": "42400943",
+   "reason": "eligible but outside block (dental)"
+  },
+  {
+   "pmid": "42932681",
+   "reason": "vignette/simulation/reader study"
+  }
+ ],
+ "out_of_scope": [
+  {
+   "pmid": "35863686",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38235741",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38395537",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41548723",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41854124",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41866135",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "42462747",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "34477306",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "35304117",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "32968933",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "34187845",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "36509103",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "36686571",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "37536635",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "37639723",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38290758",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38305278",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38331204",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39033774",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39455850",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39814659",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39860586",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39153491",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "40018072",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "37952555",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38630847",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39317205",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "37541274",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39904652",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "38977914",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "35183551",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "40136310",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39732344",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "34811957",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41620232",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41848489",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41876649",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41634037",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "42842248",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41173494",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41349543",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "42360803",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41686238",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "42447478",
+   "reason": "colonoscopy/adenoma detection"
+  },
+  {
+   "pmid": "41647953",
+   "reason": "colonoscopy/adenoma detection"
+  },
+  {
+   "pmid": "41922731",
+   "reason": "colonoscopy/adenoma detection"
+  },
+  {
+   "pmid": "36749213",
+   "reason": "lung nodule screening"
+  },
+  {
+   "pmid": "39920508",
+   "reason": "thyroid nodule malignancy"
+  },
+  {
+   "pmid": "42086920",
+   "reason": "cervical precancer cytology"
+  },
+  {
+   "pmid": "41746691",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "43112038",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "38619840",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "40672471",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "40675605",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "41497288",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "41625485",
+   "reason": "AI scribe/documentation"
+  },
+  {
+   "pmid": "42733550",
+   "reason": "AI scribe/documentation"
+  }
+ ]
+}

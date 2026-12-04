@@ -1,0 +1,2328 @@
+{
+ "final": {
+  "23440923": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "23763983": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (general adults, health behaviours); scripted agent"
+  },
+  "24001030": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (sedentary older adults, no condition); scripted ECA"
+  },
+  "24706596": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "26152434": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (healthy nongravid women, preconception risk)"
+  },
+  "27768613": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 33,
+    "n_ai": 89,
+    "events_ctl": 18,
+    "n_ctl": 117,
+    "outcome": "Advance directive documentation before discharge (derived from 37.1% and 15.4%)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "27826134": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "28341515": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "28386037": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 15,
+    "n_ai": 15,
+    "events_ctl": 6,
+    "n_ctl": 12,
+    "outcome": "Adherence by plasma drug concentration",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "28495391": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (urban women, stress/lifestyle); scripted ECA"
+  },
+  "28588005": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "29371177": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (healthy adults recruited by email, step goals)"
+  },
+  "29435343": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "29493361": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "30545815": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "30858305": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "31270676": {
+   "stage": "procedures",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "31541626": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "31602471": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "31784852": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 12,
+    "n_ai": 25,
+    "events_ctl": 21,
+    "n_ctl": 24,
+    "outcome": "Intraoperative hypotension incidence (derived from 48% and 87.5%)",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "32065827": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32119093": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32149716": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 6,
+    "n_ai": 27,
+    "events_ctl": 4,
+    "n_ctl": 27,
+    "outcome": "Biochemically confirmed 7-day point-prevalence abstinence at 12 wk (vs usual care; QuitGuide arm also 4/27)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "32162075": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32242820": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32338624": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32384055": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (older adults, problem distress); h2h chatbots"
+  },
+  "32418302": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32446158": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32861271": {
+   "stage": "diagnosis",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "32908282": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32950246": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "32960954": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "33039321": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (online panel women, fertility education)"
+  },
+  "33048581": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "33112249": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "33151154": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "33308893": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (older adults with communication difficulties, mostly community); n=20 pilot"
+  },
+  "33328115": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (healthy nonpregnant women, preconception risks)"
+  },
+  "33404620": {
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 296,
+    "n_ai": 318,
+    "events_ctl": 304,
+    "n_ctl": 336,
+    "outcome": "Dispatcher recognition of confirmed OHCA",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "33599773": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "33799055": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "33907589": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (care-home residents, general wellbeing); social robot"
+  },
+  "33958795": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 243,
+    "n_ai": 11573,
+    "events_ctl": 177,
+    "n_ctl": 11068,
+    "outcome": "New low-EF diagnosis within 90 days (counts derived from rounded 2.1% and 1.6%; approximate)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "34092548": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (university students, no symptom threshold stated)"
+  },
+  "34145518": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34243738": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34276021": {
+   "eligible": false,
+   "exclusion_reason": "Second review: AI not the randomized contrast (handheld ECG monitoring vs routine follow-up)"
+  },
+  "34301736": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34338710": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34339438": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34422243": {
+   "stage": "diagnosis",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "34453570": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34499665": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "34507061": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34559054": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34581608": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34596572": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population/outcome (loneliness & stress wellbeing in at-risk adults); feasibility pilot"
+  },
+  "34661550": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34765324": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34776442": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34798073": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34878526": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 264,
+    "n_ai": 505,
+    "events_ctl": 134,
+    "n_ctl": 297,
+    "outcome": "Reliable and clinically significant improvement (RCSI) in depression (PHQ-9)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "34945177": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "34970565": {
+   "eligible": false,
+   "exclusion_reason": "Second review: education-only trial on 6 novice trainees"
+  },
+  "35054083": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "35059305": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (university students, no symptom inclusion criterion stated)"
+  },
+  "35274362": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (prevention in women at high risk, no ED diagnosis)"
+  },
+  "35404255": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (community-dwelling older adults, eating/loneliness)"
+  },
+  "35576560": {
+   "eligible": false,
+   "exclusion_reason": "Second review: no AI component described (messaging-app education/exercise)"
+  },
+  "35576569": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "35596975": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "35651925": {
+   "eligible": false,
+   "exclusion_reason": "Second review: comparator not same care without AI (AI-VR rehab vs drug therapy); low-quality Hindawi report"
+  },
+  "35703413": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "35713224": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "35759328": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 63,
+    "n_ai": 242,
+    "events_ctl": 51,
+    "n_ctl": 271,
+    "outcome": "Biochemically validated continuous abstinence at 6 months",
+    "higher_is_better": true
+   },
+   "adjudicated": true
+  },
+  "35939288": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "35973166": {
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "35976578": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36012890": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36034568": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "36036920": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36169954": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36207701": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36236451": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36355633": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36364870": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36413390": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "36431088": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36497804": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (apprentices, addiction prevention)"
+  },
+  "36508316": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36531575": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 70,
+    "n_ai": 136,
+    "events_ctl": 55,
+    "n_ctl": 139,
+    "outcome": "Referral uptake within 30 days",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "36633844": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 146,
+    "n_ai": 412,
+    "events_ctl": 156,
+    "n_ctl": 389,
+    "outcome": "Self-reported 7-day point-prevalence cessation at 6 months (completers)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "36713002": {
+   "stage": "screening",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36788769": {
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 317,
+    "n_ai": 472,
+    "events_ctl": 324,
+    "n_ctl": 491,
+    "outcome": "Sensitivity for acute thoracic disease (true positives among diseased)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "36805199": {
+   "stage": "treatment",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "36821833": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36842541": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36870065": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 119,
+    "n_ai": 421,
+    "events_ctl": 223,
+    "n_ctl": 483,
+    "outcome": "ICA without obstructive CAD or without intervention within 90 days (denominator = patients undergoing ICA; per-randomized n=608/608)",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "36918730": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "36990554": {
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 26,
+    "n_ai": 90,
+    "events_ctl": 38,
+    "n_ctl": 91,
+    "outcome": "Composite distal contrast leak and/or DRT (derived from 28.9% and 41.8% of CT-imaged pts)",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "36997847": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37017468": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37020027": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37039319": {
+   "stage": "treatment",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37043287": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37102995": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37224994": {
+   "eligible": false,
+   "exclusion_reason": "Second review: crossover agreement study of questionnaire delivery (Alexa vs staff); includes caregivers; tagged observational"
+  },
+  "37247873": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (unvaccinated general citizens, vaccine intention)"
+  },
+  "37335604": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (general adolescents, body image)"
+  },
+  "37368401": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37484677": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "37543512": {
+   "eligible": false,
+   "exclusion_reason": "Second review: controller comparison (exercise-aware MPC vs APD) without ML; h2h AID algorithms"
+  },
+  "37560011": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (general postpartum women, below depression thresholds)"
+  },
+  "37676426": {
+   "eligible": false,
+   "exclusion_reason": "Second review: education trial on graduate trainees"
+  },
+  "37695585": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (community older adults, vaccination promotion); rule-based chatbot in both arms"
+  },
+  "37721738": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37778441": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37794054": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37827996": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37832969": {
+   "stage": "treatment",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37874619": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "37964157": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38039007": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38039629": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38053732": {
+   "stage": "treatment",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "38199786": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 24,
+    "n_ai": 69,
+    "events_ctl": 14,
+    "n_ctl": 73,
+    "outcome": "iCBT programme completion at 8 weeks",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "38212308": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38214963": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (pregnant/new mothers, health education Q&A); feasibility pilot"
+  },
+  "38245375": {
+   "eligible": false,
+   "exclusion_reason": "Second review: randomized validation study reporting only algorithm accuracy; no between-arm outcome"
+  },
+  "38265863": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38277161": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38374424": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38381351": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 175,
+    "n_ai": 256,
+    "events_ctl": 191,
+    "n_ctl": 318,
+    "outcome": "Antibiotics within 1 h of triage (derived from 68.4% and 60.1%)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "38391638": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38412047": {
+   "stage": "screening",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38450556": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38506892": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38520470": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38618548": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38649919": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38684860": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38717025": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38748183": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 46,
+    "n_ai": 207,
+    "events_ctl": 24,
+    "n_ctl": 208,
+    "outcome": "TB treatment initiation during admission",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "38805259": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (stressed sample, no condition)"
+  },
+  "38814681": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38879506": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38880206": {
+   "stage": "monitoring",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "38896869": {
+   "eligible": false,
+   "exclusion_reason": "Second review: surgical education/coaching trial randomizing novice surgeons (AI feedback on training, not patient care)"
+  },
+  "38913882": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "38916510": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 272,
+    "n_ai": 2456,
+    "events_ctl": 27,
+    "n_ctl": 2456,
+    "outcome": "New osteoporosis detection",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "38926427": {
+   "stage": "monitoring",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38964446": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38977995": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "38999770": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39009780": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39110971": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39116013": {
+   "eligible": false,
+   "exclusion_reason": "Second review: assisted fluid management algorithm not described as ML (rule-based decision software)"
+  },
+  "39122964": {
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 248,
+    "n_ai": 533,
+    "events_ctl": 257,
+    "n_ctl": 533,
+    "outcome": "Clinical pregnancy rate",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "39223284": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 24,
+    "n_ai": 587,
+    "events_ctl": 12,
+    "n_ctl": 608,
+    "outcome": "LVSD identified (AI digital stethoscope arm vs usual care)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "39261226": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39305680": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (expectant parents, parenting self-efficacy)"
+  },
+  "39342311": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39350033": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 194,
+    "n_ai": 209,
+    "events_ctl": 158,
+    "n_ctl": 209,
+    "outcome": "Correct H. pylori diagnosis (accuracy)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "39378080": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39407328": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "39424963": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (general public, COVID vaccination); rule-based chatbot"
+  },
+  "39432806": {
+   "stage": "treatment",
+   "direction": "mixed",
+   "binary_primary": {
+    "events_ai": 165,
+    "n_ai": 298,
+    "events_ctl": 176,
+    "n_ctl": 321,
+    "outcome": "Improvement on Global Perceived Effect at 12 wk (coprimary; PSFS coprimary 173/290 vs 218/310 favoured control)",
+    "higher_is_better": true
+   },
+   "adjudicated": true
+  },
+  "39514264": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39546757": {
+   "stage": "monitoring",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "39565505": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39576150": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39605784": {
+   "eligible": false,
+   "exclusion_reason": "Second review: suicide-risk CDS alert not described as ML; pilot"
+  },
+  "39614852": {
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39622712": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (general public exercise app)"
+  },
+  "39642634": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39673635": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39705915": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39709551": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39717697": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical population (undergraduate students, perfectionism)"
+  },
+  "39746186": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 28,
+    "n_ai": 459,
+    "events_ctl": 32,
+    "n_ctl": 458,
+    "outcome": "Moderate-to-severe AKI within 7 days",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "39765160": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39787945": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39836955": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39903546": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39908538": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-AI (rule-based) chatbot; feasibility"
+  },
+  "39910748": {
+   "stage": "screening",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39953289": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39954218": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39954384": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "39992794": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40004873": {
+   "eligible": false,
+   "exclusion_reason": "Second review: AI component not described (VR distraction)"
+  },
+  "40048637": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical general population"
+  },
+  "40107975": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40119020": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40161549": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40175738": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40195450": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical healthy population (vaccine promotion to parents of healthy girls)"
+  },
+  "40215483": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (college students); feature comparison"
+  },
+  "40220590": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40288466": {
+   "eligible": false,
+   "exclusion_reason": "Second review: vignette: standardized hypothetical MRI report, not patients' own"
+  },
+  "40304793": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40306635": {
+   "eligible": false,
+   "exclusion_reason": "Second review: rule-based chatbot; general population"
+  },
+  "40328575": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40329052": {
+   "eligible": false,
+   "exclusion_reason": "Second review: model-based digital-twin AID optimisation, not clearly ML; order-of-intervention design"
+  },
+  "40332936": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40335999": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40354624": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40397933": {
+   "eligible": false,
+   "exclusion_reason": "Second review: rule-based chatbot, no ML"
+  },
+  "40402551": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "40408143": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical/unspecified adult population; exploratory safety comparison genAI vs rules-based"
+  },
+  "40410627": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40456279": {
+   "eligible": false,
+   "exclusion_reason": "Second review: letter without abstract; older adults wellbeing (non-clinical)"
+  },
+  "40484925": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 103,
+    "n_ai": 6840,
+    "events_ctl": 75,
+    "n_ctl": 6791,
+    "outcome": "New low-EF diagnosis within 30 days",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "40490252": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40498657": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "40551019": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40562096": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 25,
+    "n_ai": 30,
+    "events_ctl": 16,
+    "n_ctl": 30,
+    "outcome": ">=5% weight reduction at day 180",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "40564399": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40602395": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40611485": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 64,
+    "n_ai": 275,
+    "events_ctl": 29,
+    "n_ctl": 245,
+    "outcome": "NOAC prescription among AI-detected AF",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "40636362": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "40669065": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40704906": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (secondary school students)"
+  },
+  "40705054": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40725744": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40737494": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40739550": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40779743": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical healthy population (vaccine-hesitant adults)"
+  },
+  "40781999": {
+   "stage": "treatment",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40810943": {
+   "eligible": false,
+   "exclusion_reason": "Second review: JITAI tailored by EMA lapse-risk algorithm; no ML/AI described"
+  },
+  "40829121": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40842182": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 28,
+    "n_ai": 740,
+    "events_ctl": 5,
+    "n_ctl": 740,
+    "outcome": "new AF at 6 months (RPM+invitation vs general+control)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "40875536": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40882177": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (university students)"
+  },
+  "40895105": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "40910958": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical young adults app users (negative emotions, no condition)"
+  },
+  "40931090": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical school students, vaccine attitudes"
+  },
+  "40972678": {
+   "eligible": false,
+   "exclusion_reason": "Second review: within-patient chatbot answer-quality evaluation (ChatGPT vs Gemini), not a care-outcome trial"
+  },
+  "40981688": {
+   "stage": "treatment",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "40990678": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41003353": {
+   "eligible": false,
+   "exclusion_reason": "Second review: vignette: patients rated de-identified sample reports, not own care"
+  },
+  "41060654": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical healthy older adults (vaccine promotion); both arms chatbot, randomized factor rule-based component"
+  },
+  "41092084": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical university community; chatbot AI status unclear"
+  },
+  "41092429": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical healthy older adults"
+  },
+  "41093023": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41100086": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41112505": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41130831": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41144242": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 58,
+    "n_ai": 183,
+    "events_ctl": 59,
+    "n_ctl": 185,
+    "outcome": "composite DPP outcome at 12 months",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "41212562": {
+   "stage": "screening",
+   "direction": "mixed",
+   "binary_primary": {
+    "events_ai": 134,
+    "n_ai": 1300,
+    "events_ctl": 213,
+    "n_ctl": 1724,
+    "outcome": "Incident ADRD diagnosis within 12 months (PDM-only vs usual care)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "41233385": {
+   "eligible": false,
+   "exclusion_reason": "Second review: digital-twin simulation (physiological model) bolus calculator, not ML"
+  },
+  "41248462": {
+   "eligible": false,
+   "exclusion_reason": "Second review: randomized factor is narrative video; both arms had AI chatbot"
+  },
+  "41284298": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 216,
+    "n_ai": 266,
+    "events_ctl": 227,
+    "n_ctl": 265,
+    "outcome": "HIV self-test uptake at 6 months (ITT)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "41296540": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41311053": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical participants (self-care tool, no condition)"
+  },
+  "41326390": {
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41360622": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41367963": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41385971": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41404733": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41408416": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 80,
+    "n_ai": 8034,
+    "events_ctl": 38,
+    "n_ctl": 7562,
+    "outcome": "New advanced CLD diagnosis",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "41408706": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41423680": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41436907": {
+   "stage": "treatment",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41477807": {
+   "eligible": false,
+   "exclusion_reason": "Second review: randomized VR therapy; ML only for assessment classification"
+  },
+  "41482562": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41491380": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41502788": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41507124": {
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 600,
+    "n_ai": 7506,
+    "events_ctl": 576,
+    "n_ctl": 7483,
+    "outcome": "Hyperkalemia-related treatment within 3 h",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "41529829": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41540194": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41540250": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-AI guided chatbot (STARS, WHO non-AI); distressed young adults"
+  },
+  "41548028": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41555035": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41556527": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "41557345": {
+   "eligible": false,
+   "exclusion_reason": "Second review: intervention mainly live-counselor chat; chatbot adjunct, AI not isolated/described"
+  },
+  "41619752": {
+   "stage": "screening",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41633449": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41644333": {
+   "eligible": false,
+   "exclusion_reason": "Second review: caregivers (non-patient population); multicomponent web program with chatbot"
+  },
+  "41644641": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41659358": {
+   "eligible": false,
+   "exclusion_reason": "Second review: general population health awareness; randomized factor e-learning"
+  },
+  "41662052": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (relationship support)"
+  },
+  "41670571": {
+   "stage": "treatment",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41675092": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41693355": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41779422": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 41,
+    "n_ai": 241,
+    "events_ctl": 69,
+    "n_ctl": 252,
+    "outcome": "antidepressant discontinuation any cause at 8 weeks",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "41784284": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41799243": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41855493": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41862204": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 320,
+    "n_ai": 11054,
+    "events_ctl": 416,
+    "n_ctl": 10549,
+    "outcome": "new vascular event at 3 months",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "41915716": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41923223": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41934738": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "41979879": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (university students with self-reported distress)"
+  },
+  "42010557": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42018980": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical online adults (no condition criterion); feasibility"
+  },
+  "42023129": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42035882": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42054141": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42054932": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42056274": {
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42069608": {
+   "stage": "procedures",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42092465": {
+   "stage": "monitoring",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42096414": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (universal parenting program, preschool caregivers)"
+  },
+  "42131831": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42135463": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 14,
+    "n_ai": 36,
+    "events_ctl": 16,
+    "n_ctl": 40,
+    "outcome": "patient-reported conversations about treatment options after graft loss (12 mo)",
+    "higher_is_better": true
+   },
+   "adjudicated": true
+  },
+  "42185597": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42194418": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42228937": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42258213": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical online parents (vaccine intention)"
+  },
+  "42259634": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42289524": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42295755": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42298163": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42329510": {
+   "eligible": false,
+   "exclusion_reason": "Second review: NOL nociception monitor; AI/ML not described"
+  },
+  "42348212": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 145,
+    "n_ai": 175,
+    "events_ctl": 82,
+    "n_ctl": 117,
+    "outcome": "SEP-1 compliance (in-measure cases, full-text Table 2)",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "42358455": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42362867": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 102,
+    "n_ai": 4693,
+    "events_ctl": 94,
+    "n_ctl": 4654,
+    "outcome": "treatment failure within 14 days",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "42365771": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42398032": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (nurse burnout)"
+  },
+  "42425711": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42447478": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 238,
+    "n_ai": 255,
+    "events_ctl": 229,
+    "n_ctl": 258,
+    "outcome": "adequate bowel preparation (BBPS) - co-primary, noninferiority",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "42498742": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42509630": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42531919": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42532759": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42541389": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42553900": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42606079": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42607666": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42613609": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42617035": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42654383": {
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42692370": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (adolescent lunch choices)"
+  },
+  "42733550": {
+   "stage": "documentation",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42744796": {
+   "stage": "patient",
+   "direction": "mixed",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42752444": {
+   "eligible": false,
+   "exclusion_reason": "Second review: dialogue-tree (rule-based) virtual agent, no ML"
+  },
+  "42776790": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42800797": {
+   "eligible": false,
+   "exclusion_reason": "Second review: micro-randomized within-subject trial in youth from general population (largely non-clinical); proximal momentary outcomes"
+  },
+  "42804696": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical caregivers (HPV vaccine literacy)"
+  },
+  "42821993": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (healthy high-school athletes)"
+  },
+  "42834081": {
+   "eligible": false,
+   "exclusion_reason": "Second review: ML used for selection in all arms; randomized factor is messaging/AI disclosure"
+  },
+  "42853165": {
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42854247": {
+   "stage": "treatment",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 225,
+    "n_ai": 641,
+    "events_ctl": 201,
+    "n_ctl": 614,
+    "outcome": "postoperative delirium (among patients with documented assessment; randomized 3624/3670)",
+    "higher_is_better": false
+   },
+   "adjudicated": false
+  },
+  "42863478": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 157,
+    "n_ai": 437,
+    "events_ctl": 85,
+    "n_ctl": 467,
+    "outcome": "referral clinic attendance within 8 weeks among true referable DR",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "42870464": {
+   "stage": "patient",
+   "direction": "unclear",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42910932": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42932488": {
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42932588": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42932589": {
+   "stage": "screening",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "42932762": {
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42948938": {
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42950244": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (cognitively unimpaired older adults)"
+  },
+  "42950365": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42954061": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42981095": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "42998297": {
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 54,
+    "n_ai": 7337,
+    "events_ctl": 35,
+    "n_ctl": 7328,
+    "outcome": "new AF/AFl or pre-AF findings within 90 days",
+    "higher_is_better": true
+   },
+   "adjudicated": false
+  },
+  "43001198": {
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "43020100": {
+   "stage": "screening",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  },
+  "43024358": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "43043653": {
+   "eligible": false,
+   "exclusion_reason": "Second review: non-clinical (general Fitbit users)"
+  },
+  "43048053": {
+   "stage": "patient",
+   "direction": "harm",
+   "binary_primary": null,
+   "adjudicated": true
+  },
+  "43104012": {
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": null,
+   "adjudicated": false
+  }
+ },
+ "reliability": {
+  "text": "Every one of the 364 trials included by the search agents was re-assessed from its abstract by a second agent (Pinel or Bichat) that did not see the first decisions. The second reviewers confirmed eligibility for 280 (77%); after adjudication 82 were excluded, mostly non-clinical populations (healthy volunteers, students or workers without a condition, vaccine promotion) and chatbots or controllers without machine learning. Among trials kept by both, the step of care agreed in 257/280 (κ = 0.89) and the direction of effect in 260/280 (κ = 0.88); 42 disagreements were settled by a third agent (Trousseau) from the abstract, and 2 exclusions were overruled by the review team (AI-drafted after-visit summaries belong to the documentation step here; a mixed cancer and non-cancer population is not cancer-only).",
+  "table": [
+   {
+    "item": "Eligibility (included by the search agent)",
+    "n": 364,
+    "agree": 280,
+    "kappa": null
+   },
+   {
+    "item": "Step of care",
+    "n": 280,
+    "agree": 257,
+    "kappa": 0.89
+   },
+   {
+    "item": "Direction of effect (primary outcome)",
+    "n": 280,
+    "agree": 260,
+    "kappa": 0.88
+   }
+  ]
+ },
+ "excluded_review": 82
+}

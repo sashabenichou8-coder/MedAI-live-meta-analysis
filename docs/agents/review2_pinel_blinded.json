@@ -1,0 +1,1645 @@
+{
+ "agent": "Pinel",
+ "coded": [
+  {
+   "pmid": "23440923",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "Crossover ward-randomized; deterioration prediction algorithm alert to nurse manager; no difference ICU transfer/mortality"
+  },
+  {
+   "pmid": "23763983",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (general adults, health behaviours); scripted agent",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "24001030",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (sedentary older adults, no condition); scripted ECA",
+   "stage": "patient",
+   "direction": "none",
+   "notes": "primary 12-mo steps P=.09; 2-mo significant"
+  },
+  {
+   "pmid": "24706596",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "26152434",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (healthy nongravid women, preconception risk)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "27768613",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 33,
+    "n_ai": 89,
+    "events_ctl": 18,
+    "n_ctl": 117,
+    "outcome": "Advance directive documentation before discharge (derived from 37.1% and 15.4%)",
+    "higher_is_better": true
+   },
+   "notes": "pilot; primary not explicitly named, first reported outcome used"
+  },
+  {
+   "pmid": "27826134",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "h2h ML recommender vs rule-based CTHC; smokers recruited online; primary=message influence ratings; cessation no diff"
+  },
+  {
+   "pmid": "28341515",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "INFANT computerised CTG decision support; borderline AI (expert-system); intrapartum monitoring"
+  },
+  {
+   "pmid": "28386037",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 15,
+    "n_ai": 15,
+    "events_ctl": 6,
+    "n_ctl": 12,
+    "outcome": "Adherence by plasma drug concentration",
+    "higher_is_better": true
+   },
+   "notes": "n=28 pilot; no p-value in abstract; not in Randomized Controlled Trial pt but described randomized"
+  },
+  {
+   "pmid": "28495391",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (urban women, stress/lifestyle); scripted ECA",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "28588005",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Woebot; college students self-identified depression/anxiety symptoms recruited online - borderline non-clinical"
+  },
+  {
+   "pmid": "29371177",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (healthy adults recruited by email, step goals)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "29435343",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "29493361",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "crossover n=12 T1D glucose-prediction DSS; ML nature of predictor not detailed"
+  },
+  {
+   "pmid": "30545815",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Tess; college students self-identified symptoms - borderline non-clinical"
+  },
+  {
+   "pmid": "30858305",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "EGD blind-spot quality; general EGD population, not cancer detection endpoint"
+  },
+  {
+   "pmid": "31270676",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "unclear",
+   "notes": "primary=feasibility in AI arm only; accuracy no diff; less radiation"
+  },
+  {
+   "pmid": "31541626",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "31602471",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "benefit only in BTS diet plan subgroup (interaction)"
+  },
+  {
+   "pmid": "31784852",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 12,
+    "n_ai": 25,
+    "events_ctl": 21,
+    "n_ctl": 24,
+    "outcome": "Intraoperative hypotension incidence (derived from 48% and 87.5%)",
+    "higher_is_better": false
+   },
+   "notes": "HPI; randomized CTRL only, historic control excluded"
+  },
+  {
+   "pmid": "32065827",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "32119093",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "32149716",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 6,
+    "n_ai": 27,
+    "events_ctl": 4,
+    "n_ctl": 27,
+    "outcome": "Biochemically confirmed 7-day point-prevalence abstinence at 12 wk (vs usual care; QuitGuide arm also 4/27)",
+    "higher_is_better": true
+   },
+   "notes": "borderline AI: EMA lapse-risk algorithm, ML not stated in abstract"
+  },
+  {
+   "pmid": "32162075",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "GAMBOT chatbot problem gamblers; borderline (scripted messaging)"
+  },
+  {
+   "pmid": "32242820",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "32338624",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "32384055",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (older adults, problem distress); h2h chatbots",
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": null
+  },
+  {
+   "pmid": "32418302",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "learning algorithm vs physician insulin adjustments, non-inferiority pilot"
+  },
+  {
+   "pmid": "32446158",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "32861271",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "mixed",
+   "notes": "ANSeR; neonate-level detection not improved, seizure-hour recognition improved"
+  },
+  {
+   "pmid": "32908282",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "ADVICE4U non-inferiority AI-DSS vs physicians (h2h-like replace)"
+  },
+  {
+   "pmid": "32950246",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "NOL index (ML-based) guided intraop fentanyl"
+  },
+  {
+   "pmid": "32960954",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "33039321",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (online panel women, fertility education)",
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": null
+  },
+  {
+   "pmid": "33048581",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "case-based reasoning bolus advisor, crossover"
+  },
+  {
+   "pmid": "33112249",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "33151154",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "coprimary HbA1c NS, HRQoL improved"
+  },
+  {
+   "pmid": "33308893",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (older adults with communication difficulties, mostly community); n=20 pilot",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "33328115",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (healthy nonpregnant women, preconception risks)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "33404620",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 296,
+    "n_ai": 318,
+    "events_ctl": 304,
+    "n_ctl": 336,
+    "outcome": "Dispatcher recognition of confirmed OHCA",
+    "higher_is_better": true
+   },
+   "notes": null
+  },
+  {
+   "pmid": "33599773",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AI-enabled decision aid knee OA (patient-facing; could be coded patient)"
+  },
+  {
+   "pmid": "33799055",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "33907589",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (care-home residents, general wellbeing); social robot",
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": null
+  },
+  {
+   "pmid": "33958795",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 243,
+    "n_ai": 11573,
+    "events_ctl": 177,
+    "n_ctl": 11068,
+    "outcome": "New low-EF diagnosis within 90 days (counts derived from rounded 2.1% and 1.6%; approximate)",
+    "higher_is_better": true
+   },
+   "notes": "cluster-randomized 120 teams"
+  },
+  {
+   "pmid": "34092548",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (university students, no symptom threshold stated)",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "34145518",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "relational agent (scripted) for positive alcohol screen veterans; secondary process outcomes improved"
+  },
+  {
+   "pmid": "34243738",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "PathMate2 conversational agent vs in-person BCI (active comparator)"
+  },
+  {
+   "pmid": "34276021",
+   "eligible": false,
+   "exclusion_reason": "AI not the randomized contrast (handheld ECG monitoring vs routine follow-up)",
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "34301736",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "ML-predicted personalised diet vs Mediterranean diet in prediabetes"
+  },
+  {
+   "pmid": "34338710",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "selfBACK tailoring (case-based reasoning; AI not named in abstract); small effect"
+  },
+  {
+   "pmid": "34339438",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "34422243",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "mixed",
+   "notes": "low-quality report; DL echo; clinical outcomes NS, accuracy/QoL better; primary unclear"
+  },
+  {
+   "pmid": "34453570",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "rule-based+AI app knee OA; borderline AI"
+  },
+  {
+   "pmid": "34499665",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "CAD4TB arm also included HIV testing; primary time to TB treatment vs SOC"
+  },
+  {
+   "pmid": "34507061",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "W-SUDs vs waitlist"
+  },
+  {
+   "pmid": "34559054",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "workers WITH neck/back pain (condition present); chatbot messages fixed-time, borderline AI"
+  },
+  {
+   "pmid": "34581608",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "randomized at exam level, 93 radiologists"
+  },
+  {
+   "pmid": "34596572",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population/outcome (loneliness & stress wellbeing in at-risk adults); feasibility pilot",
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": null
+  },
+  {
+   "pmid": "34661550",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "34765324",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "n=25, randomized sub-experiment, no significance testing in abstract; borderline design"
+  },
+  {
+   "pmid": "34776442",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "primary functioning/QoL little difference; app use improved"
+  },
+  {
+   "pmid": "34798073",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "34878526",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 264,
+    "n_ai": 505,
+    "events_ctl": 134,
+    "n_ctl": 297,
+    "outcome": "Reliable and clinically significant improvement (RCSI) in depression (PHQ-9)",
+    "higher_is_better": true
+   },
+   "notes": "cluster (30 clinicians)"
+  },
+  {
+   "pmid": "34945177",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "34970565",
+   "eligible": false,
+   "exclusion_reason": "education-only trial on 6 novice trainees",
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "35054083",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI EWS pilot n=40"
+  },
+  {
+   "pmid": "35059305",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (university students, no symptom inclusion criterion stated)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "35274362",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (prevention in women at high risk, no ED diagnosis)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "borderline: at-risk screened"
+  },
+  {
+   "pmid": "35404255",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (community-dwelling older adults, eating/loneliness)",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "35576560",
+   "eligible": false,
+   "exclusion_reason": "no AI component described (messaging-app education/exercise)",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "35576569",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "hazardous drinkers via Facebook; chatbot vs app vs waitlist"
+  },
+  {
+   "pmid": "35596975",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "PD n=20; smile/speech improved, clinical outcomes NS"
+  },
+  {
+   "pmid": "35651925",
+   "eligible": false,
+   "exclusion_reason": "comparator not same care without AI (AI-VR rehab vs drug therapy); low-quality Hindawi report",
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "35703413",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "primary=interpretation time"
+  },
+  {
+   "pmid": "35713224",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "at-home AI dental monitoring periodontitis"
+  },
+  {
+   "pmid": "35759328",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 63,
+    "n_ai": 242,
+    "events_ctl": 51,
+    "n_ctl": 271,
+    "outcome": "Biochemically validated continuous abstinence at 6 months",
+    "higher_is_better": true
+   },
+   "notes": "P=.05, OR CI 1.00-2.31 borderline"
+  },
+  {
+   "pmid": "35939288",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "RL-personalised CBT-CP noninferior to standard; less therapist time"
+  },
+  {
+   "pmid": "35973166",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "none",
+   "notes": "bowel-prep evaluation pre-colonoscopy; possibly out-of-scope (colonoscopy) though not cancer-detection endpoint"
+  },
+  {
+   "pmid": "35976578",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "36012890",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI; primary intraop bleeding"
+  },
+  {
+   "pmid": "36034568",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "AI pre-consultation assistant; primary queuing time"
+  },
+  {
+   "pmid": "36036920",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "physician crossover; probability prediction model (ML nature not stated)"
+  },
+  {
+   "pmid": "36169954",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "36207701",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "36236451",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "AI gesture game vs Nintendo Switch, n=24"
+  },
+  {
+   "pmid": "36355633",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "students with depressive symptoms; also h2h vs general chatbot"
+  },
+  {
+   "pmid": "36364870",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "office workers with overweight/obesity"
+  },
+  {
+   "pmid": "36413390",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "n=18 feasibility pilot, no significance testing"
+  },
+  {
+   "pmid": "36431088",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AI microbiome diet vs laxative-based conventional care, n=50"
+  },
+  {
+   "pmid": "36497804",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (apprentices, addiction prevention)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "36508316",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "36531575",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 70,
+    "n_ai": 136,
+    "events_ctl": 55,
+    "n_ctl": 139,
+    "outcome": "Referral uptake within 30 days",
+    "higher_is_better": true
+   },
+   "notes": "immediate AI feedback vs delayed human grading"
+  },
+  {
+   "pmid": "36633844",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 146,
+    "n_ai": 412,
+    "events_ctl": 156,
+    "n_ctl": 389,
+    "outcome": "Self-reported 7-day point-prevalence cessation at 6 months (completers)",
+    "higher_is_better": true
+   },
+   "notes": "factorial; ML recommender vs standard messaging (h2h-like)"
+  },
+  {
+   "pmid": "36713002",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "36788769",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 317,
+    "n_ai": 472,
+    "events_ctl": 324,
+    "n_ctl": 491,
+    "outcome": "Sensitivity for acute thoracic disease (true positives among diseased)",
+    "higher_is_better": true
+   },
+   "notes": null
+  },
+  {
+   "pmid": "36805199",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "unclear",
+   "notes": "4-arm LBP; AI-guided resistance training; no clear between-group primary"
+  },
+  {
+   "pmid": "36821833",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "36842541",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "stepped-wedge; ML palliative-need prediction"
+  },
+  {
+   "pmid": "36870065",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 119,
+    "n_ai": 421,
+    "events_ctl": 223,
+    "n_ctl": 483,
+    "outcome": "ICA without obstructive CAD or without intervention within 90 days (denominator = patients undergoing ICA; per-randomized n=608/608)",
+    "higher_is_better": false
+   },
+   "notes": null
+  },
+  {
+   "pmid": "36918730",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "bowel-prep app for colonoscopy outpatients; possibly out-of-scope (colonoscopy) though endpoint is prep quality"
+  },
+  {
+   "pmid": "36990554",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 26,
+    "n_ai": 90,
+    "events_ctl": 38,
+    "n_ctl": 91,
+    "outcome": "Composite distal contrast leak and/or DRT (derived from 28.9% and 41.8% of CT-imaged pts)",
+    "higher_is_better": false
+   },
+   "notes": null
+  },
+  {
+   "pmid": "36997847",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "HPI vs conventional FloTrac GDT, n=34"
+  },
+  {
+   "pmid": "37017468",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "37020027",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "AI replaces sonographer initial LVEF; noninferior and superior"
+  },
+  {
+   "pmid": "37039319",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "unclear",
+   "notes": "n=20; only within-group tests reported; control passive mode of same robot"
+  },
+  {
+   "pmid": "37043287",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "chatbot-supported app; AI component borderline"
+  },
+  {
+   "pmid": "37102995",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "NLP alert; one-sided p=.03, HR CI 0.95-10.8 (two-sided would be NS)"
+  },
+  {
+   "pmid": "37224994",
+   "eligible": false,
+   "exclusion_reason": "crossover agreement study of questionnaire delivery (Alexa vs staff); includes caregivers; tagged observational",
+   "stage": "diagnosis",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "37247873",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (unvaccinated general citizens, vaccine intention)",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "37335604",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (general adolescents, body image)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "37368401",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "37484677",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "MA-positive urine samples lower; retention NS"
+  },
+  {
+   "pmid": "37543512",
+   "eligible": false,
+   "exclusion_reason": "controller comparison (exercise-aware MPC vs APD) without ML; h2h AID algorithms",
+   "stage": "treatment",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "37560011",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (general postpartum women, below depression thresholds)",
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": null
+  },
+  {
+   "pmid": "37676426",
+   "eligible": false,
+   "exclusion_reason": "education trial on graduate trainees",
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "37695585",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (community older adults, vaccination promotion); rule-based chatbot in both arms",
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 100,
+    "n_ai": 198,
+    "events_ctl": 70,
+    "n_ctl": 198,
+    "outcome": "Validated seasonal influenza vaccine uptake at 6 months (derived from 50.5% and 35.3%, ITT)",
+    "higher_is_better": true
+   },
+   "notes": null
+  },
+  {
+   "pmid": "37721738",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "notes": "stepped-wedge, 4 CSCs"
+  },
+  {
+   "pmid": "37778441",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "37794054",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "notes": "clinic days cluster-randomized; primary productivity"
+  },
+  {
+   "pmid": "37827996",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "chatbot vs conventional psychoeducation app"
+  },
+  {
+   "pmid": "37832969",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "unclear",
+   "notes": "HA-VTE -46% without p-value in abstract; prophylaxis rate unchanged"
+  },
+  {
+   "pmid": "37874619",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "feasibility; chatbot vs in-person vs telehealth clinician; AI component borderline"
+  },
+  {
+   "pmid": "37964157",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "abstract says both 'retrospective analysis' and 'randomly assigned' - design doubtful"
+  },
+  {
+   "pmid": "38039007",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38039629",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38053732",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "mixed",
+   "notes": "DL digital PT vs conventional PT; superior on RMDQ, similar on most"
+  },
+  {
+   "pmid": "38199786",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 24,
+    "n_ai": 69,
+    "events_ctl": 14,
+    "n_ctl": 73,
+    "outcome": "iCBT programme completion at 8 weeks",
+    "higher_is_better": true
+   },
+   "notes": "workers with subthreshold depression - borderline non-clinical"
+  },
+  {
+   "pmid": "38212308",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38214963",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (pregnant/new mothers, health education Q&A); feasibility pilot",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "38245375",
+   "eligible": false,
+   "exclusion_reason": "randomized validation study reporting only algorithm accuracy; no between-arm outcome",
+   "stage": "monitoring",
+   "direction": "unclear",
+   "notes": null
+  },
+  {
+   "pmid": "38265863",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "adults with frequent headaches, web-recruited"
+  },
+  {
+   "pmid": "38277161",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "h2h neural-net AID vs MPC original, crossover hotel study n=15"
+  },
+  {
+   "pmid": "38374424",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38381351",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 175,
+    "n_ai": 256,
+    "events_ctl": 191,
+    "n_ctl": 318,
+    "outcome": "Antibiotics within 1 h of triage (derived from 68.4% and 60.1%)",
+    "higher_is_better": true
+   },
+   "notes": "cluster; primary listed as TTA time; retrospectively registered"
+  },
+  {
+   "pmid": "38391638",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "n=31 pilot; compliance NS, QuickDASH/QoL better"
+  },
+  {
+   "pmid": "38412047",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "none",
+   "notes": "cluster (PCPs); HIV risk prediction model prompts PrEP"
+  },
+  {
+   "pmid": "38450556",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "noninferior vs physician"
+  },
+  {
+   "pmid": "38506892",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "subclinical depression/anxiety via social media - borderline non-clinical"
+  },
+  {
+   "pmid": "38520470",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": "ChatGPT vs nurse education; group x time interaction significant, no main group effect"
+  },
+  {
+   "pmid": "38618548",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "no between-group statistics in abstract"
+  },
+  {
+   "pmid": "38649919",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38684860",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38717025",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "h2h-like vs low-FODMAP diet (active non-AI comparator)"
+  },
+  {
+   "pmid": "38748183",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 46,
+    "n_ai": 207,
+    "events_ctl": 24,
+    "n_ctl": 208,
+    "outcome": "TB treatment initiation during admission",
+    "higher_is_better": true
+   },
+   "notes": "bundle CAD4TB + urine LAM; effect attributed mainly to LAM not CAD - AI not isolated (borderline eligibility)"
+  },
+  {
+   "pmid": "38805259",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (stressed sample, no condition)",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "38814681",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "Wysa in arthritis/diabetes; within-group changes reported"
+  },
+  {
+   "pmid": "38879506",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38880206",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "research letter (PMC full text); 'AI' platform responds to BP thresholds - borderline rule-based; primary 39/59 vs 40/60"
+  },
+  {
+   "pmid": "38896869",
+   "eligible": false,
+   "exclusion_reason": "surgical education/coaching trial randomizing novice surgeons (AI feedback on training, not patient care)",
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "38913882",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "development paper with pilot RCT; reported result is complete-case subgroup viewing all content (39/62 vs 45/117); LLM added after RCT"
+  },
+  {
+   "pmid": "38916510",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 272,
+    "n_ai": 2456,
+    "events_ctl": 27,
+    "n_ctl": 2456,
+    "outcome": "New osteoporosis detection",
+    "higher_is_better": true
+   },
+   "notes": "randomization only among AI-flagged high-risk; intervention also offered reimbursed DXA"
+  },
+  {
+   "pmid": "38926427",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "mixed",
+   "notes": "n=20 sequential randomization; muscle loss similar, reproducibility/time better"
+  },
+  {
+   "pmid": "38964446",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "NO ABSTRACT, no PMC; coded from title only - verify population (real patients?) and result"
+  },
+  {
+   "pmid": "38977995",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "sarcopenia tele-rehab with DL pose estimation vs face-to-face vs general remote"
+  },
+  {
+   "pmid": "38999770",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "AI vs physician supplement prescriptions"
+  },
+  {
+   "pmid": "39009780",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "LLM+nurse reception vs nurse; primary satisfaction"
+  },
+  {
+   "pmid": "39110971",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "none",
+   "notes": "chatbot coaching added to dCBTi did not improve efficacy"
+  },
+  {
+   "pmid": "39116013",
+   "eligible": false,
+   "exclusion_reason": "assisted fluid management algorithm not described as ML (rule-based decision software)",
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "borderline; Acumen AFM"
+  },
+  {
+   "pmid": "39122964",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 248,
+    "n_ai": 533,
+    "events_ctl": 257,
+    "n_ctl": 533,
+    "outcome": "Clinical pregnancy rate",
+    "higher_is_better": true
+   },
+   "notes": "noninferiority not demonstrated; difference not significant"
+  },
+  {
+   "pmid": "39223284",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "screening",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 24,
+    "n_ai": 587,
+    "events_ctl": 12,
+    "n_ctl": 608,
+    "outcome": "LVSD identified (AI digital stethoscope arm vs usual care)",
+    "higher_is_better": true
+   },
+   "notes": "AI-ECG analysis 20/587 NS"
+  },
+  {
+   "pmid": "39261226",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "notes": "perioperative ML risk predictions to telemedicine clinicians; AUROC outcome"
+  },
+  {
+   "pmid": "39305680",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (expectant parents, parenting self-efficacy)",
+   "stage": "patient",
+   "direction": "mixed",
+   "notes": null
+  },
+  {
+   "pmid": "39342311",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "ai",
+   "notes": "CNN-designed PSI vs conventional instrumentation (both AI planning)"
+  },
+  {
+   "pmid": "39350033",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "diagnosis",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 194,
+    "n_ai": 209,
+    "events_ctl": 158,
+    "n_ctl": 209,
+    "outcome": "Correct H. pylori diagnosis (accuracy)",
+    "higher_is_better": true
+   },
+   "notes": null
+  },
+  {
+   "pmid": "39378080",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "39407328",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "ML-individualised CCT vs basic CCT in MCI"
+  },
+  {
+   "pmid": "39424963",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (general public, COVID vaccination); rule-based chatbot",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "39432806",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "harm",
+   "binary_primary": {
+    "events_ai": 165,
+    "n_ai": 298,
+    "events_ctl": 176,
+    "n_ctl": 321,
+    "outcome": "Improvement on Global Perceived Effect at 12 wk (coprimary; PSFS coprimary 173/290 vs 218/310 favoured control)",
+    "higher_is_better": true
+   },
+   "notes": "cluster (44 physios); GPE NS, PSFS significantly favoured control (OR 0.41) - could be coded mixed"
+  },
+  {
+   "pmid": "39514264",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "unclear",
+   "notes": "feasibility pilot; only within-group tests"
+  },
+  {
+   "pmid": "39546757",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": "stepped-wedge; AI risk model + care management; preventable HAs -27%"
+  },
+  {
+   "pmid": "39565505",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": "sham-controlled ML EEG neurofeedback, autism"
+  },
+  {
+   "pmid": "39576150",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "39605784",
+   "eligible": false,
+   "exclusion_reason": "suicide-risk CDS alert not described as ML; pilot",
+   "stage": "screening",
+   "direction": "none",
+   "notes": "borderline"
+  },
+  {
+   "pmid": "39614852",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "procedures",
+   "direction": "none",
+   "notes": "h2h-like AI-QCA vs OCT guidance; noninferior; more malapposition with AI"
+  },
+  {
+   "pmid": "39622712",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (general public exercise app)",
+   "stage": "patient",
+   "direction": "ai",
+   "notes": null
+  },
+  {
+   "pmid": "39642634",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "low-risk pregnant patients, prenatal testing education"
+  },
+  {
+   "pmid": "39673635",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "n=18 pilot ChatGPT pre-vasectomy"
+  },
+  {
+   "pmid": "39705915",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "none",
+   "notes": "BERT recommender for helpline counsellors; outcome counsellor self-efficacy"
+  },
+  {
+   "pmid": "39709551",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "patient",
+   "direction": "ai",
+   "notes": "bowel-prep app for colonoscopy; possibly out-of-scope (colonoscopy, polyp detection secondary)"
+  },
+  {
+   "pmid": "39717697",
+   "eligible": false,
+   "exclusion_reason": "non-clinical population (undergraduate students, perfectionism)",
+   "stage": "patient",
+   "direction": "none",
+   "notes": null
+  },
+  {
+   "pmid": "39746186",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "monitoring",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 28,
+    "n_ai": 459,
+    "events_ctl": 32,
+    "n_ctl": 458,
+    "outcome": "Moderate-to-severe AKI within 7 days",
+    "higher_is_better": false
+   },
+   "notes": null
+  },
+  {
+   "pmid": "39765160",
+   "eligible": true,
+   "exclusion_reason": null,
+   "stage": "treatment",
+   "direction": "ai",
+   "notes": null
+  }
+ ]
+}

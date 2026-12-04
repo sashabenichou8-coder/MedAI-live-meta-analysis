@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>MedAI Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MedAI Live">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11121a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<main>
+<section class="wrap" style="padding-top:0">
+  <div class="top">
+    <div>
+      <div class="pill" id="stage">Preliminary map</div>
+      <h1 id="headline">Randomized trials of AI across medicine</h1>
+      <p class="lede" id="lede">A living systematic review and meta-analysis of randomized controlled trials that test an artificial-intelligence tool in clinical care against care without it, in every specialty.</p>
+      <div class="figs" id="figs"></div>
+      <p class="note" id="stageNote"></p>
+    </div>
+    <div class="glass panel" style="display:flex;flex-direction:column">
+      <h3>Included trials by publication year</h3>
+      <p class="note" style="margin:-4px 0 6px" id="yrNote"></p>
+      <div class="cols" id="cols"></div>
+    </div>
+  </div>
+  <div class="glass panel" style="margin-top:20px" id="mapPanel">
+    <h3 id="mapTitle">Where the evidence sits along the care pathway</h3>
+    <div class="mapfig" id="mapfig" role="img" aria-label="Number of included trials at each step of the care pathway"></div>
+    <div class="organs" id="organs" aria-live="polite"><div class="organs-in" id="organsIn"></div></div>
+    <p class="note" id="mapHint">Hover over a step of care (tap on a phone) to see the specialties it covers.</p>
+    <div id="themes" hidden></div>
+  </div>
+</section>
+<section class="wrap">
+  <div class="sec-head"><div><h2 id="cardsTitle">Steps of care</h2><p class="note" id="cardsNote">Each step of care has its own page with its trials, specialties and pooled estimates.</p></div><a href="meta-analysis.html" id="cardsLink">Meta-analyses →</a></div>
+  <div class="cards" id="cards"></div>
+</section>
+</main>
+<script>
+{
+const { VIEW, VIEWS, DOMAINS, DCOL, $, esc, fmt, f2, fmtDate, chrome, load } = OA;
+chrome('index.html');
+const HEAD = {
+  all: n => `${n} randomized trials of AI across medicine`,
+  beyond: n => `${n} randomized trials of AI beyond oncology`,
+  cancer: n => `${n} randomized trials of AI in cancer care`
+};
+const LEDE = {
+  all: 'A living systematic review and meta-analysis of randomized controlled trials that test an artificial-intelligence tool in real clinical care against care without it, in every specialty, organised by the step of care where the AI acts.',
+  beyond: 'Randomized controlled trials of AI outside cancer care: cardiology, psychiatry, anaesthesiology, diabetes, emergency and critical care, rehabilitation and more.',
+  cancer: 'Randomized controlled trials of AI in cancer and precancer care, from OncoAI Live (including colonoscopy and AI scribes in oncology).'
+};
+(async () => {
+  const D = await load(['map', 'forest']);
+  const em = D.map; if (!em) return;
+  const trials = em.trials, n = trials.length;
+  const byDom = Object.fromEntries(DOMAINS.map(d => [d[0], trials.filter(t => t.domain === d[0]).length]));
+  $('stage').textContent = 'Preliminary map · ' + fmtDate(em.snapshot_date);
+  $('stageNote').textContent = em.stage;
+  $('headline').textContent = HEAD[VIEW](n);
+  $('lede').textContent = LEDE[VIEW];
+  const F = D.forest && D.forest.assist || {}, det = F.DET, inMeta = trials.filter(t => t.in_meta).length;
+  const specs = new Set(trials.map(t => t.organ)).size, fav = trials.filter(t => t.swim === 'ai').length;
+  const figs = [[fmt(n), 'trials included'], [fmt(specs), 'specialties'],
+    [det && det.pooled && det.pooled.est ? f2(det.pooled.est) : '—', `pooled RR, detection / new diagnosis${det && det.pooled ? ` (${det.pooled.k} trials)` : ''}`],
+    [`${Math.round(100 * fav / Math.max(1, n))}%`, 'favour AI on the primary outcome']];
+  $('figs').innerHTML = figs.map(f => `<div class="fig1 glass"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+  const lastYear = Math.max(...trials.map(t => t.year || 0)), firstYear = Math.max(2010, Math.min(...trials.map(t => t.year || 9999)));
+  const years = []; for (let y = firstYear; y <= lastYear; y++) years.push(y);
+  const cnt = years.map(y => trials.filter(t => t.year === y).length), max = Math.max(1, ...cnt);
+  const early = trials.filter(t => t.year && t.year < firstYear).length;
+  $('yrNote').textContent = `${trials.filter(t => t.year >= lastYear - 2).length} of ${n} published since ${lastYear - 2}${early ? ` · ${early} before 2010 not shown` : ''}`;
+  const drawCols = () => { const narrow = $('cols').clientWidth / years.length < 40;
+    $('cols').innerHTML = years.map((y, i) => `<div class="col${i === years.length - 1 ? ' last' : ''}"><em>${narrow && cnt[i] < max / 4 ? '' : cnt[i]}</em><i style="height:${Math.max(2, 80 * cnt[i] / max)}%"></i><small>${narrow ? (y % 2 === lastYear % 2 ? "'" + String(y).slice(2) : '') : y}</small></div>`).join(''); };
+  new ResizeObserver(drawCols).observe($('cols'));
+  {
+    const box = $('mapfig');
+    const draw = () => {
+      const W = box.clientWidth, H = box.clientHeight, mx = Math.max(1, ...Object.values(byDom)), vertical = W < 600, k = DOMAINS.length;
+      const rMax = vertical ? Math.min(40, H / k / 2 - 4) : Math.min(64, W / k / 2 - 10), r = v => v ? 7 + (rMax - 7) * Math.sqrt(v / mx) : 5;
+      let s = '';
+      DOMAINS.forEach((d, i) => {
+        const v = byDom[d[0]] || 0, col = `var(${d[2]})`, x = vertical ? 56 : (W / k) * (i + .5), y = vertical ? (H / k) * (i + .5) : H * .44;
+        if (i < k - 1) s += `<line x1="${x}" y1="${y}" x2="${vertical ? 56 : (W / k) * (i + 1.5)}" y2="${vertical ? (H / k) * (i + 1.5) : y}" stroke="var(--faint)" stroke-width="2" stroke-dasharray="3 6"/>`;
+        s += `<a href="category.html#${d[3]}" data-s="${d[3]}" class="node"><circle cx="${x}" cy="${y}" r="${r(v) + 8}" fill="${col}" opacity=".14"/><circle cx="${x}" cy="${y}" r="${r(v)}" fill="${col}" opacity="${v ? .9 : .35}"/>`;
+        if (vertical) { const tx = 56 + rMax + 22;
+          s += `<text x="${tx}" y="${y - 2}" font-size="22" font-weight="800">${v}</text><text x="${tx}" y="${y + 18}" font-size="14" style="fill:var(--mute)">${esc(d[1])}</text>`; }
+        else {
+          const parts = d[1].split(/ & /), ly = H * .44 + rMax + 30;
+          s += `<text x="${x}" y="${y - r(v) - 14}" text-anchor="middle" font-size="24" font-weight="800">${v}</text><text x="${x}" y="${ly}" text-anchor="middle" font-size="14" style="fill:var(--mute)">${parts.map((t, j) => `<tspan x="${x}" dy="${j ? 18 : 0}">${esc(t)}${j < parts.length - 1 ? ' &amp;' : ''}</tspan>`).join('')}</text>`;
+        }
+        s += '</a>';
+        if (v <= 1) s += `<text x="${vertical ? 56 + rMax + 22 : x}" y="${vertical ? y + 38 : H * .44 + rMax + 70}" ${vertical ? '' : 'text-anchor="middle"'} font-size="13" font-weight="700" style="fill:var(--coral)">evidence gap</text>`;
+      });
+      box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+      box.querySelectorAll('a.node').forEach(a => {
+        let touchFirst = false;
+        a.addEventListener('pointerdown', e => { touchFirst = e.pointerType !== 'mouse' && openSlug !== a.dataset.s; });
+        a.addEventListener('mouseenter', () => showOrgans(a.dataset.s));
+        a.addEventListener('focus', () => showOrgans(a.dataset.s));
+        a.addEventListener('click', e => { if (touchFirst) { e.preventDefault(); touchFirst = false; showOrgans(a.dataset.s); } });
+      });
+      if (openSlug) mark(openSlug);
+    };
+    /* specialties covered by each step of care: unfolds on hover, on tap for touch screens */
+    let openSlug = null, hideT = null;
+    const mark = sl => box.querySelectorAll('a.node').forEach(a => a.classList.toggle('on', a.dataset.s === sl));
+    const showOrgans = sl => {
+      clearTimeout(hideT); openSlug = sl; mark(sl);
+      const d = DOMAINS.find(x => x[3] === sl), ts = trials.filter(t => t.domain === d[0]);
+      const c = {}; ts.forEach(t => { const o = t.organ || 'Not specified'; c[o] = (c[o] || 0) + 1; });
+      const list = Object.entries(c).sort((a, b) => b[1] - a[1]), mx = Math.max(1, ...list.map(x => x[1]));
+      const fa = ts.filter(t => t.swim === 'ai').length;
+      $('organsIn').innerHTML = `<div class="og-head"><span class="dot" style="background:${DCOL[d[0]]}"></span><b>${esc(d[1])}</b><span>${ts.length} ${ts.length === 1 ? 'trial' : 'trials'} · ${list.length} ${list.length === 1 ? 'specialty' : 'specialties'} · ${fa} favour AI</span><a href="category.html#${sl}">Open →</a></div>`
+        + (list.length ? `<div class="og-list">${list.map(([o, n]) => `<div class="og"><span>${esc(o)}</span><i style="--w:${100 * n / mx}%;--c:${DCOL[d[0]]}"></i><b>${n}</b></div>`).join('')}</div>` : '<p class="note">No trial yet.</p>');
+      $('organs').classList.add('open'); $('mapHint').hidden = true;
+    };
+    $('mapPanel').addEventListener('mouseleave', () => { if (matchMedia('(hover: hover)').matches) hideT = setTimeout(() => { $('organs').classList.remove('open'); openSlug = null; mark(null); $('mapHint').hidden = false; }, 350); });
+    $('organs').addEventListener('mouseenter', () => clearTimeout(hideT));
+    new ResizeObserver(draw).observe(box);
+  }
+  const SM = F.SMOK && F.SMOK.pooled;
+  $('cards').innerHTML = DOMAINS.map(d => {
+    const ts = trials.filter(t => t.domain === d[0]), b = det && det.by_domain && det.by_domain[d[0]];
+    const fa = ts.filter(t => t.swim === 'ai').length, top = Object.entries(ts.reduce((c, t) => (c[t.organ] = (c[t.organ] || 0) + 1, c), {})).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]);
+    let r = b && b.est ? `Detection: <b>RR ${f2(b.est)} [${f2(b.lo)}, ${f2(b.hi)}]</b>, ${b.k} trials` : d[3] === 'patient' && SM && SM.est ? `Smoking abstinence: <b>RR ${f2(SM.est)} [${f2(SM.lo)}, ${f2(SM.hi)}]</b>, ${SM.k} trials` : ts.length ? `<b>${fa}</b> of ${ts.length} favour AI on the primary outcome` : 'No eligible trial yet';
+    if (top.length) r += `<br><span style="color:var(--mute)">${top.map(esc).join(' · ')}</span>`;
+    return `<a class="cat glass" href="category.html#${d[3]}" style="--c:${DCOL[d[0]]}"><h3>${esc(d[1])}</h3><div class="k">${byDom[d[0]]}<small>${byDom[d[0]] === 1 ? 'trial' : 'trials'}</small></div><div class="r">${r}</div></a>`;
+  }).join('');
+})();
+}
+</script>
+</body>
+</html>

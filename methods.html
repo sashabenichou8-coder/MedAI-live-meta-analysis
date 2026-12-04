@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Methods · MedAI Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MedAI Live">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11121a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<style>
+.flow{display:grid;gap:14px;max-width:760px;margin:0 auto}
+.fl-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:center}
+.fl-box{border:1px solid var(--edge);border-radius:14px;padding:12px 16px;background:var(--glass2)}
+.fl-box b.n{display:block;font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.fl-box span{color:var(--mute);font-size:13.5px}
+.fl-side{border-color:color-mix(in srgb,var(--coral) 35%,transparent);background:color-mix(in srgb,var(--coral) 8%,var(--glass2))}
+.fl-add{border-color:color-mix(in srgb,var(--mint) 45%,transparent);background:color-mix(in srgb,var(--mint) 10%,var(--glass2))}
+.fl-final{border:0;color:#fff;background:linear-gradient(135deg,var(--lead),color-mix(in srgb,var(--lead) 70%,var(--lav)))}
+.fl-final span{color:rgba(255,255,255,.85)}
+.fl-box ul{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--mute)}
+@media(max-width:640px){.fl-row{grid-template-columns:minmax(0,1fr)}}
+.agents{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px}
+table.res td,table.res th{text-align:left}
+</style>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<main class="wrap">
+<section class="pagehead">
+  <h1>Methods</h1>
+  <p class="lede">How trials are found, selected, extracted, double-checked and synthesised. The full protocol shared by all agents is in <a href="docs/PROTOCOL.md">docs/PROTOCOL.md</a>.</p>
+  <p class="note" id="stageNote"></p>
+</section>
+<section style="padding-top:0">
+  <h2 style="margin-bottom:12px">Eligibility (PICOS)</h2>
+  <div class="glass panel"><div class="tablewrap"><table class="res">
+    <tr><th>Population</th><td>Patients, or clinicians caring for patients, in real clinical care in any specialty. Trials in healthy volunteers or non-clinical populations (general wellbeing, stress in students or workers without a condition) are excluded.</td></tr>
+    <tr><th>Intervention</th><td>An artificial-intelligence tool used prospectively: machine or deep learning, computer-aided detection or diagnosis, prediction models, natural language processing, large language models, chatbots with AI, reinforcement learning. Rule-based decision support and feedback controllers without machine learning (e.g. classic closed-loop anaesthesia or insulin controllers) are excluded.</td></tr>
+    <tr><th>Comparator</th><td>The same care without the AI tool, or a non-AI version of the same intervention. Head-to-head comparisons of two AI tools are flagged.</td></tr>
+    <tr><th>Outcomes</th><td>Any primary outcome, coded for direction of effect (SWiM). Pooled when trials share a binary outcome: detection / new diagnosis, smoking abstinence.</td></tr>
+    <tr><th>Design</th><td>Randomized controlled trials (individual, cluster, crossover, stepped-wedge, factorial), main report with results, English, 2010 onwards (earlier trials kept when found).</td></tr>
+  </table></div></div>
+</section>
+<section>
+  <h2 style="margin-bottom:12px">Study flow</h2>
+  <div class="glass panel"><div class="flow" id="flow"><p class="note">Loading…</p></div></div>
+</section>
+<section>
+  <h2 style="margin-bottom:6px">Search by specialty blocks</h2>
+  <p class="note" style="margin-bottom:12px">PubMed was searched by four AI agents, each covering a block of specialties with at least 15 queries combining AI terms with randomized designs, related-article searches on key trials and harvesting of the trials listed in recent systematic reviews. Every candidate's abstract was read before a decision.</p>
+  <div class="agents" id="agents"></div>
+</section>
+<section id="quality">
+  <h2 style="margin-bottom:6px">Quality control</h2>
+  <div class="glass panel prose" style="max-width:none" id="qc"></div>
+</section>
+<section>
+  <h2 style="margin-bottom:12px">Classification and synthesis</h2>
+  <div class="glass panel prose" style="max-width:none">
+    <p><b>Step of care.</b> Each trial is placed at the step where the AI acts: screening and early detection (asymptomatic or at-risk people), triage and diagnosis (symptomatic patients), treatment decisions, procedures and surgery, monitoring and deterioration, patient-facing tools, clinical documentation.</p>
+    <p><b>Meta-analysis.</b> Random-effects models (REML, metafor) on log risk ratios, with 95% prediction intervals, for outcomes shared by several trials. Detection / new diagnosis pools AI-assisted detection of precancerous and cancerous lesions (from OncoAI Live) with AI-enabled case-finding in other conditions (low ejection fraction, atrial fibrillation, osteoporosis, advanced liver disease, dementia); subgroups by population and by step of care. Smoking abstinence pools chatbot-supported cessation trials with biochemically verified or self-reported abstinence.</p>
+    <p><b>Narrative synthesis.</b> All other trials are synthesised by the direction of their primary outcome (Synthesis Without Meta-analysis, SWiM): favours AI, no significant difference, mixed, unclear, favours control. These counts are descriptive and do not weigh trials by size.</p>
+    <p><b>Living updates.</b> The search will be re-run regularly, with new records screened by the same double-agent process; every update is dated.</p>
+    <p><b>Limitations.</b> Abstracts only; no full text, no risk-of-bias assessment yet; no human verification yet; the agents may miss trials whose abstracts do not mention AI; the PubMed-only search will be complemented by EMBASE.</p>
+  </div>
+</section>
+</main>
+<script>
+{
+const { $, esc, fmt, fmtDate, chrome, load } = OA;
+chrome('methods.html');
+const AG = { beaumont: ['Beaumont', 'Gastroenterology, surgery, anaesthesia'], harvey: ['Harvey', 'Cardiology, critical care, emergency, respiratory'],
+  avicenne: ['Avicenne', 'Endocrinology, ophthalmology, nephrology, infection, primary care, paediatrics, obstetrics'], charcot: ['Charcot', 'Neurology, mental health, imaging, dermatology, rehabilitation, patient chatbots'] };
+(async () => {
+  const D = await load(['map']); const em = D.mapAll || D.map; if (!em) return;
+  const P = em.prisma;
+  $('stageNote').textContent = em.stage;
+  const box = (cls, n, t, extra = '') => `<div class="fl-box ${cls}"><b class="n">${fmt(n)}</b><span>${t}</span>${extra}</div>`;
+  const ul = o => `<ul>${Object.entries(o).map(([k, v]) => `<li>${esc(k)}: <b>${v}</b></li>`).join('')}</ul>`;
+  const exA = Object.values(P.excluded_after).reduce((a, b) => a + b, 0);
+  $('flow').innerHTML = [
+    `<div class="fl-row">${box('', P.hits, `PubMed records retrieved by ${P.queries} queries (with overlap between queries and agents)`)}<div></div></div>`,
+    `<div class="fl-row">${box('', P.assessed, 'unique records assessed on title and abstract')}${box('fl-side', P.screened_out + P.out_of_scope, 'excluded', ul({ 'Not an RCT of an AI tool in real care, protocol, review or secondary analysis': P.screened_out, 'Cancer population or AI scribe (handled by OncoAI Live)': P.out_of_scope }))}</div>`,
+    `<div class="fl-row">${box('', P.included_search, 'trials included by the search agents')}${box('fl-side', exA, 'excluded at merging', ul(P.excluded_after))}</div>`,
+    `<div class="fl-row">${box('', P.included_search - exA, 'trials re-assessed blind by a second agent')}${box('fl-side', em.excluded_review || 0, 'excluded at blinded second review and adjudication', '<ul><li>Mostly non-clinical populations and chatbots or controllers without machine learning</li></ul>')}</div>`,
+    `<div class="fl-row">${box('', P.included_search - exA - (em.excluded_review || 0), 'trials beyond oncology')}${box('fl-add', P.imported.oncoai + P.imported.scribes + P.imported.crosscheck, 'added', ul({ 'Cancer and precancer trials from OncoAI Live': P.imported.oncoai, 'Ambient AI scribe trials (OncoAI Live companion review)': P.imported.scribes, 'Found when cross-checking excluded records': P.imported.crosscheck }))}</div>`,
+    `<div class="fl-row">${box('fl-final', P.included, `randomized trials included (${fmtDate(em.snapshot_date)})`)}<div></div></div>`].join('');
+  $('agents').innerHTML = Object.entries(AG).map(([k, [n, b]]) => `<div class="glass panel"><h3>${n}</h3><p class="note" style="margin:6px 0 0">${esc(b)}</p></div>`).join('')
+    + `<div class="glass panel"><h3>Pinel and Bichat</h3><p class="note" style="margin:6px 0 0">Blinded second reviewers: re-assessed every trial included by the search agents (eligibility, step of care, direction of effect, 2×2 counts) without seeing the first decisions.</p></div>`;
+  const R = em.reliability;
+  $('qc').innerHTML = `<p><b>Overlapping searches.</b> The four specialty blocks overlap on purpose (e.g. anaesthesia, rehabilitation, chatbots): trials found by more than one agent were merged, and their records compared.</p>`
+    + (R ? `<p><b>Blinded second review.</b> ${esc(R.text)}</p>${R.table ? `<div class="tablewrap"><table class="res"><thead><tr><th>Item</th><th>Assessed by both</th><th>Agreement</th><th>Cohen κ</th></tr></thead><tbody>${R.table.map(r => `<tr><td>${esc(r.item)}</td><td>${fmt(r.n)}</td><td>${r.agree}/${r.n} (${Math.round(100 * r.agree / r.n)}%)</td><td>${r.kappa == null ? '—' : r.kappa.toFixed(2)}</td></tr>`).join('')}</tbody></table></div>` : ''}`
+      : '<p><b>Blinded second review.</b> In progress: every trial included by the search agents is being re-assessed by a second agent that does not see the first decisions; agreement statistics will appear here.</p>')
+    + `<p><b>Imported data.</b> Cancer and precancer trials and the ambient AI scribe review come from OncoAI Live, where each trial was selected and extracted twice independently (detection effect sizes: eligibility κ = 0.91, risk ratios within 2%; scribes: κ = 0.89).</p>`;
+})();
+}
+</script>
+</body>
+</html>

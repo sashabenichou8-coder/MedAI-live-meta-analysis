@@ -1,0 +1,216 @@
+{
+ "agent": "Trousseau",
+ "decisions": [
+  {
+   "pmid": "32861271",
+   "direction": "mixed",
+   "rationale": "Co-primary: seizure-hour recognition significantly improved; neonate-level sensitivity/specificity not improved."
+  },
+  {
+   "pmid": "33599773",
+   "stage": "treatment",
+   "rationale": "AI decision aid gives personalized TKR outcome estimates to inform treatment choice."
+  },
+  {
+   "pmid": "34422243",
+   "direction": "mixed",
+   "rationale": "No named primary; diagnostic accuracy and QoL significant, mortality/readmission not."
+  },
+  {
+   "pmid": "34499665",
+   "stage": "diagnosis",
+   "rationale": "Adults with cough at acute primary care are symptomatic; CAD aids TB diagnosis."
+  },
+  {
+   "pmid": "35713224",
+   "stage": "patient",
+   "rationale": "At-home smartphone AI dental monitoring used by patients themselves for self-care."
+  },
+  {
+   "pmid": "35759328",
+   "direction": "none",
+   "rationale": "Primary abstinence OR 1.52, 95% CI 1.00-2.31, P=.05; not clearly significant."
+  },
+  {
+   "pmid": "35939288",
+   "stage": "treatment",
+   "rationale": "RL engine allocates CBT session intensity weekly: therapy dosing decision."
+  },
+  {
+   "pmid": "36034568",
+   "stage": "diagnosis",
+   "rationale": "AI medical assistant streamlines outpatient workup of symptomatic children; patient self-use not stated."
+  },
+  {
+   "pmid": "36413390",
+   "direction": "none",
+   "rationale": "Primary PHQ-9 difference not established; pilot could not establish effectiveness."
+  },
+  {
+   "pmid": "36805199",
+   "direction": "unclear",
+   "rationale": "No named primary; mostly within-group changes, AI-vs-control comparisons not reported."
+  },
+  {
+   "pmid": "37484677",
+   "direction": "mixed",
+   "rationale": "No named primary; retention not significant, urine positivity significantly lower."
+  },
+  {
+   "pmid": "38053732",
+   "direction": "mixed",
+   "rationale": "No named primary; superiority on some outcomes, equivalence on most."
+  },
+  {
+   "pmid": "38880206",
+   "direction": "unclear",
+   "rationale": "Abstract not available."
+  },
+  {
+   "pmid": "38913882",
+   "direction": "unclear",
+   "rationale": "No named primary; reported abstinence benefit is a complete-case subgroup."
+  },
+  {
+   "pmid": "39407328",
+   "stage": "patient",
+   "rationale": "Home ML-individualised cognitive training used by patients themselves (digital therapeutic)."
+  },
+  {
+   "pmid": "39432806",
+   "direction": "mixed",
+   "rationale": "Co-primaries split: GPE no difference; PSFS significantly favoured control."
+  },
+  {
+   "pmid": "39546757",
+   "direction": "mixed",
+   "rationale": "Co-primaries split: preventable admissions significantly reduced; preventable ED visits not."
+  },
+  {
+   "pmid": "40402551",
+   "stage": "patient",
+   "rationale": "AI telerehabilitation app used by patients at home: patient-facing digital therapeutic."
+  },
+  {
+   "pmid": "40498657",
+   "direction": "unclear",
+   "rationale": "Only within-group LTEQ increase reported; no between-group primary comparison."
+  },
+  {
+   "pmid": "40636362",
+   "direction": "unclear",
+   "rationale": "Anxiety between-group significance not reported; only pain (secondary) significant."
+  },
+  {
+   "pmid": "40895105",
+   "stage": "patient",
+   "rationale": "Self-guided AI cognitive telerehabilitation used by patients themselves."
+  },
+  {
+   "pmid": "41093023",
+   "stage": "patient",
+   "rationale": "AI gives feedback directly to children during drawing therapy: patient-facing digital therapy."
+  },
+  {
+   "pmid": "41112505",
+   "stage": "treatment",
+   "rationale": "AI decision aid gives personalized TKR predictions for treatment decision; consistent with 33599773."
+  },
+  {
+   "pmid": "41296540",
+   "direction": "unclear",
+   "rationale": "Only within-group changes reported; no between-group primary comparison."
+  },
+  {
+   "pmid": "41360622",
+   "stage": "diagnosis",
+   "rationale": "DL guidance and automated echo measurements for diagnostic imaging in cardiac patients."
+  },
+  {
+   "pmid": "41404733",
+   "stage": "diagnosis",
+   "rationale": "AI automated echocardiographic analysis in diagnostic imaging workflow."
+  },
+  {
+   "pmid": "41491380",
+   "stage": "treatment",
+   "rationale": "Staff-facing ML targeting of inpatient interpreter services; not used by patients."
+  },
+  {
+   "pmid": "41502788",
+   "stage": "patient",
+   "rationale": "Patients use gamified ML interactive language lab: patient-facing digital therapeutic."
+  },
+  {
+   "pmid": "41548028",
+   "stage": "patient",
+   "rationale": "GPT-4 WeChat agent used by patients for postoperative self-management."
+  },
+  {
+   "pmid": "41555035",
+   "stage": "patient",
+   "rationale": "Patient-facing LLM chatbot used independently by patients before specialist visit."
+  },
+  {
+   "pmid": "41556527",
+   "stage": "patient",
+   "rationale": "Patients use CNN app on their own effluent images to guide bowel preparation."
+  },
+  {
+   "pmid": "42092465",
+   "direction": "unclear",
+   "rationale": "Feasibility trial, not powered for effectiveness; no efficacy primary."
+  },
+  {
+   "pmid": "42135463",
+   "stage": "treatment",
+   "rationale": "Graft-loss prediction supports treatment-planning discussions, not deterioration monitoring."
+  },
+  {
+   "pmid": "42289524",
+   "stage": "patient",
+   "rationale": "Parents use AI feedback app for home exercise program: digital therapeutic."
+  },
+  {
+   "pmid": "42531919",
+   "stage": "patient",
+   "rationale": "AI home exercise app with real-time feedback used by patients themselves."
+  },
+  {
+   "pmid": "42613609",
+   "stage": "patient",
+   "rationale": "Smartphone closed-loop risk-factor self-management system used by patients."
+  },
+  {
+   "pmid": "42744796",
+   "direction": "mixed",
+   "rationale": "No named primary; anxiety/depression significant, cognition/QoL/memory not."
+  },
+  {
+   "pmid": "42776790",
+   "stage": "patient",
+   "rationale": "Home-based CV/AI hand rehabilitation program used by children: digital therapeutic."
+  },
+  {
+   "pmid": "42870464",
+   "direction": "unclear",
+   "rationale": "Primaries are feasibility/acceptability in AI arm only; no comparative efficacy primary."
+  },
+  {
+   "pmid": "42932589",
+   "stage": "screening",
+   "direction": "none",
+   "rationale": "Routine fetal anomaly scan is screening; primary diagnostic performance not significantly different."
+  },
+  {
+   "pmid": "43024358",
+   "direction": "none",
+   "rationale": "Primary information needs: AI vs standard care not significant."
+  },
+  {
+   "pmid": "43048053",
+   "direction": "harm",
+   "rationale": "Primary mental effort higher with AI assistance than without."
+  }
+ ]
+}

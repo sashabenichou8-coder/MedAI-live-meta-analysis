@@ -1,0 +1,2263 @@
+{
+ "agent": "Harvey",
+ "block": "Cardiology, critical care, emergency, respiratory",
+ "queries": [
+  {
+   "q": "(electrocardiogram OR ECG) AND (AI OR deep learning OR machine learning) AND (RCT[pt] OR pragmatic trial OR cluster randomized)",
+   "n": 44
+  },
+  {
+   "q": "AI/ML MeSH+tiab AND (sepsis OR clinical deterioration OR early warning OR rapid response) AND (RCT[pt] OR randomized[ti] OR stepped wedge)",
+   "n": 54
+  },
+  {
+   "q": "AI/ML MeSH+tiab AND (intensive care OR critical care OR ICU OR mechanical ventilation OR hypotension) AND (RCT[pt] OR randomized[ti])",
+   "n": 286
+  },
+  {
+   "q": "AI/ML MeSH+tiab AND (echocardiography OR heart failure OR cardiomyopathy) AND (RCT[pt] OR randomized[ti])",
+   "n": 113
+  },
+  {
+   "q": "AI/ML MeSH+tiab AND (emergency department OR triage OR chest pain OR myocardial infarction) AND (RCT[pt] OR randomized[ti])",
+   "n": 147
+  },
+  {
+   "q": "AI/ML/chatbot/LLM AND (hypertension OR blood pressure OR cardiac rehabilitation OR anticoagulation OR CAD) AND (RCT[pt] OR randomized[ti]) [first 200 not screened further; superseded by title-level queries]",
+   "n": 277
+  },
+  {
+   "q": "AI terms[ti] AND (randomized[ti] OR trial[ti] OR RCT[pt]) AND cardiac/cardiovascular/heart/atrial/coronary/hypertension/echo",
+   "n": 346
+  },
+  {
+   "q": "AI terms[ti] AND (randomized[ti] OR trial[ti] OR RCT[pt]) AND COPD/asthma/sleep apnea/pulmonary/respiratory/ventilation/pneumonia",
+   "n": 217
+  },
+  {
+   "q": "AI terms[ti] AND randomized[ti] AND cardiac/heart/atrial/coronary/hypertension/echo/ECG/BP",
+   "n": 184
+  },
+  {
+   "q": "AI terms[ti] AND randomized[ti] AND sepsis/intensive care/critically ill/ED/deterioration/readmission/triage/inpatients/ward [tiab]",
+   "n": 99
+  },
+  {
+   "q": "AI terms[ti] AND randomized[ti] AND COPD/asthma/apnea/respiratory/ventilation/pulmonary/lung/oxygen [tiab]",
+   "n": 58
+  },
+  {
+   "q": "AI terms[ti] AND RCT[pt] NOT randomized[ti] AND cardiac/heart/atrial/coronary/hypertension/ECG/hypotension/cardiovascular",
+   "n": 119
+  },
+  {
+   "q": "AI terms[ti] AND RCT[pt] NOT randomized[ti] AND sepsis/ICU/critically ill/ED/deterioration/readmission/COPD/asthma/apnea/ventilation",
+   "n": 51
+  },
+  {
+   "q": "atrial fibrillation AND (smartwatch OR PPG OR ML OR AI OR DL) AND randomized[ti] AND screening",
+   "n": 28
+  },
+  {
+   "q": "(AI OR ML OR DL OR reinforcement learning OR closed-loop) AND (ventilation/weaning/oxygen/sedation/vasopressor/fluid) AND (intensive care OR critically ill) AND randomized[ti]",
+   "n": 90
+  },
+  {
+   "q": "(AI OR ML OR predictive model OR risk prediction) AND (readmission OR mortality prediction OR serious illness conversation) AND randomized/stepped-wedge[ti] AND hospital",
+   "n": 27
+  },
+  {
+   "q": "(AI OR ML OR chatbot OR conversational agent OR DL) AND (anticoagulation/warfarin/adherence/cardiac rehab/HF/hypertension) AND randomized[ti] AND (app OR smartphone OR digital OR mobile)",
+   "n": 50
+  },
+  {
+   "q": "(AI OR ML OR DL OR chatbot OR computer-aided) AND (COPD/asthma/sleep apnea/CPAP/PE/pneumonia/TB) AND (randomized[ti] OR RCT[pt]) NOT protocol[ti]",
+   "n": 143
+  },
+  {
+   "q": "(AI OR ML OR DL OR computer-aided OR neural network) AND (ED OR prehospital OR ambulance OR emergency medical OR chest pain) AND randomized/stepped-wedge[ti] NOT protocol[ti]",
+   "n": 39
+  },
+  {
+   "q": "(AI OR ML OR DL OR CT-FFR OR AI-QCT) AND (coronary/PCI/angiography/myocardial perfusion) AND randomized[ti] NOT protocol[ti]",
+   "n": 191
+  },
+  {
+   "q": "(hypotension prediction index OR ML-derived OR AI) AND (hypotension OR hemodynamic) AND (ICU/postoperative/cardiac surgery) AND (randomized[ti] OR RCT[pt])",
+   "n": 47
+  },
+  {
+   "q": "(ML OR AI OR predictive analytics OR DL) AND (ICU OR critical care) AND randomized clinical/controlled trial[ti] NOT protocol NOT secondary analysis",
+   "n": 38
+  },
+  {
+   "q": "AI/ML/DL [tiab] AND (heart failure/AF/hypertension/BP [ti]) AND randomized[ti] AND 2025:2026 NOT protocol",
+   "n": 16
+  },
+  {
+   "q": "Targeted author/known-trial searches from SR harvest (Upton PROTEUS; Persell; Labovitz; CT-FFR TARGET/Qian; De Backer PREDICT-LAA; Horne ENCOURAGE; Wang AF stepped-wedge; Bailey/Kollef deterioration alerts)",
+   "n": 14
+  },
+  {
+   "q": "Harvested SR: Artificial intelligence in cardiovascular care: SR/MA of RCTs (PMID 42602970, PMC full text, 31 RCTs)",
+   "n": 31
+  }
+ ],
+ "included": [
+  {
+   "pmid": "29435343",
+   "year": 2017,
+   "first_author": "Shimabukuro",
+   "journal": "BMJ Open Respir Res",
+   "title": "Effect of a machine learning-based severe sepsis prediction algorithm on patient survival and hospital length of stay: a randomised clinical trial.",
+   "specialty": "Critical care",
+   "condition": "Sepsis (ICU)",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 142,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Average hospital length of stay",
+   "main_result": "LOS 10.3 vs 13.0 days (p=0.042); in-hospital mortality -12.4 percentage points (p=0.018) with ML sepsis alert (InSight).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "n = analysed (67 AI, 75 control); factorial open-label; mortality secondary"
+  },
+  {
+   "pmid": "33404620",
+   "year": 2021,
+   "first_author": "Blomberg",
+   "journal": "JAMA Netw Open",
+   "title": "Effect of Machine Learning on Dispatcher Recognition of Out-of-Hospital Cardiac Arrest During Calls to Emergency Medical Services: A Randomized Clinical Trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Out-of-hospital cardiac arrest (dispatch)",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 5242,
+   "n_unit": "encounters",
+   "country": "Denmark",
+   "primary_endpoint": "Dispatcher recognition of confirmed OHCA",
+   "main_result": "Recognition 93.1% (296/318) with ML alert vs 90.5% (304/336) without (P=0.15).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 296,
+    "n_ai": 318,
+    "events_ctl": 304,
+    "n_ctl": 336,
+    "outcome": "Dispatcher recognition of confirmed OHCA",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Calls flagged by ML randomized; 654 confirmed OHCA"
+  },
+  {
+   "pmid": "34339438",
+   "year": 2021,
+   "first_author": "Seol",
+   "journal": "PLoS One",
+   "title": "Artificial intelligence-assisted clinical decision support for childhood asthma management: A randomized clinical trial.",
+   "specialty": "Respiratory",
+   "condition": "Childhood asthma",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 184,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Asthma exacerbation within 1 year",
+   "main_result": "AE 12% vs 15% (OR 0.82, 95% CI 0.37-1.96; P=0.63); EHR review time reduced.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "A-GPS AI CDS, pragmatic, 42 clinicians"
+  },
+  {
+   "pmid": "34661550",
+   "year": 2021,
+   "first_author": "Turino",
+   "journal": "J Med Internet Res",
+   "title": "Management and Treatment of Patients With Obstructive Sleep Apnea Using an Intelligent Monitoring System Based on Machine Learning Aiming to Improve Continuous Positive Airway Pressure Treatment Compliance: Randomized Controlled Trial.",
+   "specialty": "Respiratory",
+   "condition": "Obstructive sleep apnoea (CPAP adherence)",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 60,
+   "n_unit": "patients",
+   "country": "Spain",
+   "primary_endpoint": "CPAP compliance at 6 months",
+   "main_result": "Adjusted CPAP use +1.14 h/day (95% CI 0.04-2.23; P=0.047) with ML monitoring system (MiSAOS).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "ML prediction of compliance plus rule-based recommendations"
+  },
+  {
+   "pmid": "34765324",
+   "year": 2021,
+   "first_author": "Chiang",
+   "journal": "IEEE J Transl Eng Health Med",
+   "title": "Using Wearables and Machine Learning to Enable Personalized Lifestyle Recommendations to Improve Blood Pressure.",
+   "specialty": "Cardiology",
+   "condition": "Elevated BP / stage 1 hypertension",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 25,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Change in blood pressure",
+   "main_result": "SBP/DBP fell 3.8/2.3 mmHg with ML-personalised lifestyle recommendations vs 0.3/0.9 mmHg without; significance not reported in abstract.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Small randomized experiment embedded in a cohort study; random forest model"
+  },
+  {
+   "pmid": "36713002",
+   "year": 2022,
+   "first_author": "Hill",
+   "journal": "Eur Heart J Digit Health",
+   "title": "Identification of undiagnosed atrial fibrillation using a machine learning risk-prediction algorithm and diagnostic testing (PULsE-AI) in primary care: a multi-centre randomized controlled trial in England.",
+   "specialty": "Cardiology",
+   "condition": "Undiagnosed atrial fibrillation",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 23745,
+   "n_unit": "patients",
+   "country": "UK",
+   "primary_endpoint": "AF/related arrhythmia diagnoses in high-risk participants",
+   "main_result": "5.63% vs 4.93% in high-risk participants (OR 1.15, 0.77-1.73; P=0.49) (PULsE-AI).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Primary care, 6 practices"
+  },
+  {
+   "pmid": "36508316",
+   "year": 2023,
+   "first_author": "Lee",
+   "journal": "Ann Am Thorac Soc",
+   "title": "Artificial Intelligence Solution for Chest Radiographs in Respiratory Outpatient Clinics: Multicenter Prospective Randomized Clinical Trial.",
+   "specialty": "Respiratory",
+   "condition": "Abnormal lung findings on chest radiograph",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 323,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Physician diagnostic accuracy (AUROC) for abnormal CXR",
+   "main_result": "AUROC 0.840 vs 0.718 (P=0.017) at CXR level with AI-assisted interpretation by non-radiologists.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Respiratory outpatient clinics; lesions include nodules but population not cancer"
+  },
+  {
+   "pmid": "36788769",
+   "year": 2023,
+   "first_author": "Hwang",
+   "journal": "Korean J Radiol",
+   "title": "Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Acute respiratory symptoms (ED chest radiograph)",
+   "stage": "diagnosis",
+   "ai_type": "CADe/CADx",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 3576,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Sensitivity of CXR interpretation for acute thoracic disease",
+   "main_result": "Sensitivity 67.2% (317/472) vs 66.0% (324/491) (OR 1.02, 0.70-1.49; P=0.92).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 317,
+    "n_ai": 472,
+    "events_ctl": 324,
+    "n_ctl": 491,
+    "outcome": "Correct detection of acute thoracic disease (sensitivity)",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Lunit INSIGHT CXR; pragmatic"
+  },
+  {
+   "pmid": "36842541",
+   "year": 2023,
+   "first_author": "Wilson",
+   "journal": "J Pain Symptom Manage",
+   "title": "Effect of an Artificial Intelligence Decision Support Tool on Palliative Care Referral in Hospitalized Patients: A Randomized Clinical Trial.",
+   "specialty": "Hospital medicine",
+   "condition": "Hospitalized patients needing palliative care",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "stepped-wedge",
+   "n": 2544,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Palliative care consultation",
+   "main_result": "Higher palliative care consultation rate (IRR 1.44, 1.11-1.92); exploratory lower 60/90-day readmission.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Cluster stepped-wedge across 12 nursing units; 1717 analysed"
+  },
+  {
+   "pmid": "37020027",
+   "year": 2023,
+   "first_author": "He",
+   "journal": "Nature",
+   "title": "Blinded, randomized trial of sonographer versus AI cardiac function assessment.",
+   "specialty": "Cardiology",
+   "condition": "LVEF assessment (echocardiography)",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "replace",
+   "design": "parallel",
+   "n": 3495,
+   "n_unit": "encounters",
+   "country": "USA",
+   "primary_endpoint": "Proportion of studies with >5% LVEF change by cardiologist",
+   "main_result": "16.8% AI vs 27.2% sonographer (difference -10.4%, -13.2 to -7.7; non-inferior and superior).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "EchoNet-RCT; blinded; n = echo studies after exclusion (3769 screened, 274 excluded)"
+  },
+  {
+   "pmid": "42932762",
+   "year": 2024,
+   "first_author": "Upton",
+   "journal": "NEJM AI",
+   "title": "PROTEUS: A Prospective RCT Evaluating Use of AI in Stress Echocardiography.",
+   "specialty": "Cardiology",
+   "condition": "Suspected coronary artery disease (stress echo)",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 2341,
+   "n_unit": "patients",
+   "country": "UK",
+   "primary_endpoint": "Appropriate referral for coronary angiography (AUROC)",
+   "main_result": "AUROC 0.63 vs 0.55; non-inferiority not met (PROTEUS).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "20 UK centres"
+  },
+  {
+   "pmid": "37224994",
+   "year": 2023,
+   "first_author": "Sharma",
+   "journal": "J Card Fail",
+   "title": "Voice-assisted Artificial Intelligence-enabled Screening for Severe Acute Respiratory Syndrome Coronavirus 2 Exposure in Cardiovascular Clinics: Primary Results of the VOICE-COVID-19-II Randomized Trial.",
+   "specialty": "Cardiology",
+   "condition": "Heart failure clinic (SARS-CoV-2 screening)",
+   "stage": "patient",
+   "ai_type": "NLP/LLM",
+   "comparison": "replace",
+   "design": "crossover",
+   "n": 52,
+   "n_unit": "patients",
+   "country": "Canada",
+   "primary_endpoint": "Response concordance (agreement/kappa)",
+   "main_result": "Agreement 96.9% (kappa 0.92) vs 98.5% (kappa 0.95), no difference between Alexa-first and human-first sequences.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Voice assistant (Amazon Alexa) vs health personnel; patients and caregivers"
+  },
+  {
+   "pmid": "38245375",
+   "year": 2024,
+   "first_author": "Persson",
+   "journal": "J Crit Care",
+   "title": "Early prediction of sepsis in intensive care patients using the machine learning algorithm NAVOY® Sepsis, a prospective randomized clinical validation study.",
+   "specialty": "Critical care",
+   "condition": "Sepsis (ICU)",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 304,
+   "n_unit": "patients",
+   "country": "Sweden",
+   "primary_endpoint": "Prognostic accuracy of sepsis prediction",
+   "main_result": "Accuracy 0.79, sensitivity 0.80, specificity 0.78 for sepsis 3 h before onset (NAVOY Sepsis); no between-arm clinical outcome reported in abstract.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Randomized validation study; primary is accuracy not a comparative effect"
+  },
+  {
+   "pmid": "38381351",
+   "year": 2024,
+   "first_author": "Kijpaisalratana",
+   "journal": "Intern Emerg Med",
+   "title": "Real-time machine learning-assisted sepsis alert enhances the timeliness of antibiotic administration and diagnostic accuracy in emergency department patients with sepsis: a cluster-randomized trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Sepsis (ED)",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 574,
+   "n_unit": "patients",
+   "country": "Thailand",
+   "primary_endpoint": "Antibiotics within 1 h",
+   "main_result": "Antibiotics within 1 h 68.4% vs 60.1% (P=0.04); within 3 h 94.5% vs 89.0%.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 175,
+    "n_ai": 256,
+    "events_ctl": 191,
+    "n_ctl": 318,
+    "outcome": "Antibiotic within 1 h",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Counts derived from reported % and arm sizes; retrospectively registered"
+  },
+  {
+   "pmid": "38684860",
+   "year": 2024,
+   "first_author": "Lin",
+   "journal": "Nat Med",
+   "title": "AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial.",
+   "specialty": "Cardiology",
+   "condition": "Hospitalized patients at mortality risk (AI-ECG)",
+   "stage": "monitoring",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 15965,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "90-day all-cause mortality",
+   "main_result": "3.6% vs 4.3% (HR 0.83, 0.70-0.99).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "39 physicians randomized; AI-ECG alert"
+  },
+  {
+   "pmid": "38926427",
+   "year": 2024,
+   "first_author": "Nhat",
+   "journal": "Sci Rep",
+   "title": "Clinical evaluation of AI-assisted muscle ultrasound for monitoring muscle wasting in ICU patients.",
+   "specialty": "Critical care",
+   "condition": "ICU muscle wasting (ultrasound)",
+   "stage": "monitoring",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 20,
+   "n_unit": "patients",
+   "country": "Vietnam",
+   "primary_endpoint": "Muscle loss measurement / reproducibility",
+   "main_result": "Muscle loss similar (26% vs 23%, P=0.13); AI improved reproducibility (ICC 0.999 vs 0.982) and halved scan time (9.4 vs 19.6 min).",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Small pilot"
+  },
+  {
+   "pmid": "39223284",
+   "year": 2024,
+   "first_author": "Adedinsewo",
+   "journal": "Nat Med",
+   "title": "Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial.",
+   "specialty": "Cardiology",
+   "condition": "Peripartum cardiomyopathy / LVSD",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 1232,
+   "n_unit": "patients",
+   "country": "Nigeria",
+   "primary_endpoint": "Identification of LVSD",
+   "main_result": "AI stethoscope 24/587 (4.1%) vs 12/608 (2.0%) (OR 2.12, 1.05-4.27); AI-ECG 3.4% vs 2.0% (P=0.125).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 24,
+    "n_ai": 587,
+    "events_ctl": 12,
+    "n_ctl": 608,
+    "outcome": "LVSD identified (AI stethoscope)",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Pregnant/postpartum women"
+  },
+  {
+   "pmid": "33958795",
+   "year": 2021,
+   "first_author": "Yao",
+   "journal": "Nat Med",
+   "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial.",
+   "specialty": "Cardiology",
+   "condition": "Low ejection fraction",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 22641,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "New diagnosis of low EF within 90 days",
+   "main_result": "2.1% vs 1.6% (OR 1.32, 1.01-1.61; P=0.007) (EAGLE).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 243,
+    "n_ai": 11573,
+    "events_ctl": 177,
+    "n_ctl": 11068,
+    "outcome": "New low-EF diagnosis",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "120 primary care teams cluster-randomized; counts derived from reported %"
+  },
+  {
+   "pmid": "39546757",
+   "year": 2024,
+   "first_author": "Raldow",
+   "journal": "Am J Manag Care",
+   "title": "Proactive care management of AI-identified at-risk patients decreases preventable admissions.",
+   "specialty": "Hospital medicine",
+   "condition": "Preventable admissions in AI-identified high-risk primary care patients",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "stepped-wedge",
+   "n": 3007,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Potentially preventable hospital admissions and ED visits",
+   "main_result": "Preventable admissions level drop -27% (95% CI -44% to -6%); ED visits not significantly changed.",
+   "direction": "mixed",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "48 clinics in pods"
+  },
+  {
+   "pmid": "39614852",
+   "year": 2025,
+   "first_author": "Kim",
+   "journal": "JACC Cardiovasc Interv",
+   "title": "Artificial Intelligence-Based Fully Automated Quantitative Coronary Angiography vs Optical Coherence Tomography-Guided PCI: The FLASH Trial.",
+   "specialty": "Cardiology",
+   "condition": "Coronary artery disease undergoing PCI",
+   "stage": "procedures",
+   "ai_type": "DL imaging",
+   "comparison": "replace",
+   "design": "parallel",
+   "n": 400,
+   "n_unit": "patients",
+   "country": "South Korea",
+   "primary_endpoint": "Post-PCI minimal stent area (OCT)",
+   "main_result": "MSA 6.3 vs 6.2 mm2 (non-inferior, P<0.001); more malapposition with AI-QCA (13.6% vs 5.6%).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "FLASH: AI-QCA vs OCT guidance; non-inferiority met"
+  },
+  {
+   "pmid": "39787945",
+   "year": 2025,
+   "first_author": "Zhang",
+   "journal": "Intensive Crit Care Nurs",
+   "title": "Evaluating the effectiveness of a clinical decision support system (AI-Antidelirium) to improve Nurses' adherence to delirium guidelines in the intensive care unit.",
+   "specialty": "Critical care",
+   "condition": "ICU delirium (nurse adherence)",
+   "stage": "treatment",
+   "ai_type": "other",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 80,
+   "n_unit": "clinicians",
+   "country": "China",
+   "primary_endpoint": "Nurse adherence to delirium interventions",
+   "main_result": "Adherence 75% vs 58% (P<0.01) with AI-AntiDelirium.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "6 ICUs, 2 hospitals; 1040 nurse-days"
+  },
+  {
+   "pmid": "39953289",
+   "year": 2025,
+   "first_author": "Deisenhofer",
+   "journal": "Nat Med",
+   "title": "Artificial intelligence for individualized treatment of persistent atrial fibrillation: a randomized controlled trial.",
+   "specialty": "Cardiology",
+   "condition": "Persistent atrial fibrillation",
+   "stage": "procedures",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 370,
+   "n_unit": "patients",
+   "country": "Europe/USA (multinational)",
+   "primary_endpoint": "Freedom from AF at 12 months",
+   "main_result": "88% vs 70% freedom from AF (log-rank P<0.0001) with AI-guided tailored ablation plus PVI (TAILORED-AF).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "KM estimates; double-blind"
+  },
+  {
+   "pmid": "40175738",
+   "year": 2025,
+   "first_author": "Rossetti",
+   "journal": "Nat Med",
+   "title": "Real-time surveillance system for patient deterioration: a pragmatic cluster-randomized controlled trial.",
+   "specialty": "Hospital medicine",
+   "condition": "In-hospital deterioration",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 60893,
+   "n_unit": "encounters",
+   "country": "USA",
+   "primary_endpoint": "In-hospital mortality and length of stay",
+   "main_result": "Mortality risk HR 0.64 (0.53-0.78); LOS IRR 0.91 (0.90-0.93); unanticipated ICU transfer HR 1.25 (CONCERN EWS).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "74 units cluster-randomized; nursing documentation-pattern ML; preprint version PMID 38883706"
+  },
+  {
+   "pmid": "40484925",
+   "year": 2025,
+   "first_author": "Tsai",
+   "journal": "BMC Med",
+   "title": "Artificial intelligence-assisted diagnosis and prognostication in low ejection fraction using electrocardiograms in inpatient department: a pragmatic randomized controlled trial.",
+   "specialty": "Cardiology",
+   "condition": "Low ejection fraction (inpatients)",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 13631,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "New low EF diagnosis within 30 days",
+   "main_result": "1.5% vs 1.1% (HR 1.50, 1.11-2.03).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 103,
+    "n_ai": 6840,
+    "events_ctl": 75,
+    "n_ctl": 6791,
+    "outcome": "New low-EF diagnosis within 30 days",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Counts derived from reported %"
+  },
+  {
+   "pmid": "40490252",
+   "year": 2025,
+   "first_author": "Scott",
+   "journal": "Pediatrics",
+   "title": "Clinical Decision Support for Septic Shock in the Emergency Department: A Cluster Randomized Trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Paediatric sepsis/septic shock (ED)",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "stepped-wedge",
+   "n": 1331,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Antibiotic and fluid bolus within 1 h",
+   "main_result": "39.0% vs 38.9% (aOR 1.07, 0.61-1.88).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "4 paediatric EDs; encounters 979 vs 352"
+  },
+  {
+   "pmid": "40611485",
+   "year": 2025,
+   "first_author": "Liu",
+   "journal": "J Am Heart Assoc",
+   "title": "Artificial Intelligence-Enabled ECGs for Atrial Fibrillation Identification and Enhanced Oral Anticoagulant Adoption: A Pragmatic Randomized Clinical Trial.",
+   "specialty": "Cardiology",
+   "condition": "Atrial fibrillation (anticoagulation)",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 17817,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "NOAC prescription within 90 days (AI-detected AF)",
+   "main_result": "NOAC 23.3% vs 12.0% (HR 1.85, 1.11-3.07); more AF diagnoses (HR 1.40).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 64,
+    "n_ai": 275,
+    "events_ctl": 29,
+    "n_ctl": 245,
+    "outcome": "NOAC prescription among AI-detected AF",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "233 non-cardiologists randomized; counts derived from %"
+  },
+  {
+   "pmid": "40829121",
+   "year": 2025,
+   "first_author": "Trivedi",
+   "journal": "JMIR Cardio",
+   "title": "Conversational AI Phone Calls to Support Patients With Atrial Fibrillation: Randomized Controlled Trial.",
+   "specialty": "Cardiology",
+   "condition": "Atrial fibrillation self-management",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 103,
+   "n_unit": "patients",
+   "country": "Australia",
+   "primary_endpoint": "Change in AFEQT score",
+   "main_result": "Adjusted difference 2.08 (-7.79 to 11.96; P=0.46).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Conversational AI phone calls; underpowered"
+  },
+  {
+   "pmid": "41326390",
+   "year": 2025,
+   "first_author": "van Dam",
+   "journal": "Nat Commun",
+   "title": "Machine learning for risk stratification in the emergency department (MARS-ED): a randomized controlled trial.",
+   "specialty": "Emergency medicine",
+   "condition": "ED risk stratification (31-day mortality)",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 1303,
+   "n_unit": "patients",
+   "country": "Netherlands",
+   "primary_endpoint": "Prognostic accuracy and clinical impact",
+   "main_result": "AUROC 0.84 vs clinician 0.73-0.76, but treatment changed in 1/644 and no outcome difference (MARS-ED).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Non-inferiority design"
+  },
+  {
+   "pmid": "41360622",
+   "year": 2025,
+   "first_author": "Pettersen",
+   "journal": "Open Heart",
+   "title": "Real-time deep learning-based image guiding and automated left ventricular measurements to reduce test-retest variability.",
+   "specialty": "Cardiology",
+   "condition": "Echocardiographic LV measurements",
+   "stage": "procedures",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 47,
+   "n_unit": "patients",
+   "country": "Norway",
+   "primary_endpoint": "Test-retest variability of LV volumes/GLS",
+   "main_result": "CoV 6% vs 15% (EDV), 10% vs 19% (ESV), 7% vs 11% (GLS); EF similar.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Real-time DL guidance plus automated measurement"
+  },
+  {
+   "pmid": "41404733",
+   "year": 2026,
+   "first_author": "Sakamoto",
+   "journal": "J Am Heart Assoc",
+   "title": "Artificial Intelligence-Based Automated Echocardiographic Analysis and the Workflow of Sonographers: A Randomized Crossover Trial (AI-Echo RCT).",
+   "specialty": "Cardiology",
+   "condition": "Echocardiography workflow",
+   "stage": "procedures",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "crossover",
+   "n": 585,
+   "n_unit": "patients",
+   "country": "Japan",
+   "primary_endpoint": "Examination time and exams per day",
+   "main_result": "Exam time 13.0 vs 14.3 min (P<0.001); 16.7 vs 14.1 exams/day.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "4 sonographers randomized by day"
+  },
+  {
+   "pmid": "41491380",
+   "year": 2026,
+   "first_author": "Barwise",
+   "journal": "J Gen Intern Med",
+   "title": "Improving In-person Interpreter Utilization in Complex Care: Findings from a Stepped-Wedge Cluster Randomized Trial of Integrated Artificial Intelligence.",
+   "specialty": "Hospital medicine",
+   "condition": "Inpatients with non-English language preference",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "stepped-wedge",
+   "n": 1421,
+   "n_unit": "encounters",
+   "country": "USA",
+   "primary_endpoint": "In-person interpreter use",
+   "main_result": "Time to interpreter HR 1.02 (0.81-1.29; P=0.87).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "35 units"
+  },
+  {
+   "pmid": "41507124",
+   "year": 2026,
+   "first_author": "Lin",
+   "journal": "Nat Commun",
+   "title": "AI-enabled electrocardiogram alert for potassium imbalance treatment: a pragmatic randomized controlled trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Dyskalemia (AI-ECG)",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 14989,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "Hyper-/hypokalemia treatment within 3 h",
+   "main_result": "Hyperkalemia treatment 8.0% vs 7.7% (HR 1.05); hypokalemia 2.1% vs 2.4%; benefit only in AI-flagged subgroup.",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 600,
+    "n_ai": 7506,
+    "events_ctl": 576,
+    "n_ctl": 7483,
+    "outcome": "Hyperkalemia-related treatment within 3 h",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "70 emergency physicians randomized; counts derived from %"
+  },
+  {
+   "pmid": "41529829",
+   "year": 2026,
+   "first_author": "Yao",
+   "journal": "J Med Internet Res",
+   "title": "Effects of Artificial Intelligence Recognition-Based Telerehabilitation on Exercise Capacity in Patients With Hypertension: Randomized Controlled Trial.",
+   "specialty": "Cardiology",
+   "condition": "Hypertension (exercise rehabilitation)",
+   "stage": "patient",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 62,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Change in 6-minute walk distance",
+   "main_result": "6MWD +62.8 m (26.3-99.2; P=0.002); SBP -4.1 mmHg.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI motion-recognition telerehabilitation"
+  },
+  {
+   "pmid": "41619752",
+   "year": 2026,
+   "first_author": "Kelshiker",
+   "journal": "Lancet",
+   "title": "Triple cardiovascular disease detection with an artificial intelligence-enabled stethoscope (TRICORDER) in the UK: a cluster-randomised controlled implementation trial.",
+   "specialty": "Cardiology",
+   "condition": "Heart failure, AF, valvular disease detection",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 205,
+   "n_unit": "clusters",
+   "country": "UK",
+   "primary_endpoint": "Incidence of new heart failure diagnosis",
+   "main_result": "IRR 0.94 (0.86-1.02) (TRICORDER).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "205 practices, 1,553,175 registered patients"
+  },
+  {
+   "pmid": "41644641",
+   "year": 2026,
+   "first_author": "Keim-Malpass",
+   "journal": "Sci Rep",
+   "title": "A randomized controlled trial of artificial intelligence-based analytics for clinical deterioration.",
+   "specialty": "Hospital medicine",
+   "condition": "Clinical deterioration (cardiology ward)",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 10422,
+   "n_unit": "encounters",
+   "country": "USA",
+   "primary_endpoint": "Hours free of deterioration events",
+   "main_result": "No change in primary outcome with passive display of AI risk trajectories.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Bed-level cluster; 11% crossover undermined randomization"
+  },
+  {
+   "pmid": "41915716",
+   "year": 2026,
+   "first_author": "Spangler",
+   "journal": "PLoS Med",
+   "title": "Machine learning assisted differentiation of low acuity patients at dispatch: The MADLAD randomized controlled trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Low-acuity ambulance dispatch (resource-constrained)",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 1245,
+   "n_unit": "encounters",
+   "country": "Sweden",
+   "primary_endpoint": "First ambulance sent to patient with highest NEWS2",
+   "main_result": "Correct prioritisation 68.3% vs 62.5% (OR 1.28, 1.00-1.63; P=0.047) (MADLAD).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Unit = resource-constrained situations"
+  },
+  {
+   "pmid": "42054141",
+   "year": 2026,
+   "first_author": "Boğa",
+   "journal": "West J Emerg Med",
+   "title": "Impact of Artificial Intelligence-supported Triage Systems on Emergency Department Management: A Comparison of Infermedica, Emergency Severity Index, and Manchester Triage System.",
+   "specialty": "Emergency medicine",
+   "condition": "ED triage",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "design": "parallel",
+   "n": 18000,
+   "n_unit": "patients",
+   "country": "Turkey",
+   "primary_endpoint": "Wait time, complications, mortality (multiple)",
+   "main_result": "Vs Manchester triage, AI-supported triage (Infermedica) had lower ED mortality (OR 0.39, 0.32-0.47) and complications (4.42% vs 10.25%).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3-arm (AI vs ESI vs MTS); no single primary; authors caution causal inference"
+  },
+  {
+   "pmid": "42054932",
+   "year": 2026,
+   "first_author": "Shakarbaev",
+   "journal": "Int J Med Inform",
+   "title": "Ai-enhanced clinical decision support reduces medication errors and adverse drug events in a multicenter teaching hospital network: A prospective randomized controlled trial.",
+   "specialty": "Hospital medicine",
+   "condition": "Medication errors in hospitalized adults",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 2384,
+   "n_unit": "patients",
+   "country": "Uzbekistan",
+   "primary_endpoint": "Medication error rate and ADE incidence",
+   "main_result": "Medication errors 3.47 vs 6.83 per 1000 patient-days; ADE 4.7 vs 8.9 per 100 admissions (both p<0.001).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI-enhanced CDSS (MedGuard-UZ); AI component not detailed in abstract"
+  },
+  {
+   "pmid": "42092465",
+   "year": 2026,
+   "first_author": "Rochon",
+   "journal": "J Hosp Infect",
+   "title": "AI-enabled digital wound monitoring after cardiac surgery: a randomised controlled feasibility, safety, and acceptability trial.",
+   "specialty": "Cardiology",
+   "condition": "Surgical wound monitoring after cardiac surgery",
+   "stage": "monitoring",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 120,
+   "n_unit": "patients",
+   "country": "UK",
+   "primary_endpoint": "Feasibility (recruitment, adherence)",
+   "main_result": "Feasibility targets met (60% consent, 95% image submission, 92% completion); clinician agreement with AI flags 87%.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Feasibility RCT; may overlap with surgery block"
+  },
+  {
+   "pmid": "42348212",
+   "year": 2026,
+   "first_author": "Boussina",
+   "journal": "JAMA Netw Open",
+   "title": "Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence: A Cluster Randomized Trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Sepsis bundle compliance (SEP-1)",
+   "stage": "treatment",
+   "ai_type": "NLP/LLM",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 66,
+   "n_unit": "clinicians",
+   "country": "USA",
+   "primary_endpoint": "Overall SEP-1 compliance",
+   "main_result": "82.9% vs 70.1% (OR 2.10, 1.15-3.81; P=0.02) with LLM-enabled near-real-time quality feedback.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 149,
+    "n_ai": 180,
+    "events_ctl": 85,
+    "n_ctl": 121,
+    "outcome": "SEP-1 compliant care",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "LLM abstraction for quality feedback (not clinical note drafting); counts derived from %"
+  },
+  {
+   "pmid": "42509630",
+   "year": 2026,
+   "first_author": "Wang",
+   "journal": "Clin Exp Emerg Med",
+   "title": "Pilot Evaluation of a Novel Artificial Intelligence (AI) Heart Rate Variability (HRV)-Guided Risk Stratification for Chest Pain in the Emergency Department: A Randomized Controlled Trial.",
+   "specialty": "Emergency medicine",
+   "condition": "Suspected acute coronary syndrome / chest pain (ED)",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 560,
+   "n_unit": "patients",
+   "country": "Singapore",
+   "primary_endpoint": "Hospital admissions and serial enzyme testing (pilot)",
+   "main_result": "Admissions 50.2% vs 61.1% (RD -10.9 pp, -20.1 to -1.8); serial enzymes 32.1% vs 41.7%.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot; 426 analysed; AI HRV risk score"
+  },
+  {
+   "pmid": "42613609",
+   "year": 2026,
+   "first_author": "Ba",
+   "journal": "BMC Med",
+   "title": "Artificial intelligence-enhanced management system for secondary prevention of coronary heart disease: a randomized clinical trial.",
+   "specialty": "Cardiology",
+   "condition": "Coronary heart disease secondary prevention",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 1100,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "LDL-C at 3 months",
+   "main_result": "LDL-C 60.4 vs 63.7 mg/dL (adjusted difference -3.2, -6.2 to -0.3; p=0.03); BP target 45% vs 35%.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AIM-CHD AI-enhanced management system"
+  },
+  {
+   "pmid": "42853165",
+   "year": 2026,
+   "first_author": "Sideris",
+   "journal": "JACC Heart Fail",
+   "title": "Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial.",
+   "specialty": "Cardiology",
+   "condition": "Heart failure (post-discharge wearable monitoring)",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 171,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Physiological instability / feasibility; HF rehospitalization exploratory",
+   "main_result": "HF rehospitalization 16.3% vs 18.7% (HR 0.90, 0.43-1.84); lower AI-detected instability (HR 0.76).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "LINK-HF2; Veterans Affairs; 171 analysed"
+  },
+  {
+   "pmid": "42932488",
+   "year": 2024,
+   "first_author": "Lin",
+   "journal": "NEJM AI",
+   "title": "Artificial Intelligence-Powered Rapid Identification of ST-Elevation Myocardial Infarction via Electrocardiogram (ARISE) - A Pragmatic Randomized Controlled Trial.",
+   "specialty": "Cardiology",
+   "condition": "ST-elevation myocardial infarction",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 43234,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "Door-to-balloon time",
+   "main_result": "ED median door-to-balloon 82.0 vs 96.0 min (P=0.002); ECG-to-balloon 78.0 vs 83.6 min (P=0.01) (ARISE).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "145 STEMI patients contributed to primary endpoint"
+  },
+  {
+   "pmid": "42948938",
+   "year": 2026,
+   "first_author": "Yang",
+   "journal": "Blood Press",
+   "title": "Impact of artificial intelligence-assisted health management on blood pressure and self-management efficacy in older adults with hypertension.",
+   "specialty": "Cardiology",
+   "condition": "Hypertension in older adults",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 200,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "BP control rate and SBP/DBP",
+   "main_result": "BP control 88.66% vs 64.89%; SBP 128.5 vs 135.4 mmHg (p<0.05).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI-assisted health management; AI component vaguely described"
+  },
+  {
+   "pmid": "42998297",
+   "year": 2026,
+   "first_author": "Lee",
+   "journal": "Circulation",
+   "title": "Leveraging AI-ECG Technology for Early Notification and Tracking of AF Development (LATENT): A Randomized Controlled Trial.",
+   "specialty": "Cardiology",
+   "condition": "Atrial fibrillation detection (AI-ECG risk)",
+   "stage": "screening",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 14665,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "New AF/AFl/pre-AF findings within 90 days",
+   "main_result": "0.74% (54/7337) vs 0.48% (35/7328) (OR 1.54, 1.01-2.37; P=0.046) (LATENT).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 54,
+    "n_ai": 7337,
+    "events_ctl": 35,
+    "n_ctl": 7328,
+    "outcome": "New AF/AFl/pre-AF findings",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Fragile result per authors"
+  },
+  {
+   "pmid": "43104012",
+   "year": 2026,
+   "first_author": "Chen",
+   "journal": "Hypertens Res",
+   "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence.",
+   "specialty": "Cardiology",
+   "condition": "Hypertension (home BP monitoring adherence)",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "replace",
+   "design": "parallel",
+   "n": 1957,
+   "n_unit": "patients",
+   "country": "Taiwan",
+   "primary_endpoint": "Adherence to 7-2-2 home BP monitoring",
+   "main_result": "50.9% vs 50.5% (difference +0.4 pp, -4.7 to 5.5); non-inferior vs human case manager (post hoc margin).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI health education assistant vs human case manager; pilot"
+  },
+  {
+   "pmid": "41100086",
+   "year": 2025,
+   "first_author": "Sato",
+   "journal": "JAMA Netw Open",
+   "title": "Sodium Reduction Program Incorporating Genetic Profile and an AI-Based App: A Randomized Clinical Trial.",
+   "specialty": "Cardiology",
+   "condition": "Elevated BP with sodium-sensitive genotype",
+   "stage": "patient",
+   "ai_type": "other",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 312,
+   "n_unit": "patients",
+   "country": "Japan",
+   "primary_endpoint": "Daily salt intake at 3 months",
+   "main_result": "No difference vs control (-0.2 g/d, -0.7 to 0.3).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "3-arm: genetic profile + AI app vs control vs app-only"
+  },
+  {
+   "pmid": "38999770",
+   "year": 2024,
+   "first_author": "Pokushalov",
+   "journal": "Nutrients",
+   "title": "Efficacy of AI-Guided (GenAIS^TM^) Dietary Supplement Prescriptions versus Traditional Methods for Lowering LDL Cholesterol: A Randomized Parallel-Group Pilot Study.",
+   "specialty": "Cardiology",
+   "condition": "Hypercholesterolaemia (dietary supplements)",
+   "stage": "treatment",
+   "ai_type": "ML prediction",
+   "comparison": "replace",
+   "design": "parallel",
+   "n": 70,
+   "n_unit": "patients",
+   "country": "Russia",
+   "primary_endpoint": "Percent change in LDL-C",
+   "main_result": "LDL-C -25.3% vs -15.2% (p<0.01), AI-guided vs physician-guided supplement prescriptions.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Pilot; AI replaces physician prescribing"
+  },
+  {
+   "pmid": "41408416",
+   "year": 2026,
+   "first_author": "Simonetto",
+   "journal": "Nat Med",
+   "title": "Detection of undiagnosed liver cirrhosis via AI-enabled electrocardiogram: a pragmatic, cluster-randomized clinical trial.",
+   "specialty": "Hepatology",
+   "condition": "Advanced chronic liver disease (AI-ECG screening)",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 15596,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "New diagnosis of advanced CLD within 180 days",
+   "main_result": "1.0% vs 0.5% (OR 2.09, 1.22-3.55; P=0.007) (DULCE).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 80,
+    "n_ai": 8034,
+    "events_ctl": 38,
+    "n_ctl": 7562,
+    "outcome": "New advanced CLD diagnosis",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "AI-ECG tool (cardiology-derived) for liver disease; 98 primary care teams; counts derived from %; may also be captured by GI block"
+  },
+  {
+   "pmid": "28386037",
+   "year": 2017,
+   "first_author": "Labovitz",
+   "journal": "Stroke",
+   "title": "Using Artificial Intelligence to Reduce the Risk of Nonadherence in Patients on Anticoagulation Therapy.",
+   "specialty": "Cardiology",
+   "condition": "Anticoagulation adherence after ischaemic stroke",
+   "stage": "patient",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 28,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Adherence (plasma drug concentration)",
+   "main_result": "Adherence 100% (15/15) vs 50% (6/12) by plasma levels.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 15,
+    "n_ai": 15,
+    "events_ctl": 6,
+    "n_ctl": 12,
+    "outcome": "Adherent by plasma drug level",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "AiCure computer-vision dose observation; 27 with plasma levels"
+  },
+  {
+   "pmid": "32119093",
+   "year": 2020,
+   "first_author": "Persell",
+   "journal": "JAMA Netw Open",
+   "title": "Effect of Home Blood Pressure Monitoring via a Smartphone Hypertension Coaching Application or Tracking Application on Adults With Uncontrolled Hypertension: A Randomized Clinical Trial.",
+   "specialty": "Cardiology",
+   "condition": "Uncontrolled hypertension",
+   "stage": "patient",
+   "ai_type": "chatbot",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 333,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Systolic BP at 6 months",
+   "main_result": "-2.0 mmHg (-4.9 to 0.8; P=0.16) with AI coaching app vs tracking app.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Both arms home BP monitor; comparator non-AI tracking app"
+  },
+  {
+   "pmid": "36870065",
+   "year": 2023,
+   "first_author": "Yang",
+   "journal": "Circulation",
+   "title": "On-Site Computed Tomography-Derived Fractional Flow Reserve to Guide Management of Patients With Stable Coronary Artery Disease: The TARGET Randomized Trial.",
+   "specialty": "Cardiology",
+   "condition": "Stable coronary artery disease (CT-FFR)",
+   "stage": "diagnosis",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 1216,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "ICA without obstructive CAD or without intervention within 90 days",
+   "main_result": "28.3% (119/421) vs 46.2% (223/483) of ICA patients (P<0.001); more revascularization (49.7% vs 42.8%) (TARGET).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 119,
+    "n_ai": 421,
+    "events_ctl": 223,
+    "n_ctl": 483,
+    "outcome": "Unnecessary invasive angiography (among ICA)",
+    "higher_is_better": false
+   },
+   "preprint": false,
+   "notes": "On-site ML CT-FFR"
+  },
+  {
+   "pmid": "36990554",
+   "year": 2023,
+   "first_author": "De Backer",
+   "journal": "JACC Cardiovasc Interv",
+   "title": "Impact of Computational Modeling on Transcatheter Left Atrial Appendage Closure Efficiency and Outcomes.",
+   "specialty": "Cardiology",
+   "condition": "LAA closure planning (non-valvular AF)",
+   "stage": "procedures",
+   "ai_type": "other",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 200,
+   "n_unit": "patients",
+   "country": "Europe/Canada (multinational)",
+   "primary_endpoint": "Contrast leak distal to lobe and/or device-related thrombus",
+   "main_result": "41.8% vs 28.9% (RR 0.69, 0.46-1.04; P=0.08) (PREDICT-LAA).",
+   "direction": "none",
+   "binary_primary": {
+    "events_ai": 26,
+    "n_ai": 90,
+    "events_ctl": 38,
+    "n_ctl": 91,
+    "outcome": "Leak and/or device-related thrombus",
+    "higher_is_better": false
+   },
+   "preprint": false,
+   "notes": "AI-enabled CT computational simulation; 181 with post-procedural CT; counts derived from %"
+  },
+  {
+   "pmid": "34798073",
+   "year": 2022,
+   "first_author": "Horne",
+   "journal": "Am Heart J",
+   "title": "Behavioral Nudges as Patient Decision Support for Medication Adherence: The ENCOURAGE Randomized Controlled Trial.",
+   "specialty": "Cardiology",
+   "condition": "Statin adherence (cardiology clinic patients)",
+   "stage": "patient",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 182,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Statin proportion of days covered at 12 months",
+   "main_result": "PDC 0.742 vs 0.639 (P=0.042); adherent 66.3% vs 50.5% (ENCOURAGE).",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "AI-driven persuasive behavioural nudges"
+  },
+  {
+   "pmid": "34276021",
+   "year": 2021,
+   "first_author": "Huang",
+   "journal": "Int Heart J",
+   "title": "Portable Device Improves the Detection of Atrial Fibrillation After Ablation.",
+   "specialty": "Cardiology",
+   "condition": "AF recurrence after ablation",
+   "stage": "monitoring",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 218,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "AF recurrence detection (AF-free survival)",
+   "main_result": "AF-free survival 64.2% vs 78.9% (P=0.016), i.e. more recurrences detected; better OAC adherence.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Handheld single-lead ECG with AI algorithm vs traditional follow-up"
+  },
+  {
+   "pmid": "34422243",
+   "year": 2021,
+   "first_author": "Chen",
+   "journal": "J Healthc Eng",
+   "title": "The Role of Deep Learning-Based Echocardiography in the Diagnosis and Evaluation of the Effects of Routine Anti-Heart-Failure Western Medicines in Elderly Patients with Acute Left Heart Failure.",
+   "specialty": "Cardiology",
+   "condition": "Acute left heart failure in elderly",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 80,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "Diagnostic accuracy",
+   "main_result": "Higher sensitivity/specificity/accuracy with DL echocardiography (P<0.05); QoL improved more.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "J Healthc Eng 2021 (low-reporting-quality series; check retraction status)"
+  },
+  {
+   "pmid": "40107975",
+   "year": 2025,
+   "first_author": "Qian",
+   "journal": "Br J Radiol",
+   "title": "CT-derived fractional flow reserve on therapeutic management and outcomes compared with coronary CT angiography in coronary artery disease.",
+   "specialty": "Cardiology",
+   "condition": "Suspected coronary artery disease (CT-FFR)",
+   "stage": "diagnosis",
+   "ai_type": "DL imaging",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 461,
+   "n_unit": "patients",
+   "country": "China",
+   "primary_endpoint": "ICA with non-obstructive disease and revascularization-to-ICA ratio at 90 days",
+   "main_result": "Non-obstructive ICA 14.7% vs 34.0% (P=0.047); REV-to-ICA 73.5% vs 50.9%.",
+   "direction": "ai",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "On-site DL CT-FFR+CCTA vs CCTA"
+  },
+  {
+   "pmid": "23440923",
+   "year": 2013,
+   "first_author": "Bailey",
+   "journal": "J Hosp Med",
+   "title": "A trial of a real-time alert for clinical deterioration in patients hospitalized on general medical wards.",
+   "specialty": "Hospital medicine",
+   "condition": "Clinical deterioration on general wards",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "crossover",
+   "n": 20031,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "ICU transfer and mortality among alerted patients",
+   "main_result": "No difference in ICU transfer or death with nurse-notified alerts; LOS longer.",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Algorithm derived by data mining/logistic regression (borderline ML); randomized crossover by ward"
+  },
+  {
+   "pmid": "24706596",
+   "year": 2014,
+   "first_author": "Kollef",
+   "journal": "J Hosp Med",
+   "title": "A randomized trial of real-time automated clinical deterioration alerts sent to a rapid response team.",
+   "specialty": "Hospital medicine",
+   "condition": "Clinical deterioration on general wards",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "ICU transfer and hospital mortality",
+   "main_result": "ICU transfer 17.8% vs 18.2% (OR 0.97); mortality 7.3% vs 7.7%; LOS 8.4 vs 9.4 days (P=0.038).",
+   "direction": "none",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "Same EWS as Bailey 2013 (borderline ML); n not reported in abstract"
+  },
+  {
+   "pmid": "27768613",
+   "year": 2017,
+   "first_author": "Picker",
+   "journal": "Crit Care Med",
+   "title": "A Randomized Trial of Palliative Care Discussions Linked to an Automated Early Warning System Alert.",
+   "specialty": "Hospital medicine",
+   "condition": "Palliative care discussions for deteriorating inpatients",
+   "stage": "monitoring",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 206,
+   "n_unit": "patients",
+   "country": "USA",
+   "primary_endpoint": "Advance directive documentation / goals-of-care changes",
+   "main_result": "Advance directive documentation 37.1% vs 15.4% (p<0.001); ICU transfer 12.4% vs 27.4%; mortality similar.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 33,
+    "n_ai": 89,
+    "events_ctl": 18,
+    "n_ctl": 117,
+    "outcome": "Advance directive documented before discharge",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "Pilot; same EWS (borderline ML); counts derived from %"
+  },
+  {
+   "pmid": "38748183",
+   "year": 2025,
+   "first_author": "Burke",
+   "journal": "Clin Infect Dis",
+   "title": "Enhanced Tuberculosis Diagnosis With Computer-aided Chest X-ray and Urine Lipoarabinomannan in Adults With HIV Admitted to Hospital (CASTLE Study): A Cluster Randomized Trial.",
+   "specialty": "Respiratory",
+   "condition": "Tuberculosis in hospitalized adults with HIV",
+   "stage": "diagnosis",
+   "ai_type": "CADe/CADx",
+   "comparison": "assist",
+   "design": "cluster",
+   "n": 415,
+   "n_unit": "patients",
+   "country": "Malawi",
+   "primary_endpoint": "TB treatment initiation during admission",
+   "main_result": "46/207 (22.2%) vs 24/208 (11.5%) (RR 1.92); effect mainly driven by urine LAM.",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 46,
+    "n_ai": 207,
+    "events_ctl": 24,
+    "n_ctl": 208,
+    "outcome": "TB treatment initiated",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "CAD4TB part of bundle with urine LAM; randomized admission days; may overlap infectious disease block"
+  },
+  {
+   "pmid": "40842182",
+   "year": 2025,
+   "first_author": "Rakai",
+   "journal": "Europace",
+   "title": "Systematic, randomized atrial fibrillation screening using detailed phenotyping with a risk prediction model combined with patch electrocardiogram in a Swedish population aged 65 years or older: the CONSIDERING-AF trial.",
+   "specialty": "Cardiology",
+   "condition": "Undiagnosed atrial fibrillation (age >=65)",
+   "stage": "screening",
+   "ai_type": "ML prediction",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": 2960,
+   "n_unit": "patients",
+   "country": "Sweden",
+   "primary_endpoint": "6-month AF incidence (RPM+invitation vs general+control)",
+   "main_result": "3.8% (28/740) vs 0.7% (5/740) (RR 5.6, 2.2-14.4) (CONSIDERING-AF).",
+   "direction": "ai",
+   "binary_primary": {
+    "events_ai": 28,
+    "n_ai": 740,
+    "events_ctl": 5,
+    "n_ctl": 740,
+    "outcome": "New AF diagnosis",
+    "higher_is_better": true
+   },
+   "preprint": false,
+   "notes": "4-arm design; ML risk model + patch ECG vs standard care"
+  },
+  {
+   "pmid": "41670571",
+   "year": 2026,
+   "first_author": "Navarese",
+   "journal": "J Am Coll Cardiol",
+   "title": "AI-Guided GDMT Optimization After HFrEF Hospitalization: The ASSIST-HF SIRIO Randomized Pilot Trial.",
+   "specialty": "Cardiology",
+   "condition": "HFrEF after hospitalization (GDMT optimisation)",
+   "stage": "treatment",
+   "ai_type": "other",
+   "comparison": "assist",
+   "design": "parallel",
+   "n": null,
+   "n_unit": "patients",
+   "country": null,
+   "primary_endpoint": null,
+   "main_result": "Abstract not available; results not extracted.",
+   "direction": "unclear",
+   "binary_primary": null,
+   "preprint": false,
+   "notes": "ASSIST-HF SIRIO pilot RCT; needs full text"
+  }
+ ],
+ "excluded": [
+  {
+   "pmid": "38883706",
+   "reason": "Preprint of included trial 40175738 (CONCERN, Nat Med 2025)"
+  },
+  {
+   "pmid": "40417527",
+   "reason": "Secondary analysis of CONCERN trial (40175738)"
+  },
+  {
+   "pmid": "40776058",
+   "reason": "Secondary analysis of CONCERN trial (40175738)"
+  },
+  {
+   "pmid": "41726485",
+   "reason": "Secondary analysis of CONCERN trial (40175738)"
+  },
+  {
+   "pmid": "36333015",
+   "reason": "Secondary analysis of EAGLE (33958795)"
+  },
+  {
+   "pmid": "35834373",
+   "reason": "Secondary/cost-effectiveness/lessons paper of PULsE-AI (36713002)"
+  },
+  {
+   "pmid": "38166641",
+   "reason": "Secondary/cost-effectiveness/lessons paper of PULsE-AI (36713002)"
+  },
+  {
+   "pmid": "40494963",
+   "reason": "Economic secondary analysis of included AI-ECG alert trial (38684860)"
+  },
+  {
+   "pmid": "42106573",
+   "reason": "Secondary analysis of DULCE (41408416)"
+  },
+  {
+   "pmid": "41983618",
+   "reason": "Secondary AI-ECG analysis of VITAL-AF (non-AI trial)"
+  },
+  {
+   "pmid": "40301202",
+   "reason": "Sub-analysis of RESUS-AMI; AI agreement study"
+  },
+  {
+   "pmid": "32166492",
+   "reason": "Secondary analysis of a CT trial (AI not randomized)"
+  },
+  {
+   "pmid": "36847047",
+   "reason": "Secondary analysis of a CT trial (AI not randomized)"
+  },
+  {
+   "pmid": "31867424",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "31710842",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "33091585",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "37192698",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "40276542",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "40491662",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "40398956",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "41125264",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "41377035",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42571809",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42936621",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "41956556",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "37479509",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "38422003",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "38688664",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "39993551",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "40397500",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42286617",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42315267",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42172625",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "40953879",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "37913853",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42780633",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "43000502",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "43098571",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "34043525",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "34255728",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "34889766",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "38263188",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "38821574",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42895816",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "42567638",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "35428315",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "35416784",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "39806608",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "41168839",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "31601239",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "31053082",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "39895857",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "38961468",
+   "reason": "Protocol/design paper without results"
+  },
+  {
+   "pmid": "36179758",
+   "reason": "Non-randomised design"
+  },
+  {
+   "pmid": "41594312",
+   "reason": "Non-randomised design"
+  },
+  {
+   "pmid": "34643944",
+   "reason": "ML model development/analysis, AI not the randomized intervention"
+  },
+  {
+   "pmid": "37872536",
+   "reason": "ML model development/analysis, AI not the randomized intervention"
+  },
+  {
+   "pmid": "37217585",
+   "reason": "ML model development/analysis, AI not the randomized intervention"
+  },
+  {
+   "pmid": "37827821",
+   "reason": "Prediction model used only for eligibility; randomized component non-AI"
+  },
+  {
+   "pmid": "42705386",
+   "reason": "Prediction model used only for eligibility; randomized component non-AI"
+  },
+  {
+   "pmid": "34908913",
+   "reason": "AI intervention and randomized design not clearly described"
+  },
+  {
+   "pmid": "34922865",
+   "reason": "Retrospective reader study on archived cases/images"
+  },
+  {
+   "pmid": "42774865",
+   "reason": "Retrospective reader study on archived cases/images"
+  },
+  {
+   "pmid": "42550734",
+   "reason": "Retrospective reader study on archived cases/images"
+  },
+  {
+   "pmid": "42932578",
+   "reason": "Retrospective reader study on archived cases/images"
+  },
+  {
+   "pmid": "41652123",
+   "reason": "Retrospective reader study on archived cases/images"
+  },
+  {
+   "pmid": "38112814",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "39466245",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "40038550",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "39910272",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "42315888",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "40613383",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "39631268",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "41289576",
+   "reason": "Vignette/simulated case study"
+  },
+  {
+   "pmid": "35493288",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "40886703",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "41268207",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "42548487",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "41269495",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "40111112",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "41910861",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "37494112",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "42050814",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "36998022",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "38380082",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "42010936",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "42063049",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "42413468",
+   "reason": "Education/simulation/training study (not real care)"
+  },
+  {
+   "pmid": "38341800",
+   "reason": "Pilot implementation-planning phase, no randomized comparative outcomes"
+  },
+  {
+   "pmid": "38873307",
+   "reason": "ChatGPT triage agreement study, no AI vs non-AI care comparison"
+  },
+  {
+   "pmid": "40498926",
+   "reason": "AI used only for outcome analysis, not as intervention"
+  },
+  {
+   "pmid": "40799048",
+   "reason": "COPDPredict early-warning DSS not described as ML in abstract (personalised threshold algorithm) - borderline"
+  },
+  {
+   "pmid": "34415866",
+   "reason": "Sepsis EWS not described as ML in abstract (possibly Epic sepsis model) - borderline"
+  },
+  {
+   "pmid": "31243156",
+   "reason": "Rule-based EHR algorithm (not ML)"
+  },
+  {
+   "pmid": "25872794",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "26891861",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "31012124",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "31888745",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "29486493",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "30471827",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "43018426",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "38900529",
+   "reason": "Rule-based early warning score, no ML"
+  },
+  {
+   "pmid": "20450634",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "41361939",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "26957117",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "22460854",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "28679200",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "35461264",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "39627666",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "23338569",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "27601891",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "35422002",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "32855218",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "42546017",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "42135025",
+   "reason": "Closed-loop physiological controller (ventilation/oxygen), not ML"
+  },
+  {
+   "pmid": "40769446",
+   "reason": "Wearable/PPG AF detection algorithm not described as AI/ML; non-AI screening comparison"
+  },
+  {
+   "pmid": "41569211",
+   "reason": "Wearable/PPG AF detection algorithm not described as AI/ML; non-AI screening comparison"
+  },
+  {
+   "pmid": "39823508",
+   "reason": "Wearable/PPG AF detection algorithm not described as AI/ML; non-AI screening comparison"
+  },
+  {
+   "pmid": "38015598",
+   "reason": "Wearable/PPG AF detection algorithm not described as AI/ML; non-AI screening comparison"
+  },
+  {
+   "pmid": "42275060",
+   "reason": "No AI component"
+  },
+  {
+   "pmid": "39984634",
+   "reason": "No AI component"
+  },
+  {
+   "pmid": "41843837",
+   "reason": "No AI component"
+  },
+  {
+   "pmid": "32065827",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "37130670",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "39954384",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "41423680",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "34303491",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "41130831",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "39576150",
+   "reason": "OUTSIDE BLOCK: intraoperative/perioperative ML hypotension prediction (HPI) - flag for anaesthesia/surgery block"
+  },
+  {
+   "pmid": "35703413",
+   "reason": "OUTSIDE BLOCK: radiology chest CT reading time"
+  },
+  {
+   "pmid": "42185597",
+   "reason": "OUTSIDE BLOCK: primary-care lifestyle MI chatbot (NCD prevention; BP only subgroup)"
+  },
+  {
+   "pmid": "42387836",
+   "reason": "OUTSIDE BLOCK: posture/exercise/weight in non-cardiorespiratory populations"
+  },
+  {
+   "pmid": "37698913",
+   "reason": "OUTSIDE BLOCK: posture/exercise/weight in non-cardiorespiratory populations"
+  },
+  {
+   "pmid": "41092429",
+   "reason": "OUTSIDE BLOCK: posture/exercise/weight in non-cardiorespiratory populations"
+  },
+  {
+   "pmid": "40562096",
+   "reason": "OUTSIDE BLOCK: posture/exercise/weight in non-cardiorespiratory populations"
+  },
+  {
+   "pmid": "42684269",
+   "reason": "Rating study of LLM-generated education materials, not care delivery"
+  }
+ ],
+ "out_of_scope": [
+  {
+   "pmid": "40288886",
+   "reason": "AI ED documentation"
+  },
+  {
+   "pmid": "36633868",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39325575",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "32886536",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "34887491",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "39106420",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41689094",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41634037",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "41856593",
+   "reason": "cancer population trial"
+  },
+  {
+   "pmid": "36749213",
+   "reason": "lung cancer/nodule"
+  },
+  {
+   "pmid": "41848489",
+   "reason": "lung cancer/nodule"
+  },
+  {
+   "pmid": "41876649",
+   "reason": "lung cancer/nodule"
+  },
+  {
+   "pmid": "34264351",
+   "reason": "lung cancer/nodule"
+  },
+  {
+   "pmid": "36228127",
+   "reason": "lung cancer/nodule"
+  },
+  {
+   "pmid": "37541274",
+   "reason": "mammography cancer screening"
+  },
+  {
+   "pmid": "39904652",
+   "reason": "mammography cancer screening"
+  },
+  {
+   "pmid": "41620232",
+   "reason": "mammography cancer screening"
+  },
+  {
+   "pmid": "39455850",
+   "reason": "colonoscopy adenoma detection"
+  },
+  {
+   "pmid": "42462747",
+   "reason": "colonoscopy adenoma detection"
+  },
+  {
+   "pmid": "41762649",
+   "reason": "lung cancer rehab"
+  }
+ ]
+}

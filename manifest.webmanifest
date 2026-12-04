@@ -1,0 +1,14 @@
+{
+  "name": "MedAI Live",
+  "short_name": "MedAI Live",
+  "description": "Living systematic review and meta-analysis of randomized trials of AI in medicine",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f9",
+  "theme_color": "#f4f5f9",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

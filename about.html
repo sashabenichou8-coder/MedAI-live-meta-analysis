@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>About · MedAI Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MedAI Live">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11121a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<main class="wrap">
+<section class="pagehead">
+  <h1>About</h1>
+  <p class="lede">MedAI Live: a living systematic review and meta-analysis of randomized controlled trials of artificial intelligence across medicine. Its oncology arm is <a href="https://sashabenichou8-coder.github.io/OncoAI-live-meta-analysis/">OncoAI Live</a>.</p>
+</section>
+<section style="padding-top:0">
+  <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(16em,1fr))">
+    <div class="glass panel"><h3>Authors</h3><p id="authors" style="margin:8px 0 0;font-weight:600"></p><p id="affs" style="margin:6px 0 0;color:var(--mute);font-size:14px"></p></div>
+    <div class="glass panel"><h3>Registration</h3><p style="margin:8px 0 0;color:var(--mute)">PROSPERO registration pending. Journal: not yet submitted.</p></div>
+    <div class="glass panel"><h3>Companion site</h3><p style="margin:8px 0 0;color:var(--mute)">Cancer and precancer trials (including colonoscopy) and the ambient AI scribe review are maintained in <a href="https://sashabenichou8-coder.github.io/OncoAI-live-meta-analysis/">OncoAI Live</a> and imported here.</p></div>
+  </div>
+  <div class="glass panel prose" style="margin-top:16px;max-width:none">
+    <p><b>How to cite.</b> <span id="cite"></span></p>
+    <p><b>Status of the data.</b> The current evidence map and meta-analyses are preliminary: PubMed records were screened and extracted from titles and abstracts by AI agents, each included trial was re-assessed blind by a second agent, and disagreements were adjudicated. Full-text review, human double extraction, risk-of-bias assessment and the EMBASE search are still to be done.</p>
+    <p><b>Disclaimer.</b> For scientific communication only; not medical advice. Results are preliminary and have not been peer reviewed.</p>
+  </div>
+</section>
+</main>
+<script>
+{
+const { CONFIG, $, esc, chrome, authorLine } = OA;
+chrome('about.html');
+$('authors').innerHTML = authorLine(true);
+$('affs').innerHTML = CONFIG.affiliations.map((a, i) => `<sup>${i + 1}</sup>${esc(a)}`).join('<br>') + (CONFIG.contact ? `<br>Contact: ${esc(CONFIG.contact)}` : '');
+$('cite').textContent = `${CONFIG.short}. MedAI Live: a living systematic review and meta-analysis of randomized controlled trials of artificial intelligence across medicine. Version of 4 December 2026. Available at: ${CONFIG.site}`;
+}
+</script>
+</body>
+</html>

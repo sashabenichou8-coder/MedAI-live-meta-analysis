@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Meta-analysis · MedAI Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MedAI Live">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11121a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<main class="wrap">
+<section class="pagehead">
+  <div class="sec-head" style="margin:0"><div><h1>Meta-analysis</h1><p class="lede">Outcomes shared by several trials across medicine, pooled overall, by step of care and by population (cancer vs other conditions).</p></div>
+    <div class="seg" id="cmp"><button data-c="assist" aria-pressed="true">AI-assisted vs standard care</button><button data-c="replace" aria-pressed="false">AI replacing a human step</button></div></div>
+  <p class="note" id="maNote"></p>
+</section>
+<section style="padding-top:0">
+  <div class="glass panel">
+    <div class="ctl"><label>Endpoint<select id="ep"></select></label></div>
+    <h3 style="margin-bottom:10px">By step of care</h3>
+    <div class="tablewrap"><table class="res" id="tbl"></table></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="glass panel">
+    <div class="sec-head" style="margin-bottom:10px"><h3 id="fpTitle">Forest plot, all steps of care</h3><span class="note" id="fpLinks"></span></div>
+    <div class="est" id="est"></div>
+    <div class="fwrap" id="fp"></div>
+    <p class="note" id="mixNote" hidden>The overall estimate pools different lesion types (colorectal adenoma, upper-GI neoplasia, prostate cancer); interpret it by category.</p>
+  </div>
+</section>
+<section style="padding-top:0" id="sgSec">
+  <div class="glass panel">
+    <h3 style="margin-bottom:10px">Subgroups</h3>
+    <div class="ctl"><label>Factor<select id="fac"></select></label></div>
+    <div class="fwrap" id="sg"></div>
+  </div>
+</section>
+</main>
+<script>
+{
+const { effectsTable, inView, VIEW, VIEWS, setEmpty, DOMAINS, DCOL, ENDPOINTS, FACTORS, $, esc, fmt, f2, pfmt, slug, fill, chrome, load, forestSVG, poolRow, estBoxes, prelimNote } = OA;
+chrome('meta-analysis.html');
+let cmp = 'assist', D = {};
+function render() {
+  const F = D.forest && D.forest[cmp], eps = F ? Object.keys(F) : [];
+  fill($('ep'), eps.length ? eps.map(k => [k, ENDPOINTS[k] || k]) : Object.entries(ENDPOINTS));
+  const ep = $('ep').value, d = F && F[ep];
+  if (!d) {
+    ['tbl', 'est'].forEach(id => $(id).innerHTML = '');
+    setEmpty($('fp'), '<div class="empty">No extracted effect sizes for this comparison yet.</div>');
+    setEmpty($('sg'), '<div class="empty">Subgroup estimates appear with the first analysis.</div>'); $('fpLinks').textContent = ''; return;
+  }
+  const v = x => d.linear ? x.toFixed(1) : f2(x);
+  const line = (label, col, b, link) => `<tr${col ? '' : ' class="all"'}><td>${col ? `<span class="dot" style="background:${col}"></span>` : ''}${link ? `<a href="${link}">${esc(label)}</a>` : esc(label)}</td><td>${fmt(b ? b.k : 0)}</td><td>${b && b.est != null ? `${v(b.est)} [${v(b.lo)}, ${v(b.hi)}]` : (b && b.k === 1 ? 'single trial' : '—')}</td><td>${b && b.est != null ? pfmt(b.p) : '—'}</td><td>${b && b.est != null ? Math.round(b.i2) + '%' : '—'}</td></tr>`;
+  $('tbl').innerHTML = `<thead><tr><th>Step of care</th><th>Trials</th><th>${esc(d.measure)} [95% CI]</th><th>p</th><th>I²</th></tr></thead><tbody>`
+    + (DOMAINS.length > 1 ? line(VIEW === 'all' ? 'All steps of care' : VIEWS[VIEW].label, null, d.pooled || { k: d.studies.length }) : '')
+    + DOMAINS.map(x => line(x[1], DCOL[x[0]], d.by_domain && d.by_domain[x[0]], `category.html#${x[3]}`)).join('') + '</tbody>';
+  const rows = [];
+  DOMAINS.forEach(x => {
+    const st = d.studies.filter(t => t.domain === x[0]).sort((a, b) => a.est - b.est); if (!st.length) return;
+    rows.push({ type: 'head', label: `${x[1]} (k = ${new Set(st.map(t => String(t.id).replace(/[ab]$/, ''))).size})` });
+    st.forEach(t => rows.push({ type: 'study', label: t.label, est: t.est, lo: t.lo, hi: t.hi, w: t.weight, col: DCOL[x[0]] }));
+    if (st.length > 1 && VIEW === 'all') rows.push(poolRow(DOMAINS.length > 1 ? 'Subtotal' : 'Pooled (random effects)', d.by_domain[x[0]], DCOL[x[0]]));
+  });
+  if (DOMAINS.length > 1) rows.push(poolRow(VIEW === 'all' ? 'Overall (random effects)' : `Overall, ${VIEWS[VIEW].label.toLowerCase()} (random effects)`, d.pooled, 'var(--lead)'));
+  forestSVG($('fp'), rows, d.measure, d.favours_low, d.linear);
+  $('est').innerHTML = estBoxes(d.pooled, d.measure, d.linear);
+  $('mixNote').hidden = ep !== 'DET';
+  $('mixNote').textContent = 'Detection / new diagnosis pools very different targets (colorectal adenomas, cancers, low ejection fraction, atrial fibrillation, osteoporosis, liver disease, dementia). The overall ratio answers one broad question (does adding AI find more disease?) and is highly heterogeneous: read it by population and by step of care.';
+  const base = d.figure || null;
+  $('fpLinks').innerHTML = base ? `R figure: <a href="${base}.pdf">PDF</a> · <a href="${base}.png">PNG</a>` : '';
+  const facs = Object.keys(d.subgroups || {});
+  fill($('fac'), facs.length ? facs.map(k => [k, FACTORS[k] || k]) : [['', d.subgroups_hidden ? 'Subgroups: see the All view' : 'No subgroup with ≥ 2 levels yet']]);
+  const sg = d.subgroups && d.subgroups[$('fac').value];
+  if (!sg) { setEmpty($('sg'), `<div class="empty">${d.subgroups_hidden ? 'Subgroup analyses are run across all categories together: switch to the <b>All</b> view to see them.' : 'Not enough trials per subgroup yet.'}</div>`); return; }
+  const sr = sg.levels.map(l => poolRow(`${l.level.charAt(0).toUpperCase() + l.level.slice(1)} (k = ${l.k})`, l.est ? l : null, 'var(--lav)'));
+  sr.push({ type: 'head', label: `Test for subgroup differences: p ${pfmt(sg.p_interaction)}` });
+  forestSVG($('sg'), sr, d.measure, d.favours_low, d.linear);
+}
+$('cmp').querySelectorAll('button').forEach(b => b.onclick = () => { cmp = b.dataset.c; $('cmp').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+['ep', 'fac'].forEach(id => $(id).addEventListener('change', render));
+(async () => {
+  D = await load(['map', 'forest']);
+  $('maNote').textContent = prelimNote(D);
+  if (VIEW !== 'all') document.querySelector('.pagehead .lede').textContent = `${VIEWS[VIEW].label}: pooled estimates for this population. Breakdowns by step of care and subgroups are in the All view.`;
+  render();
+})();
+}
+</script>
+</body>
+</html>
